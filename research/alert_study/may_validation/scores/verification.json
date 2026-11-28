@@ -1,0 +1,10 @@
+{
+  "bundle_sha256": "fabb1c491fb75789d59c203259d3fbd9a082c0b40ae05296f6cf4c857578be74",
+  "evaluation": "chronological May development",
+  "job_id": "3126016",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "source_revision": "549bb526d111aad91323dff9a8257d1892c23284"
+}
