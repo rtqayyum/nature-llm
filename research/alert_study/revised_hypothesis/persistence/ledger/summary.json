@@ -1,0 +1,15 @@
+{
+  "events": 9050,
+  "initial_roles_later_changed": 1048,
+  "initially_role_named": 1100,
+  "native_changes": 2692,
+  "rule_role_changes": 2222,
+  "source_sha256": {
+    "versions-2026-01.json": "b3bc1b053c9b1b91729aeb9e60117a136841674ace39f1889e3c7b3056a36685",
+    "versions-2026-02.json": "b193420d587a546fe66b51098b0cdf61e6052a1416907c2759d5f7b474e70f02",
+    "versions-2026-03.json": "d8df188265e16b9c3132c43bc2d7abd90184cd1a21ad1f152db5adf75087f5e4",
+    "versions-2026-04.json": "4858f91deaef4f24e81f9fdf750817b09bc8c7638b787368344f579301b13ce8",
+    "versions-2026-05.json": "f0a960a6366261d04e0892625ce16eec0318089f14b402805068be7bfe9ce1ba"
+  },
+  "version_rows": 21518
+}

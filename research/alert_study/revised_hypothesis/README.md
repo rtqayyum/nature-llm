@@ -31,6 +31,10 @@ The builder recovered 7,973 paired notice origins across January–May. In May, 
 
 Updated text changed 29,744 subway and 16,515 bike predictions. Subway MAE improved about 0.156% against stale text; bike MAE worsened about 0.026%. Weekly seasonal still had lower subway error. This exploratory replay establishes no practical improvement. Confirmation outcomes remain unopened. [Scores](pilot_results/scores.csv) · [Forecast hashes](pilot_results/forecast_receipt.json)
 
+## Sparse-response diagnostic and label feasibility
+
+A follow-up direct correction can use sparse role features, but its three rolling development folds produced negligible or harmful changes against weekly seasonal. The operational-state ledger identified 2,692 native transitions and 2,222 rule-signature transitions across 9,050 initial notices. These candidates need review before fitting a persistence model. [Direct correction results](sparse_correction/README.md) · [Reported-state supervision](persistence/README.md)
+
 ## Next development experiment
 
 1. Audit a prespecified sample of current-message operational states from exposed periods. Compare Qwen, rules and an internal reference. Require source spans for segment boundaries and restoration, with an explicit unknown state.

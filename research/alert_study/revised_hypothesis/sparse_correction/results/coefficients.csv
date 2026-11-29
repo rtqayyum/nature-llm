@@ -1,0 +1,67 @@
+fold,mode,arm,feature,coefficient
+2026-03,rail,names,named,-0.016845329249617153
+2026-03,rail,roles,named,-0.016845329249617153
+2026-03,rail,roles,express boundary,0.0
+2026-03,rail,roles,local boundary,0.0
+2026-03,rail,roles,reroute boundary,0.0
+2026-03,rail,roles,suspension boundary,0.0
+2026-03,rail,roles,short turn,0.0
+2026-03,rail,roles,boarding platform,0.0
+2026-03,rail,roles,skipped,0.0
+2026-03,rail,roles,transfer,0.0
+2026-03,rail,roles,alternative service,0.0
+2026-03,bike,names,named,-0.26666666666666666
+2026-03,bike,roles,named,-0.2727272727272727
+2026-03,bike,roles,express boundary,-0.03713188220230473
+2026-03,bike,roles,local boundary,-0.029598308668076112
+2026-03,bike,roles,reroute boundary,0.0
+2026-03,bike,roles,suspension boundary,0.10199556541019952
+2026-03,bike,roles,short turn,0.0
+2026-03,bike,roles,boarding platform,0.0
+2026-03,bike,roles,skipped,0.0
+2026-03,bike,roles,transfer,0.0
+2026-03,bike,roles,alternative service,0.022727272727272707
+2026-04,rail,names,named,-0.006235201262825571
+2026-04,rail,roles,named,-0.005248195932648152
+2026-04,rail,roles,express boundary,0.0
+2026-04,rail,roles,local boundary,-0.0015022696167000787
+2026-04,rail,roles,reroute boundary,-0.0009870053301774201
+2026-04,rail,roles,suspension boundary,0.0
+2026-04,rail,roles,short turn,0.0
+2026-04,rail,roles,boarding platform,0.0
+2026-04,rail,roles,skipped,0.0
+2026-04,rail,roles,transfer,0.0
+2026-04,rail,roles,alternative service,0.0
+2026-04,bike,names,named,-0.1
+2026-04,bike,roles,named,-0.1
+2026-04,bike,roles,express boundary,0.0
+2026-04,bike,roles,local boundary,0.0
+2026-04,bike,roles,reroute boundary,0.0
+2026-04,bike,roles,suspension boundary,0.0
+2026-04,bike,roles,short turn,0.0
+2026-04,bike,roles,boarding platform,0.0
+2026-04,bike,roles,skipped,0.0
+2026-04,bike,roles,transfer,-0.033333333333333326
+2026-04,bike,roles,alternative service,0.0
+2026-05,rail,names,named,0.0
+2026-05,rail,roles,named,0.0
+2026-05,rail,roles,express boundary,0.0
+2026-05,rail,roles,local boundary,0.0
+2026-05,rail,roles,reroute boundary,-0.006235201262825572
+2026-05,rail,roles,suspension boundary,0.0
+2026-05,rail,roles,short turn,0.0
+2026-05,rail,roles,boarding platform,0.0
+2026-05,rail,roles,skipped,0.0
+2026-05,rail,roles,transfer,0.0
+2026-05,rail,roles,alternative service,0.0
+2026-05,bike,names,named,-0.0967741935483871
+2026-05,bike,roles,named,-0.046511627906976744
+2026-05,bike,roles,express boundary,-0.15267536396294196
+2026-05,bike,roles,local boundary,0.0
+2026-05,bike,roles,reroute boundary,0.0
+2026-05,bike,roles,suspension boundary,0.0
+2026-05,bike,roles,short turn,0.0
+2026-05,bike,roles,boarding platform,0.0
+2026-05,bike,roles,skipped,0.0
+2026-05,bike,roles,transfer,0.0
+2026-05,bike,roles,alternative service,0.0

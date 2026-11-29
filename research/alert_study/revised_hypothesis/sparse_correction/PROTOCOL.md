@@ -1,0 +1,9 @@
+# Direct sparse correction on exposed development data
+
+Fixed before this run's scores. This diagnostic tests whether a direct response path changes the zero contribution observed in the pooled trees. Use the original first-notice role outputs and paired populations. The forecast origin remains first issue. This diagnostic precedes the revised current-state, duration and topology method.
+
+Fit rolling folds for March, April and May using only earlier completed labels. Keep the existing May purge and additionally remove recurring episodes shared with each development evaluation fold. Evaluate weekly seasonal, a named-station correction and a named-station-plus-role correction. All arms keep exactly the same rows. Correct only locally Qwen-tagged stations. The rule that chooses the corrected subset uses text alone.
+
+The fixed baseline is weekly seasonal. Fit a median regression of (observed count - weekly count)/(1 + weekly count) on a named indicator and optionally nine role indicators. Weight by 1 + weekly count to retain natural-unit absolute error; normalize weights to mean one. Set alpha to 0.01 in sklearn QuantileRegressor, fit_intercept=False, quantile=0.5. The penalty applies equally to the named coefficient and all role coefficients. Clip resulting count forecasts at zero. A role absent from fitting has coefficient zero. Record all coefficients and sample counts. This single-penalty diagnostic has no search over May performance.
+
+Freeze all predictions before scoring each complete run. Report network, locally tagged and exchanged-role rows in each mode, plus equal-mode percentage MAE reduction. On the same first two disjoint-tag stations per event as the original protocol, exchange only role vectors and retain names and counts. Include the published full-text boosted forecast for context on May. All data remain development. This diagnostic cannot validate a new-city claim.
