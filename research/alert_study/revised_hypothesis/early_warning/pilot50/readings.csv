@@ -1,0 +1,51 @@
+event_id,previous_alert_id,revised_alert_id,reading,action,affected_routes,upstream_stations,downstream_stations,interior_markers,notes
+232048,473387,473391,track,local,2 3,128,132,129 130 131,
+232174,473623,473625,new,express,D,R36,R30,R35 R34 R33 R32,First service instruction is for D. The following N/R instruction has different boundaries.
+232313,473935,473937,restoration,local,F,D20,D17,D19 D18,
+233559,476533,476536,cause,,,,,,Cause addressed with continued delays.
+233656,476760,476763,new,express,J M,M16,M11,M14 M13 M12,Both lines head toward their named Queens termini.
+234273,478031,478032,cause,,,,,,Cause addressed with continued delays.
+234899,479479,479482,restoration,local,N W,R03,R09,R04 R05 R06 R08,
+235221,480294,480300,new,express,6,635,631,634 633 632,
+235235,480322,480332,restoration,local,6,613,619,614 615 616 617 618,
+235636,481067,481073,new,express,2,201,208,205 206 207,First instruction concerns the 2. A second clause changes the 5 on a different section.
+236296,482502,482506,direction,,,,,,J local between Marcy and Myrtle has no direction. The same revision also suspends M service.
+236664,483385,483388,restoration,local,N,N08,R41,N07 N06 N05 N04 N03 N02,
+236681,483418,483420,restoration,local,F,F30,F35,F31 F32 F33 F34,
+237250,484627,484629,new,express,2 3,239,235,238 237 236,The new 2/3 express instruction is distinct from the existing diversion of some 2 trains.
+237264,484650,484653,new,express,Q,D40,D35,D38 D37,
+237708,485530,485531,new,local,A D,A24,A12 D13,A22 A21 A20 A19 A18 A17 A16 A14,The two 145 St platform families belong to one complex.
+238014,486169,486170,new,local,A D,A15,A24,A16 A17 A18 A19 A20 A21 A22,
+238435,487063,487064,cause,,,,,,Cause addressed with continued delays.
+238645,487502,487504,cause,,,,,,Cause addressed with continued delays.
+239613,489527,489530,new,express,Q,D35,D26,D34 D33 D32 D30 D29 D27,
+240288,490819,490822,new,express,6,631,635,632 633 634,
+240383,490999,491001,new,local,N,R41,R36,R40 R39,
+242130,494716,494719,new,express,7,710,702,709 708 706 705,First instruction is the newly express Flushing-bound 7. The reverse 7X also changes.
+242188,494846,494854,track,local,E,G21,G08,G20 G19 G18 G16 G15 G13 G12 G11 G10 G09,Local track is specified. Other E trains may terminate on the F.
+242465,495506,495515,cause,,,,,,Cause addressed with continued delays.
+242801,496201,496204,restored_track,local,6,631,621,630 628 627 625 624 623 622,The previous notice explicitly describes bypasses. The new version restores the local track.
+243106,496791,496795,track,local,2 3,137,120,136 135 134 133 131 130 129 126 125 124 122 121,The first new 2/3 clause specifies the local track. A separate 2 diversion is also present.
+243291,497225,497228,new,local,2 3,120,137,121 122 124 125 126 129 130 131 133 134 135 136,Some downtown 2/3 trains make local stops. The 1 suspension persists.
+243493,497645,497646,cause,,,,,,Cause addressed with continued delays.
+243556,497768,497772,restoration,local,6,631,635,632 633 634,
+244325,499457,499460,new,express,B D,D09,D13,D10 D12,Revised text names both B and D although native routes list D.
+244542,499887,499889,restoration,local,4,415,621,416,
+244657,500097,500100,restoration,local,6,608,613,609 610 611 612,
+244881,500542,500543,new,express,F M,D20,D17,D19 D18,
+244964,500711,500714,restoration,local,6,631,621,630 628 627 625 624 623 622,
+245409,501687,501689,cause,,,,,,Cause addressed with continued delays.
+245643,502235,502238,new,express,6 6X,631,621,630 628 627 625 624 623 622,
+246492,503941,503942,cause,,,,,,Cause addressed with continued delays.
+247497,506058,506059,restoration,express,A D,A15,A24,A16 A17 A18 A19 A20 A21 A22,An additional planned-work reminder concerns a different segment and is excluded.
+247646,506357,506358,new,express,6,621,631,622 623 624 625 627 628 630,
+248531,508249,508253,restoration,local,R W,R16,R23 Q01,R18 R19 R21 R22,R23 and Q01 are local and express platform families within the Canal Street complex.
+249094,509356,509357,new,express,E,G21,G14,G20 G19 G18 G16 G15,The first new express clause concerns E. A separate F clause names a different upstream station.
+249845,510840,510848,restoration,local,1,107,109,108,
+249893,510964,510965,cause,,,,,,Cause addressed with continued delays.
+250469,512726,512727,new,express,Q,D26,D35,D27 D29 D30 D32 D33 D34,
+250690,513155,513157,track,local,4 6,621,631,622 623 624 625 627 628 630,This is a track instruction for two routes whose regular stopping patterns can differ.
+250759,513281,513283,new,express,F,F35,F27,F34 F33 F32 F31 F29,
+250907,513576,513588,restored_track,local,A,A12,A15,A14,The prior text identifies 135 St as bypassed. The new text restores the local track.
+251605,515014,515018,new,local,6X,608,619,609 610 611 612 614 615 616 617 618,The screen missed a newly local downtown 6X section. A downtown short turn was also added.
+251637,515095,515098,new,express,B C,A24,A15,A22 A21 A20 A19 A18 A17 A16,
