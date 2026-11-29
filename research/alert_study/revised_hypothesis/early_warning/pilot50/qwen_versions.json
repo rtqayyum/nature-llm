@@ -1,0 +1,1706 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct-GGUF@bb5d59e06d9551d752d08b292a50eb208b07ab1f/Q4_K_M/llama.cpp-b12721",
+  "prompt_sha256": "82afac0b8f25ea2723d06b6dd2284f6a31579c3d2e47f34b043d4fb05f8b1eb5",
+  "outputs": [
+    {
+      "alert_id": "473387",
+      "event_id": "232048",
+      "key": "88c0adf3484c98145e3d3c62c406cc78f80c2fdfa38cf2f3175f9e7dff8dbb6e",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "473387",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 382,
+        "prompt_tokens_details": {
+          "cached_tokens": 358
+        },
+        "total_tokens": 384
+      }
+    },
+    {
+      "alert_id": "473391",
+      "event_id": "232048",
+      "key": "3458ca239dc5579366fabb9d0dde4d3c598056c8a477f9a47c9cf3bb89e7d7f4",
+      "source": "pilot_cpu",
+      "representative_alert_id": "473391",
+      "raw": "[[\"34 St-Penn Station\",\"local boundary\"],[\"14 St\",\"local boundary\"],[\"23 St\",\"reroute boundary\"],[\"1\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 418,
+        "total_tokens": 451,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "473623",
+      "event_id": "232174",
+      "key": "6aefde8215ceea236d7fe624f7ca47180e95c407f798bda5d421e29fb6c9d598",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "473623",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 390,
+        "prompt_tokens_details": {
+          "cached_tokens": 351
+        },
+        "total_tokens": 392
+      }
+    },
+    {
+      "alert_id": "473625",
+      "event_id": "232174",
+      "key": "3e8e7f0d59a4e7d456bd2f2bd8de829050285268611fb839b0627d5a051316da",
+      "source": "pilot_cpu",
+      "representative_alert_id": "473625",
+      "raw": "[[\"36 St\",\"express boundary\"],[\"DeKalb Av\",\"express boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 451,
+        "total_tokens": 469,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "473935",
+      "event_id": "232313",
+      "key": "7bdb8a083334369b27a6e9d43a1be014383393a48e78ea899d110cccc9592766",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "473935",
+      "raw": "[[\"W 4 St-Wash Sq\",\"express boundary\"],[\"34 St-Herald Sq\",\"express boundary\"],[\"14 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 421,
+        "prompt_tokens_details": {
+          "cached_tokens": 347
+        },
+        "total_tokens": 452
+      }
+    },
+    {
+      "alert_id": "473937",
+      "event_id": "232313",
+      "key": "0e51136531499de7872bde2a4de1f2a2ce8fb211959cd67a8e867f11ae7030e5",
+      "source": "pilot_cpu",
+      "representative_alert_id": "473937",
+      "raw": "[[\"14 St\",\"suspension boundary\"],[\"W 4 St\",\"local boundary\"],[\"Wash Sq\",\"local boundary\"],[\"34 St-Herald Sq\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 37,
+        "prompt_tokens": 407,
+        "total_tokens": 444,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "476533",
+      "event_id": "233559",
+      "key": "7464e443c47a5bebf0744c50bed143f1cd805a96296a7cbce27f266aee086259",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "476533",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 384,
+        "prompt_tokens_details": {
+          "cached_tokens": 351
+        },
+        "total_tokens": 386
+      }
+    },
+    {
+      "alert_id": "476536",
+      "event_id": "233559",
+      "key": "d87c7a86bc18a658438d8d290471e2e567318b525d48335986a9ac02803619ec",
+      "source": "pilot_cpu",
+      "representative_alert_id": "476536",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 386,
+        "total_tokens": 388,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "476760",
+      "event_id": "233656",
+      "key": "2a4b6424a61dd32cfee32a2ba13f31028387958718780172332d0c12dbd6e93b",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "476760",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 385,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 387
+      }
+    },
+    {
+      "alert_id": "476763",
+      "event_id": "233656",
+      "key": "074f7f44373ff5ba27bfa3503c7f599bc70095b798b206393d662989764da9f1",
+      "source": "pilot_cpu",
+      "representative_alert_id": "476763",
+      "raw": "[[\"Marcy Av\",\"express boundary\"],[\"Myrtle Av\",\"express boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 420,
+        "total_tokens": 437,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "alert_id": "478031",
+      "event_id": "234273",
+      "key": "b97795c988ad95c5bf5c3ffe7245708d6b554bef3cfb6d5468fc16e782b71b52",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "478031",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 386,
+        "prompt_tokens_details": {
+          "cached_tokens": 347
+        },
+        "total_tokens": 388
+      }
+    },
+    {
+      "alert_id": "478032",
+      "event_id": "234273",
+      "key": "b4975e465fc0cbd1d0a5c8280f39a35584c2931d2157f6b94355af9c59a31287",
+      "source": "pilot_cpu",
+      "representative_alert_id": "478032",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 386,
+        "total_tokens": 388,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "479479",
+      "event_id": "234899",
+      "key": "ff03e3af81db39f4c6240f676a5b74611f6c7acd5ac91a47c93ab7a46df6e555",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "479479",
+      "raw": "[[\"Astoria Blvd\",\"express boundary\"],[\"Queensboro Plaza\",\"express boundary\"],[\"Astoria Blvd\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 409,
+        "prompt_tokens_details": {
+          "cached_tokens": 345
+        },
+        "total_tokens": 434
+      }
+    },
+    {
+      "alert_id": "479482",
+      "event_id": "234899",
+      "key": "5c88f086c62b9e8961eb2409650b1d6751c82545c38ac0e1d248bebd27bfac88",
+      "source": "pilot_cpu",
+      "representative_alert_id": "479482",
+      "raw": "[[\"Astoria Blvd\",\"local boundary\"],[\"Queensboro Plaza\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 397,
+        "total_tokens": 415,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "480294",
+      "event_id": "235221",
+      "key": "d288c1bd01247548dcc0933e1a5abd51ef7e9636bb8978423473e6e3ac42c4fc",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "480294",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 384,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 386
+      }
+    },
+    {
+      "alert_id": "480300",
+      "event_id": "235221",
+      "key": "20495318c79fb5767920a679289e17e068829ed7ddcc236d1e2e550c577f5c61",
+      "source": "pilot_cpu",
+      "representative_alert_id": "480300",
+      "raw": "[[\"14 St-Union Sq\",\"express boundary\"],[\"Grand Central-42 St\",\"express boundary\"],[\"23 St-Baruch College\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 445,
+        "total_tokens": 478,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    {
+      "alert_id": "480322",
+      "event_id": "235235",
+      "key": "fa082e39506b97ecc945d171129c74dc7b82f5684d8d6d9280327de5292480a3",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "480322",
+      "raw": "[[\"Hunts Point Av\",\"express boundary\"],[\"3 Av/138 St\",\"express boundary\"],[\"3 Av/138 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 411,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        },
+        "total_tokens": 444
+      }
+    },
+    {
+      "alert_id": "480332",
+      "event_id": "235235",
+      "key": "0b7fcdfbb901c82df531da76741ba4b86f5cad2e511731036df140cc76db60bd",
+      "source": "pilot_cpu",
+      "representative_alert_id": "480332",
+      "raw": "[[\"Hunts Point Av\",\"local boundary\"],[\"3 Av/138 St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 414,
+        "total_tokens": 436,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "481067",
+      "event_id": "235636",
+      "key": "9b7c1655c8c5fa21a74e9f5c71c08303e92b583a3034cdadf9d140c9ebd9ccde",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "481067",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 385,
+        "prompt_tokens_details": {
+          "cached_tokens": 361
+        },
+        "total_tokens": 387
+      }
+    },
+    {
+      "alert_id": "481073",
+      "event_id": "235636",
+      "key": "cf28250b811b118242580e5da448932624aae4be1a4b3cf7c8e8c4aa709e1e92",
+      "source": "pilot_cpu",
+      "representative_alert_id": "481073",
+      "raw": "[[\"Wakefield-241 St\",\"express boundary\"],[\"Gun Hill Rd\",\"express boundary\"],[\"233 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 29,
+        "prompt_tokens": 447,
+        "total_tokens": 476,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "482502",
+      "event_id": "236296",
+      "key": "42b4d88094d694abba66fbe530d322cfbb347987bb9069e1e20ee608e3dacbae",
+      "source": "pilot_cpu",
+      "representative_alert_id": "482502",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 391,
+        "total_tokens": 393,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "482506",
+      "event_id": "236296",
+      "key": "68ce2b08dd2b974db2442dee4222e5ff7605a0a6982394c42cb84f70f8db7cea",
+      "source": "pilot_cpu",
+      "representative_alert_id": "482506",
+      "raw": "[[\"Myrtle Av\",\"suspension boundary\"],[\"Middle Village-Metropolitan Av\",\"suspension boundary\"],[\"Marcy Av\",\"local boundary\"],[\"Myrtle Av\",\"skipped\"],[\"Middle Village-Metropolitan Av\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 429,
+        "total_tokens": 477,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "483385",
+      "event_id": "236664",
+      "key": "ea545446ce2ca232d5948537e85103c2f38628a7235cef731b28985283adbc92",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "483385",
+      "raw": "[[\"Kings Hwy\",\"express boundary\"],[\"59 St\",\"express boundary\"],[\"20 Av\",\"suspension boundary\"],[\"20 Av\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 406,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 439
+      }
+    },
+    {
+      "alert_id": "483388",
+      "event_id": "236664",
+      "key": "96fee9d81149af293c70fcac40e2d09c788056205ede6d272da42fd117362d25",
+      "source": "pilot_cpu",
+      "representative_alert_id": "483388",
+      "raw": "[[\"Kings Hwy\",\"local boundary\"],[\"59 St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 398,
+        "total_tokens": 415,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "483418",
+      "event_id": "236681",
+      "key": "db8433df894864eada7afd363d51f4a97b145ec0e744d2b9c23a2c3b47f0b744",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "483418",
+      "raw": "[[\"18 Av\",\"skipped\"],[\"Kings Hwy\",\"express boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 413,
+        "prompt_tokens_details": {
+          "cached_tokens": 359
+        },
+        "total_tokens": 430
+      }
+    },
+    {
+      "alert_id": "483420",
+      "event_id": "236681",
+      "key": "67edfb3c7aa8a145214c776a942ac58e5bf16269801558ba87675ae065de3167",
+      "source": "pilot_cpu",
+      "representative_alert_id": "483420",
+      "raw": "[[\"18 Av\",\"local boundary\"],[\"Kings Hwy\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 408,
+        "total_tokens": 425,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "484627",
+      "event_id": "237250",
+      "key": "e8632617510a67d5bd28c90cc5804bc5dafe89121836e1e92c9882dae83e7097",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "484627",
+      "raw": "[[\"Hoyt St\",\"suspension boundary\"],[\"Nevins St\",\"reroute boundary\"],[\"149 St-Grand Concourse\",\"reroute boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 437,
+        "prompt_tokens_details": {
+          "cached_tokens": 345
+        },
+        "total_tokens": 472
+      }
+    },
+    {
+      "alert_id": "484629",
+      "event_id": "237250",
+      "key": "e1a1d6332f5b06c7aa3b82f40a62c3f4c875aa76a6d67cee3e987ca361c3f63c",
+      "source": "pilot_cpu",
+      "representative_alert_id": "484629",
+      "raw": "[[\"Franklin Av-Medgar Evers College\",\"express boundary\"],[\"Atlantic Av-Barclays Ctr\",\"express boundary\"],[\"Hoyt St\",\"suspension boundary\"],[\"Nevins St\",\"reroute boundary\"],[\"149 St-Grand Concourse\",\"reroute boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 59,
+        "prompt_tokens": 494,
+        "total_tokens": 553,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "484650",
+      "event_id": "237264",
+      "key": "d6a9fa1efc3a52995cd6332c5a8b0442191b652a176695273989c2f039fa4918",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "484650",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 375,
+        "prompt_tokens_details": {
+          "cached_tokens": 353
+        },
+        "total_tokens": 377
+      }
+    },
+    {
+      "alert_id": "484653",
+      "event_id": "237264",
+      "key": "51eea571384ea1e312929631b2721c4f08729b981192a50dc7f5b62dfb25d612",
+      "source": "pilot_cpu",
+      "representative_alert_id": "484653",
+      "raw": "[[\"Brighton Beach\",\"express boundary\"],[\"Kings Hwy\",\"express boundary\"],[\"Avenue U\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 400,
+        "total_tokens": 424,
+        "prompt_tokens_details": {
+          "cached_tokens": 347
+        }
+      }
+    },
+    {
+      "alert_id": "485530",
+      "event_id": "237708",
+      "key": "1b1a178f0e1c030933015651978c2ce93d6e2686302d59b14df0ce004e2db38b",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "485530",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 378,
+        "prompt_tokens_details": {
+          "cached_tokens": 356
+        },
+        "total_tokens": 380
+      }
+    },
+    {
+      "alert_id": "485531",
+      "event_id": "237708",
+      "key": "2343e29173b65289141037911faed91e62550e9bfb909be5977a434d8c9caccc",
+      "source": "pilot_cpu",
+      "representative_alert_id": "485531",
+      "raw": "[[\"59 St-Columbus Circle\",\"local boundary\"],[\"145 St\",\"local boundary\"],[\"125 St\",\"suspension boundary\"],[\"125 St\",\"reroute boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 408,
+        "total_tokens": 449,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "486169",
+      "event_id": "238014",
+      "key": "bee0efce23c799b8647442706c8953c8089bea9e8d1719290f29d141735dd2e9",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "486169",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 384,
+        "prompt_tokens_details": {
+          "cached_tokens": 345
+        },
+        "total_tokens": 386
+      }
+    },
+    {
+      "alert_id": "486170",
+      "event_id": "238014",
+      "key": "2ebc2e17d37aef916932bc85fc529689d9bcce5c3820eb7b6960fdc2d3b2fe74",
+      "source": "pilot_cpu",
+      "representative_alert_id": "486170",
+      "raw": "[[\"125 St\",\"local boundary\"],[\"59 St-Columbus Circle\",\"local boundary\"],[\"59 St-Columbus Circle\",\"reroute boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 421,
+        "total_tokens": 455,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "487063",
+      "event_id": "238435",
+      "key": "52eb0d7a0eef1d98cdb406014990a6047b024db5bb579ca5f951b575748c2a2a",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "487063",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 379,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 381
+      }
+    },
+    {
+      "alert_id": "487064",
+      "event_id": "238435",
+      "key": "2ec959d9fb00cef49b3fc3d9c3795db09bea9e5e2ee6fa35e613fa298faec2c1",
+      "source": "pilot_cpu",
+      "representative_alert_id": "487064",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 378,
+        "total_tokens": 380,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "487502",
+      "event_id": "238645",
+      "key": "591e56627916054edf4a035bce9ce0d86c3665c90971210c997e1c6c50af5562",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "487502",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 377,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 379
+      }
+    },
+    {
+      "alert_id": "487504",
+      "event_id": "238645",
+      "key": "6774d751401e93a0b97c3cd91c709b0881c93580f1af21745875462dbf9000a8",
+      "source": "pilot_cpu",
+      "representative_alert_id": "487504",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 377,
+        "total_tokens": 379,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "489527",
+      "event_id": "239613",
+      "key": "db8d8a584b742a5bbf541aeb95a9c9d0e739672b3ef14043a9740ea450d12ec0",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "489527",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 377,
+        "prompt_tokens_details": {
+          "cached_tokens": 356
+        },
+        "total_tokens": 379
+      }
+    },
+    {
+      "alert_id": "489530",
+      "event_id": "239613",
+      "key": "5ee0d11f2cc09359da8a411c116af6e31a21c2f3f17927afa03ae4108ec5b47d",
+      "source": "pilot_cpu",
+      "representative_alert_id": "489530",
+      "raw": "[[\"Kings Hwy\",\"express boundary\"],[\"Prospect Park\",\"express boundary\"],[\"Beverley Rd\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 421,
+        "total_tokens": 446,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "490819",
+      "event_id": "240288",
+      "key": "169bf452b3f6a1effbb8962c5fc10fe3ca3979d388b23355d2c24d011e8d35dc",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "490819",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 381,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        },
+        "total_tokens": 383
+      }
+    },
+    {
+      "alert_id": "490822",
+      "event_id": "240288",
+      "key": "0992e18e639cdeabb314adcf17c7543d5cc53d99f97dbad1e08ba57504b33251",
+      "source": "pilot_cpu",
+      "representative_alert_id": "490822",
+      "raw": "[[\"Grand Central-42 St\",\"skipped\"],[\"14 St-Union Sq\",\"express boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 432,
+        "total_tokens": 455,
+        "prompt_tokens_details": {
+          "cached_tokens": 347
+        }
+      }
+    },
+    {
+      "alert_id": "490999",
+      "event_id": "240383",
+      "key": "321374e5b3d63b2c865a338737ccfeb468dd5fc7eaeba1904a3b3174589a8462",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "490999",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 380,
+        "prompt_tokens_details": {
+          "cached_tokens": 347
+        },
+        "total_tokens": 382
+      }
+    },
+    {
+      "alert_id": "491001",
+      "event_id": "240383",
+      "key": "9908f84b6cb5930e81e01ae9ffc618532177f4ffa6d1b4bee6a19bab5a0075da",
+      "source": "pilot_cpu",
+      "representative_alert_id": "491001",
+      "raw": "[[\"59 St\",\"local boundary\"],[\"36 St\",\"local boundary\"],[\"36 St (Brooklyn)\",\"transfer\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 411,
+        "total_tokens": 437,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "494716",
+      "event_id": "242130",
+      "key": "f585348bde080292a12c2ca57e158a16119c1dccb2c446e7e26893f0105d3233",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "494716",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 380,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        },
+        "total_tokens": 382
+      }
+    },
+    {
+      "alert_id": "494719",
+      "event_id": "242130",
+      "key": "7901f69676616d66d8cae6a7449b90eb5f1accf4d191afa355f4f61f08321cae",
+      "source": "pilot_cpu",
+      "representative_alert_id": "494719",
+      "raw": "[[\"74 St-Broadway\",\"express boundary\"],[\"Mets-Willets Point\",\"local boundary\"],[\"74 St-Broadway\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 437,
+        "total_tokens": 470,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "494846",
+      "event_id": "242188",
+      "key": "592792113397e20992a9728981555fc6b8cd579d0b99417bf5d61187d6f887a7",
+      "source": "pilot_cpu",
+      "representative_alert_id": "494846",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 399,
+        "total_tokens": 401,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "494854",
+      "event_id": "242188",
+      "key": "242f9a5b46e5de95ae715db0f2b4dfd55df9a3a35db08b5a57be2133cb3f4d9d",
+      "source": "pilot_cpu",
+      "representative_alert_id": "494854",
+      "raw": "[[\"Jamaica Center-Parsons/Archer\",\"local boundary\"],[\"Queens Plaza\",\"local boundary\"],[\"Forest Hills-71 Av\",\"local boundary\"],[\"Jamaica-179 St\",\"skipped\"],[\"Jamaica-Van Wyck\",\"reroute boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 58,
+        "prompt_tokens": 475,
+        "total_tokens": 533,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "495506",
+      "event_id": "242465",
+      "key": "dcbf68ba4170d0e02454b0d9f3d63f61ac3a2fdeb50f64a6da5b4f87e7948cfe",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "495506",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 375,
+        "prompt_tokens_details": {
+          "cached_tokens": 353
+        },
+        "total_tokens": 377
+      }
+    },
+    {
+      "alert_id": "495515",
+      "event_id": "242465",
+      "key": "4c240050d4916c44181d5666a4617105c484a6b92adf24b976bf53afbfc56fd0",
+      "source": "pilot_cpu",
+      "representative_alert_id": "495515",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 377,
+        "total_tokens": 379,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "496201",
+      "event_id": "242801",
+      "key": "f185cdaec3d157e1cdfb79518860977f9c633c1f018521d1f434491c617f5fd9",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "496201",
+      "raw": "[[\"Grand Central-42 St\",\"express boundary\"],[\"125 St\",\"express boundary\"],[\"51 St\",\"suspension boundary\"],[\"59 St\",\"boarding platform\"],[\"86 St\",\"boarding platform\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 435,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        },
+        "total_tokens": 479
+      }
+    },
+    {
+      "alert_id": "496204",
+      "event_id": "242801",
+      "key": "7aafd37b2abb3a32ae0b731858c98b8214d6f6be9b5bf6f9c6a9f456912d119f",
+      "source": "pilot_cpu",
+      "representative_alert_id": "496204",
+      "raw": "[[\"51 St\",\"suspension boundary\"],[\"Grand Central-42 St\",\"local boundary\"],[\"125 St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 409,
+        "total_tokens": 439,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "496791",
+      "event_id": "243106",
+      "key": "eecc3590236835620c02b9121390a9f5c300b3d22d1cad88d0a0f079b68768de",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "496791",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 387,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 389
+      }
+    },
+    {
+      "alert_id": "496795",
+      "event_id": "243106",
+      "key": "d8b584250621512114a77ddb294386ca94cf5839a86070db3503f588ea0d4c32",
+      "source": "pilot_cpu",
+      "representative_alert_id": "496795",
+      "raw": "[[\"Chambers St\",\"local boundary\"],[\"96 St\",\"local boundary\"],[\"Nevins St\",\"reroute boundary\"],[\"149 St-GC\",\"reroute boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 474,
+        "total_tokens": 512,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "497225",
+      "event_id": "243291",
+      "key": "96906d11317cb826fcb43ddea614ef17d7a321c14fc06e12ccb60830885406ea",
+      "source": "pilot_cpu",
+      "representative_alert_id": "497225",
+      "raw": "[[\"168 St-Washington Hts\",\"suspension boundary\"],[\"137 St-City College\",\"suspension boundary\"],[\"145 St\",\"reroute boundary\"],[\"137 St-City College\",\"short turn\"],[\"168 St-Washington Hts\",\"short turn\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 465,
+        "total_tokens": 527,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "497228",
+      "event_id": "243291",
+      "key": "08941b0a93ee8157f8017a04c0c8ce536d7c376d8c490c7bbaf405291eef86dd",
+      "source": "pilot_cpu",
+      "representative_alert_id": "497228",
+      "raw": "[\n    [\"168 St-Washington Hts\",\"suspension boundary\"],\n    [\"137 St-City College\",\"suspension boundary\"],\n    [\"145 St\",\"reroute boundary\"],\n    [\"137 St-City College\",\"short turn\"],\n    [\"168 St-Washington Hts\",\"short turn\"],\n    [\"96 St\",\"local boundary\"],\n    [\"Chambers St\",\"local boundary\"]\n]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 494,
+        "total_tokens": 585,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "497645",
+      "event_id": "243493",
+      "key": "8a4c421afb9913b81e5e1a2d658c76c3e3ba852051ecf261d92c1f5a73c73510",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "497645",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 379,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        },
+        "total_tokens": 381
+      }
+    },
+    {
+      "alert_id": "497646",
+      "event_id": "243493",
+      "key": "c018ee440e4f9f25a8681e9581ee6762a12dc364af7b18f6bb9f9ff1baa58a1a",
+      "source": "pilot_cpu",
+      "representative_alert_id": "497646",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 381,
+        "total_tokens": 383,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "497768",
+      "event_id": "243556",
+      "key": "071ec87426284a113e9e726102b120aba38fab65792ab094d74bb6ab75254e8e",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "497768",
+      "raw": "[[\"Grand Central-42 St\",\"express boundary\"],[\"14 St-Union Sq\",\"express boundary\"],[\"28 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 409,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 439
+      }
+    },
+    {
+      "alert_id": "497772",
+      "event_id": "243556",
+      "key": "b0e94a6becd40ee94f27f10a6451264af0e967589dccece7123f646b53a491be",
+      "source": "pilot_cpu",
+      "representative_alert_id": "497772",
+      "raw": "[[\"Grand Central-42 St\",\"local boundary\"],[\"14 St-Union Sq\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 404,
+        "total_tokens": 427,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        }
+      }
+    },
+    {
+      "alert_id": "499457",
+      "event_id": "244325",
+      "key": "05eaae45005034d3f375cc23ec5a8a4e624c20158a5c0eaebeb54a9deb3b11d4",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "499457",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 376,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 378
+      }
+    },
+    {
+      "alert_id": "499460",
+      "event_id": "244325",
+      "key": "7e2b6914e8993aaf180f80083a9bab9c5390047cec8f9d910e8c7745e65e4d35",
+      "source": "pilot_cpu",
+      "representative_alert_id": "499460",
+      "raw": "[[\"170 St\",\"express boundary\"],[\"145 St\",\"express boundary\"],[\"167 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 405,
+        "total_tokens": 432,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "499887",
+      "event_id": "244542",
+      "key": "4f3e8d2eb68a3d90d13e29516ee6dd512e8b4be9f0df975564b5356b70a8f320",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "499887",
+      "raw": "[[\"149 St-Grand Concourse\",\"express boundary\"],[\"125 St\",\"express boundary\"],[\"138 St-Grand Concourse\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 420,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 455
+      }
+    },
+    {
+      "alert_id": "499889",
+      "event_id": "244542",
+      "key": "01283a7c7ac998ce943893326238fdf55f1786bf8c1f5bd16207cac83223f1e4",
+      "source": "pilot_cpu",
+      "representative_alert_id": "499889",
+      "raw": "[[\"138 St-Grand Concourse\",\"suspension boundary\"],[\"149 St-Grand Concourse\",\"local boundary\"],[\"125 St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 37,
+        "prompt_tokens": 411,
+        "total_tokens": 448,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "alert_id": "500097",
+      "event_id": "244657",
+      "key": "73433babf2dfcb2f6077395240c0b2c65f6d40c0c7e1c65f9da79cb61c387ef6",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "500097",
+      "raw": "[[\"Parkchester\",\"express boundary\"],[\"Hunts Point Av\",\"express boundary\"],[\"Pelham Bay Park\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 407,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 432
+      }
+    },
+    {
+      "alert_id": "500100",
+      "event_id": "244657",
+      "key": "2ad9b142ff78d69ba4ba4c90c182f8d8ae1a1a06b0db6287bfcc68b06306a5bb",
+      "source": "pilot_cpu",
+      "representative_alert_id": "500100",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 388,
+        "total_tokens": 390,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "500542",
+      "event_id": "244881",
+      "key": "517954a48feb749bc4a7daeeb103aa7dd86938c70394fb584edf3481230f704c",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "500542",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 383,
+        "prompt_tokens_details": {
+          "cached_tokens": 360
+        },
+        "total_tokens": 385
+      }
+    },
+    {
+      "alert_id": "500543",
+      "event_id": "244881",
+      "key": "a59ea7697ed905faff3cbd47df6d8c6f589f3377274e37400e8fb67d3a2f90ad",
+      "source": "pilot_cpu",
+      "representative_alert_id": "500543",
+      "raw": "[[\"W 4 St-Wash Sq\",\"express boundary\"],[\"34 St-Herald Sq\",\"express boundary\"],[\"14 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 428,
+        "total_tokens": 459,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "500711",
+      "event_id": "244964",
+      "key": "008f1e5dda3f7142b0dd5419d9e572aee38244b6afc70a0147fa6135aec3caf9",
+      "source": "pilot_cpu",
+      "representative_alert_id": "500711",
+      "raw": "[[\"Grand Central-42 St\",\"express boundary\"],[\"125 St\",\"express boundary\"],[\"68 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 28,
+        "prompt_tokens": 435,
+        "total_tokens": 463,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "alert_id": "500714",
+      "event_id": "244964",
+      "key": "002beded91de71d7a4a9643f300c2bba52f0f4af22afba471a20c2c8b2ccdd05",
+      "source": "pilot_cpu",
+      "representative_alert_id": "500714",
+      "raw": "[[\"68 St-Hunter College\",\"transfer\"],[\"Grand Central-42 St\",\"local boundary\"],[\"125 St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 419,
+        "total_tokens": 449,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "alert_id": "501687",
+      "event_id": "245409",
+      "key": "b47229e83daaa2b5cde227bf51b8cc03a6ec9006276db4138f84faba58f53b1e",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "501687",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 379,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 381
+      }
+    },
+    {
+      "alert_id": "501689",
+      "event_id": "245409",
+      "key": "3b82018f094e3f4593272522e293668d33d752f210798d836c6fc73d88e76eb9",
+      "source": "pilot_cpu",
+      "representative_alert_id": "501689",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 381,
+        "total_tokens": 383,
+        "prompt_tokens_details": {
+          "cached_tokens": 347
+        }
+      }
+    },
+    {
+      "alert_id": "502235",
+      "event_id": "245643",
+      "key": "4e364ba4740e74198dea054101a0e1d55e0fbda8eb0447d4425b0f9227f02181",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "502235",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 382,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 384
+      }
+    },
+    {
+      "alert_id": "502238",
+      "event_id": "245643",
+      "key": "ab7d17d78de39006a618192a5ba58ac5c20df7ff61929d3fb10fb1b78035bb93",
+      "source": "pilot_cpu",
+      "representative_alert_id": "502238",
+      "raw": "[[\"Grand Central-42 St\",\"express boundary\"],[\"125 St\",\"express boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 466,
+        "total_tokens": 487,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "503941",
+      "event_id": "246492",
+      "key": "bb73e0a068bd9b4206caa01edbf29d740d578d562d77c853f61ee03bc53531bb",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "503941",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 378,
+        "prompt_tokens_details": {
+          "cached_tokens": 350
+        },
+        "total_tokens": 380
+      }
+    },
+    {
+      "alert_id": "503942",
+      "event_id": "246492",
+      "key": "0914e222ec5b0d9b1d3a26392e10bfddc66bf8bdf35b47684743ea0bbc74623f",
+      "source": "pilot_cpu",
+      "representative_alert_id": "503942",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 380,
+        "total_tokens": 382,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "506058",
+      "event_id": "247497",
+      "key": "d93e023929e4a6b4a2f71bb2c8b5a64a0c66354af7324c329769ddd50e458085",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "506058",
+      "raw": "[[\"125 St\",\"local boundary\"],[\"59 St-Columbus Circle\",\"local boundary\"],[\"125 St\",\"suspension boundary\"],[\"168 St\",\"suspension boundary\"],[\"135 St\",\"reroute boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 51,
+        "prompt_tokens": 445,
+        "prompt_tokens_details": {
+          "cached_tokens": 347
+        },
+        "total_tokens": 496
+      }
+    },
+    {
+      "alert_id": "506059",
+      "event_id": "247497",
+      "key": "69d8c3cf1f31fbd43744251c3e5068d5bd8bfe12a62aeb3635e2f61dd35c2a2d",
+      "source": "pilot_cpu",
+      "representative_alert_id": "506059",
+      "raw": "[[\"125 St\",\"express boundary\"],[\"59 St-Columbus Circle\",\"express boundary\"],[\"125 St\",\"local boundary\"],[\"168 St\",\"short turn\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 445,
+        "total_tokens": 483,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "506357",
+      "event_id": "247646",
+      "key": "4f30c7c3b404079bd351b1aa6f10b7803a804db10e48a9b44c3c058e25b47541",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "506357",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 381,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 383
+      }
+    },
+    {
+      "alert_id": "506358",
+      "event_id": "247646",
+      "key": "d520467113499528a60dc0c840855f146a8b87e0bd852cbf0fc5c5d0fbcdc7f4",
+      "source": "pilot_cpu",
+      "representative_alert_id": "506358",
+      "raw": "[[\"125 St\",\"express boundary\"],[\"Grand Central-42 St\",\"express boundary\"],[\"103 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 29,
+        "prompt_tokens": 410,
+        "total_tokens": 439,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    {
+      "alert_id": "508249",
+      "event_id": "248531",
+      "key": "76275e1c105e33171a0b3f1e0bd220b0a42ac8c49a33e33360cf9e03b6020a4e",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "508249",
+      "raw": "[[\"Times Sq-42 St\",\"express boundary\"],[\"Canal St\",\"express boundary\"],[\"23 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 416,
+        "prompt_tokens_details": {
+          "cached_tokens": 346
+        },
+        "total_tokens": 443
+      }
+    },
+    {
+      "alert_id": "508253",
+      "event_id": "248531",
+      "key": "ad121b9518f6326922e52c0d694ed43fa6ce67523e55fdb92565de3b58a958bd",
+      "source": "pilot_cpu",
+      "representative_alert_id": "508253",
+      "raw": "[[\"Times Sq-42 St\",\"local boundary\"],[\"Canal St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 400,
+        "total_tokens": 420,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "509356",
+      "event_id": "249094",
+      "key": "cc08f158550f5c499117fad451d692cb278c7f4a0ae18b7f09681a12452c40ce",
+      "source": "pilot_cpu",
+      "representative_alert_id": "509356",
+      "raw": "[[\"Jackson Heights-Roosevelt Av\",\"suspension boundary\"],[\"Jamaica Center-Parsons/Archer\",\"skipped\"],[\"Grand Av-Newtown\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 37,
+        "prompt_tokens": 427,
+        "total_tokens": 464,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "509357",
+      "event_id": "249094",
+      "key": "41f8a1b525b165d4107cbc1baed9e005584a32673ca0901ed31343c9a1203dfc",
+      "source": "pilot_cpu",
+      "representative_alert_id": "509357",
+      "raw": "[\n    [\"Queens Plaza\",\"express boundary\"],\n    [\"Jackson Heights-Roosevelt Av\",\"suspension boundary\"],\n    [\"Grand Av-Newtown\",\"suspension boundary\"],\n    [\"Jackson Heights-Roosevelt Av\",\"short turn\"]\n]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 492,
+        "total_tokens": 542,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "510840",
+      "event_id": "249845",
+      "key": "fb2cfd2543e82cf8799cef7bd828108d7a996f105eac045d780c3a204636b705",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "510840",
+      "raw": "[[\"215 St\",\"express boundary\"],[\"Dyckman St\",\"express boundary\"],[\"207 St\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 28,
+        "prompt_tokens": 420,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 448
+      }
+    },
+    {
+      "alert_id": "510848",
+      "event_id": "249845",
+      "key": "0d199b74430c23880e03f4c9987c446936bcf679e91b459617f163e782786ae4",
+      "source": "pilot_cpu",
+      "representative_alert_id": "510848",
+      "raw": "[[\"215 St\",\"local boundary\"],[\"Dyckman St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 20,
+        "prompt_tokens": 400,
+        "total_tokens": 420,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "510964",
+      "event_id": "249893",
+      "key": "ad8be7bb65d56be8f94169fde92f9abcc4be9fa9926b8d811eed53892ca4200f",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "510964",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 380,
+        "prompt_tokens_details": {
+          "cached_tokens": 364
+        },
+        "total_tokens": 382
+      }
+    },
+    {
+      "alert_id": "510965",
+      "event_id": "249893",
+      "key": "f5c6051b5bbb5fc1fa8e597062e9d53ca0c902f25f4061c48ce57d958806b437",
+      "source": "pilot_cpu",
+      "representative_alert_id": "510965",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 382,
+        "total_tokens": 384,
+        "prompt_tokens_details": {
+          "cached_tokens": 344
+        }
+      }
+    },
+    {
+      "alert_id": "512726",
+      "event_id": "250469",
+      "key": "2890eba86a4e7c671fe8ce967bd2406290986b0ab5f5ff976e3b95bc5a0ac346",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "512726",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 382,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 384
+      }
+    },
+    {
+      "alert_id": "512727",
+      "event_id": "250469",
+      "key": "feeeeab9fec2f7841f8b43b67275e2c424398e4eac21fd7789d416b3c2646198",
+      "source": "pilot_cpu",
+      "representative_alert_id": "512727",
+      "raw": "[[\"Prospect Park\",\"express boundary\"],[\"Kings Hwy\",\"express boundary\"],[\"Church Av\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 403,
+        "total_tokens": 426,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "513155",
+      "event_id": "250690",
+      "key": "d142504045ad97f8b2808403056ccb5923bc3bb9b87ceb1893efaffc2bc662e1",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "513155",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 378,
+        "prompt_tokens_details": {
+          "cached_tokens": 348
+        },
+        "total_tokens": 380
+      }
+    },
+    {
+      "alert_id": "513157",
+      "event_id": "250690",
+      "key": "ea451475efd8a0fe254a41ab232fc9ee07ef5005efbc5a4568ad8233c63ccf62",
+      "source": "pilot_cpu",
+      "representative_alert_id": "513157",
+      "raw": "[[\"125 St\",\"local boundary\"],[\"Grand Central-42 St\",\"local boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 408,
+        "total_tokens": 429,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "513281",
+      "event_id": "250759",
+      "key": "2b751f40cd6f498a8017704290d7bfa26207207a525650740cf59800e79a1eb1",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "513281",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 377,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 379
+      }
+    },
+    {
+      "alert_id": "513283",
+      "event_id": "250759",
+      "key": "4251bd2d2a42f6ad6e0a1f71e381c492b054d18671f9511612de2ded4a58e99f",
+      "source": "pilot_cpu",
+      "representative_alert_id": "513283",
+      "raw": "[[\"Kings Hwy\",\"express boundary\"],[\"Church Av\",\"express boundary\"],[\"Bay Pkwy\",\"skipped\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 397,
+        "total_tokens": 421,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "513576",
+      "event_id": "250907",
+      "key": "1c2b4f2eb24d4ba5d9381a5fc5796c631254d2295d954df57e6f6cb8504bffbd",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "513576",
+      "raw": "[[\"145 St\",\"express boundary\"],[\"125 St\",\"express boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 403,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        },
+        "total_tokens": 422
+      }
+    },
+    {
+      "alert_id": "513588",
+      "event_id": "250907",
+      "key": "cc88517989752c1943dea93437a1a177c9eacb54a411bba13d75f65b68c2ed85",
+      "source": "pilot_cpu",
+      "representative_alert_id": "513588",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 396,
+        "total_tokens": 398,
+        "prompt_tokens_details": {
+          "cached_tokens": 343
+        }
+      }
+    },
+    {
+      "alert_id": "515014",
+      "event_id": "251605",
+      "key": "25937eaae1cf6555f01258a7aa62572e8af51333f36f772d8b166390a4f7ae9e",
+      "source": "pilot_cpu",
+      "representative_alert_id": "515014",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 449,
+        "total_tokens": 451,
+        "prompt_tokens_details": {
+          "cached_tokens": 354
+        }
+      }
+    },
+    {
+      "alert_id": "515018",
+      "event_id": "251605",
+      "key": "d13e213a4a80fef01c1408d63c25757b728d4ac5128bb4ef7446252982d6fcd8",
+      "source": "pilot_cpu",
+      "representative_alert_id": "515018",
+      "raw": "[\n    [\"42 St\",\"express boundary\"],\n    [\"125 St\",\"express boundary\"],\n    [\"86 St\",\"suspension boundary\"],\n    [\"3 Av/138 St\",\"local boundary\"],\n    [\"Parkchester\",\"reroute boundary\"],\n    [\"149 St-Grand Concourse\",\"alternative service\"],\n    [\"2 Nevins St\",\"reroute boundary\"]\n]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 483,
+        "total_tokens": 563,
+        "prompt_tokens_details": {
+          "cached_tokens": 351
+        }
+      }
+    },
+    {
+      "alert_id": "515095",
+      "event_id": "251637",
+      "key": "d071dcabd104e0c0e2d68dd6d190f61db59517104c13352fb152cda3cc11c49e",
+      "source": "fixed_first_notice_shard",
+      "representative_alert_id": "515095",
+      "raw": "[]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 381,
+        "prompt_tokens_details": {
+          "cached_tokens": 345
+        },
+        "total_tokens": 383
+      }
+    },
+    {
+      "alert_id": "515098",
+      "event_id": "251637",
+      "key": "d8761cd7c4ab6d18043a94412abe63e9b5beb2709b4eb5ed888c087974521984",
+      "source": "pilot_cpu",
+      "representative_alert_id": "515098",
+      "raw": "[[\"59 St-Columbus Circle\",\"express boundary\"],[\"125 St\",\"express boundary\"],[\"116 St\",\"suspension boundary\"]]",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 435,
+        "total_tokens": 467,
+        "prompt_tokens_details": {
+          "cached_tokens": 345
+        }
+      }
+    }
+  ]
+}

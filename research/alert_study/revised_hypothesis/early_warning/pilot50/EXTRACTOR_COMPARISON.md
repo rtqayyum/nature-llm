@@ -1,0 +1,5 @@
+# Supplementary parser comparison on revised wording
+
+After reading the feed-coverage result and before computing the pilot count scores, add the previously published rule and Qwen station-role encodings to the current-text model as a supplementary comparison. The demand model, training months, intercept, penalty and scoring rows are those in MEASUREMENT.md. Each parser contributes a named-station bit and the same nine station-role bits at the scored complex. Compare current text, current text plus rules, and current text plus rules and Qwen. The primary previous-versus-current comparison uses a single fitted full-text model.
+
+Run the frozen prompt, verifier, quantized weights and CPU runtime on the selected adjacent messages. Reuse a first-notice output only for an exactly matching prompt, model, affected-route string, header and description key. Record the representative source ID for reused output. Coverage at unmentioned interior stations is an empirical property of these two extractors. Their features are distinct from the outcome-blind manual corridor used to define the diagnostic population.

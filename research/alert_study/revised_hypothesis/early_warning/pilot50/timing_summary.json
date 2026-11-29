@@ -1,0 +1,23 @@
+{
+  "at_left_boundary": 15,
+  "captured": 3414,
+  "consecutive_train_pairs": 29705,
+  "edits": 7,
+  "events_with_edit": 3,
+  "first_by_instruction": {
+    "new": {
+      "absent": 16,
+      "after": 5,
+      "before": 5
+    },
+    "restoration": {
+      "before": 14
+    }
+  },
+  "fresh": 3413,
+  "requested": 3416,
+  "sample": 50,
+  "scoped": 40,
+  "scoped_dates": 32,
+  "within_incident_distinct_compared_trains": 1090
+}

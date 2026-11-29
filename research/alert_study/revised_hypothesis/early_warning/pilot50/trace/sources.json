@@ -1,0 +1,27 @@
+{
+  "202601.zip": {
+    "bytes": 353829139,
+    "sha256": "8d579be9515f797739f0ff907576da44f25413bc677e1286a876696a71ae9755",
+    "url": "https://s3.amazonaws.com/tripdata/202601-citibike-tripdata.zip"
+  },
+  "trace-232174-fare-28.json": {
+    "bytes": 1874,
+    "sha256": "60809aec62c58b75da8152e962809ab5e2bd40bf76d1cc821cc505357d2e2625",
+    "url": "https://data.ny.gov/resource/5wq4-mkjj.json?transit_mode=subway&station_complex_id=28&transit_timestamp=2026-01-02T22%3A00%3A00&%24order=payment_method%2Cfare_class_category&%24limit=1000"
+  },
+  "trace-232174-fare-30.json": {
+    "bytes": 2269,
+    "sha256": "ff64cc5c16a32efd1bc806645172720179739c84a2b1c1dc718b3326401b3f21",
+    "url": "https://data.ny.gov/resource/5wq4-mkjj.json?transit_mode=subway&station_complex_id=30&transit_timestamp=2026-01-02T22%3A00%3A00&%24order=payment_method%2Cfare_class_category&%24limit=1000"
+  },
+  "trace-232174-fare-31.json": {
+    "bytes": 1461,
+    "sha256": "d8137904a0aecc4b29eee175d10b4ba4747c0d595d2a7f81e8d7d1c68c2d24de",
+    "url": "https://data.ny.gov/resource/5wq4-mkjj.json?transit_mode=subway&station_complex_id=31&transit_timestamp=2026-01-02T22%3A00%3A00&%24order=payment_method%2Cfare_class_category&%24limit=1000"
+  },
+  "trace-232174-fare-608.json": {
+    "bytes": 2287,
+    "sha256": "da91359e21060e47f063d4ce39f7142541ec4365ec74932566441dc4509aaecb",
+    "url": "https://data.ny.gov/resource/5wq4-mkjj.json?transit_mode=subway&station_complex_id=608&transit_timestamp=2026-01-02T22%3A00%3A00&%24order=payment_method%2Cfare_class_category&%24limit=1000"
+  }
+}

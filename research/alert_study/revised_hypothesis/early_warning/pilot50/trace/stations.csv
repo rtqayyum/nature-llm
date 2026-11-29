@@ -1,0 +1,5 @@
+event_id,previous_alert_id,revised_alert_id,hour,complex_id,station,fare_records,rail_entries,assigned_docks,bike_starts
+232174,473623,473625,2026-01-02T22:00:00-05:00,28,Union St,5,154,10,9
+232174,473623,473625,2026-01-02T22:00:00-05:00,30,Prospect Av,6,81,6,4
+232174,473623,473625,2026-01-02T22:00:00-05:00,31,25 St,4,43,5,0
+232174,473623,473625,2026-01-02T22:00:00-05:00,608,4 Av-9 St,6,218,5,11
