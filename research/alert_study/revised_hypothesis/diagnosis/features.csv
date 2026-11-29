@@ -1,0 +1,41 @@
+fit,mode,feature,train_nonzero,validation_nonzero,splits,bins
+operator,rail,qwen_named,1693,390,0,2
+operator,rail,alternative service,29,3,0,2
+operator,rail,boarding platform,72,15,0,2
+operator,rail,express boundary,599,152,0,2
+operator,rail,local boundary,328,78,0,2
+operator,rail,reroute boundary,232,43,0,2
+operator,rail,short turn,31,12,0,2
+operator,rail,skipped,311,84,0,2
+operator,rail,suspension boundary,271,65,0,2
+operator,rail,transfer,60,11,0,2
+operator,bike,qwen_named,1693,390,0,2
+operator,bike,alternative service,29,3,0,2
+operator,bike,boarding platform,72,15,0,2
+operator,bike,express boundary,599,152,0,2
+operator,bike,local boundary,328,78,0,2
+operator,bike,reroute boundary,232,43,0,2
+operator,bike,short turn,31,12,0,2
+operator,bike,skipped,311,84,0,2
+operator,bike,suspension boundary,271,65,0,2
+operator,bike,transfer,60,11,0,2
+lag_free,rail,qwen_named,1317,390,0,2
+lag_free,rail,alternative service,23,3,0,2
+lag_free,rail,boarding platform,55,15,0,2
+lag_free,rail,express boundary,472,152,0,2
+lag_free,rail,local boundary,264,78,0,2
+lag_free,rail,reroute boundary,182,43,0,2
+lag_free,rail,short turn,26,12,0,2
+lag_free,rail,skipped,228,84,0,2
+lag_free,rail,suspension boundary,205,65,0,2
+lag_free,rail,transfer,46,11,0,2
+lag_free,bike,qwen_named,1317,390,0,2
+lag_free,bike,alternative service,23,3,0,2
+lag_free,bike,boarding platform,55,15,0,2
+lag_free,bike,express boundary,472,152,0,2
+lag_free,bike,local boundary,264,78,0,2
+lag_free,bike,reroute boundary,182,43,0,2
+lag_free,bike,short turn,26,12,0,2
+lag_free,bike,skipped,228,84,0,2
+lag_free,bike,suspension boundary,205,65,0,2
+lag_free,bike,transfer,46,11,0,2

@@ -1,0 +1,5 @@
+fit,mode,training_rows,training_named,validation_named,qwen_splits,total_splits,frozen_predictions_matched
+operator,rail,190606,1693,390,0,1400,True
+operator,bike,190606,1693,390,0,1400,True
+lag_free,rail,146434,1317,390,0,1400,True
+lag_free,bike,146434,1317,390,0,1400,True

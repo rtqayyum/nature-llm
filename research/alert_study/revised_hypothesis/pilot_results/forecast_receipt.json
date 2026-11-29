@@ -1,0 +1,13 @@
+{
+  "files": {
+    "bike.csv.gz": "845e6c554bd5a4d51d8f2530c1a40aea7b11fbfbc864819e0b9737876623c27f",
+    "rail.csv.gz": "10c27d46e5fe5cf25a0826ba4384f904192c57357d4f5f157d85e64d79afcb5e"
+  },
+  "source_snapshots_sha256": "ec44dbbdaf9829ff8c0edcf6f15b07fa6e3bbc7113e1353e0966afbc7243b023",
+  "split": {
+    "complete_label_cutoff": "2026-05-01T00:00:00-04:00",
+    "purged_rows": 41,
+    "training_origins": 6379,
+    "training_rows": 190606
+  }
+}
