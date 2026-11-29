@@ -64,6 +64,22 @@ def score(root):
                                    changed_vs_stale=int(np.sum(pred[:, i] != pred[:, 2])),
                                    changed_vs_current=int(np.sum(pred[:, i] != pred[:, 3]))))
     save_csv(root / "scores.csv", scores)
+    # Descriptive sensitivity added after inspection of pooled pilot errors.
+    sensitivity = []
+    for mode in ("rail", "bike"):
+        differences = defaultdict(list)
+        for k in sorted(keys):
+            truth = float(panel[k][mode])
+            forecast = forecasts[*k, mode]
+            change = abs(float(forecast["current_text"]) - truth) - abs(float(forecast["stale_text"]) - truth)
+            differences[k[0]].append(change)
+        total = sum(sum(v) for v in differences.values())
+        n = sum(len(v) for v in differences.values())
+        for event, values in sorted(differences.items()):
+            sensitivity.append(dict(mode=mode, event_id=event, station_hours=len(values),
+                                    within_incident_mae_change=f"{np.mean(values):.10f}",
+                                    other_incidents_mae_change=f"{(total-sum(values))/(n-len(values)):.10f}"))
+    save_csv(root / "incident_sensitivity.csv", sensitivity)
 
 
 def timing(root):

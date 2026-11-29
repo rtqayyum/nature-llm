@@ -1,5 +1,7 @@
 # Forecasting subway entries and nearby bike departures after service alerts
 
+**Completed manuscript, 29 November 2026.** The paper incorporates the registered May comparison, 50-revision train replay and paired forecast diagnostic. The working sections below document the earlier analyses. [Read the completed paper](nyc_alert_forecasting.pdf) · [Editable Word manuscript](nyc_alert_forecasting.docx) · [Manuscript text](nyc_alert_forecasting.md)
+
 Working results section, 28 November 2026
 
 ## Data and forecast task

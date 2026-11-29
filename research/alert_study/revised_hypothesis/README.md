@@ -1,5 +1,7 @@
 # Revised study of operational updates and mobility forecasts
 
+**Decision, 29 November 2026.** The fixed NYC revision pilot and completed manuscript report descriptive train-feed clock ordering and mixed forecasting evidence. The registered May role comparison remains closed. The pilot gives no basis for a Nature Communications claim of superior demand forecasting or useful passenger-warning time. [Pilot results](early_warning/pilot50/README.md) · [Completed manuscript](../../../paper/nyc_alert_forecasting.pdf)
+
 Started 29 November 2026. January–May 2026 NYC, previously inspected August 2026 NYC and May 2025 Boston are development data. The completed transfer and May role studies keep their recorded outcomes.
 
 ## Hypothesis

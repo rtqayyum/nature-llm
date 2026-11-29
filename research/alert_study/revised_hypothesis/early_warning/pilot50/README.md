@@ -19,13 +19,15 @@ Coverage was 3,414 of 3,416 requested event–feed–minutes, with 3,413 usable 
 
 ## Forecast decision
 
+The [post hoc single-incident omission check](incident_sensitivity.csv) records the within-incident change and the pooled change after leaving that incident out. Lower error with revised wording occurred in 11 of 22 rail incidents and 15 of 22 bike incidents.
+
 The first fold trained on 29 station-hours from ten incidents in January–February. March, April and May supplied 28, 34 and 34 evaluation station-hours, respectively. Across those 96 hours from 22 incidents on 19 dates, switching only the available wording from the previous to the current notice lowered rail MAE from 122.0494 to 121.8163 and bike MAE from 19.5801 to 19.2216. The weekly baseline scored 83.8438 rail and 8.4583 bike. Adding rules yielded identical forecasts to current text. Adding Qwen changed the pooled errors to 121.4645 and 19.2211. The outcome-blind reader's localization is shared by all arms and conditions the diagnostic. The design contains no ordinary-hour negative sample, false-alarm operating point or independent confirmation.
 
 **Publication decision, 29 November 2026.** Report the timing audit and the negative forecast benchmark. Defer a Nature Communications submission on an incremental passenger-warning or forecasting-superiority claim. The data do not justify a larger-model campaign. The [separate registered first-notice study](../../../may_validation/scores/README.md) and [alert exposure record](../../../EXPOSURE.md) retain their original interpretation.
 
 ## Reproducing the measurements
 
-Use Python 3.12, numpy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, gtfs-realtime-bindings 1.0.0, protobuf 6.33.5 and libarchive-c 5.3 with a system libarchive. The archived tables and forecasts can be scored with only numpy and the Python standard library. The following commands run from the repository root. Use a writable cache and output directory of your choice. File digests detect changes to public inputs. Run the forecast with one BLAS thread to reproduce the saved precision.
+Use Python 3.12, numpy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, gtfs-realtime-bindings 1.0.0, protobuf 6.33.5 and libarchive-c 5.3 with a system libarchive. The archived tables and forecasts can be scored with only numpy and the Python standard library. The [completed paper](../../../../../paper/nyc_alert_forecasting.pdf) puts these measurements alongside the registered May comparison. The following commands run from the repository root. Use a writable cache and output directory of your choice. File digests detect changes to public inputs. Run the forecast with one BLAS thread to reproduce the saved precision.
 
 ```bash
 p=research/alert_study/revised_hypothesis/early_warning/pilot50

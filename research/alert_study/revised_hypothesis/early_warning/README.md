@@ -1,5 +1,7 @@
 # What does a service alert tell us before the train feed does?
 
+**Completed pilot, 29 November 2026.** We mapped 40 of 50 revisions and witnessed compatible same-train edits in three incidents. The full announced pattern was already visible before all 14 restorations. Revised wording gave smaller errors than stale wording on 96 evaluation hours, while weekly counts were more accurate for both modes. Defer a passenger-warning or forecasting-superiority claim. [Results and evidence](pilot50/README.md) · [Completed paper](../../../../paper/nyc_alert_forecasting.pdf)
+
 **Research options, 29 November 2026.** The recommended question is whether a published change of stopping pattern gives advance warning of where next-hour subway entries and nearby bike departures will depart from their usual levels. A transit operator can act on extra warning time. The same instruction can have little forecasting value once the train feed already shows the new stopping pattern.
 
 The six-domain transfer result was +0.00 points at reported precision. On 46,621 paired May station-hours, adding Qwen station roles to the full-text model changed zero saved predictions. A second model with a direct response to roles produced small, mixed March–May development results. A useful next experiment must distinguish information available in the message from information already available elsewhere. [Transfer record](../../../SPRINT_STATUS.md) · [May score comparison](../../may_validation/scores/README.md) · [Direct role correction](../sparse_correction/README.md)
