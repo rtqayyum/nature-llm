@@ -1,0 +1,62 @@
+[
+  {
+    "archive_sha256": "d455bf67443848059d83b3a19694587b60d2d2d5e23acca5205d3ab6495a0c9d",
+    "archive_url": "https://subwaydata.nyc/data/subwaydatanyc_2026-05-14_gtfsrt.tar.xz",
+    "event_id": "249986",
+    "feed": "ACE",
+    "previous_alert_id": "511148",
+    "revised_alert_id": "511150",
+    "revision_minute_utc": "2026-05-14T15:42:00+00:00",
+    "snapshots": {
+      "after": {
+        "download_utc": "2026-05-14T15:43:04.700000+00:00",
+        "member": "nycsubway_ACE_20260514T154304.700Z_culshekxtxrx.gtfsrt",
+        "member_sha256": "15172391579de37551da0ebd9e97ecbba7c102884d4792bd5d091697736205d6",
+        "producer_utc": "2026-05-14T15:43:01+00:00",
+        "trip_updates_with_stop_lists": {
+          "A": 36
+        }
+      },
+      "before": {
+        "download_utc": "2026-05-14T15:41:56.914000+00:00",
+        "member": "nycsubway_ACE_20260514T154156.914Z_psutro7bbka2.gtfsrt",
+        "member_sha256": "7ca938bbe10a81a7ccaceec32de3bfd3865a6760519edfbe1a748d577f1aa870",
+        "producer_utc": "2026-05-14T15:41:56+00:00",
+        "trip_updates_with_stop_lists": {
+          "A": 36
+        }
+      }
+    }
+  },
+  {
+    "archive_sha256": "bb2823fcf9d77014e665e66012b2c2e086ca0d4b64816673eed246ec499481d3",
+    "archive_url": "https://subwaydata.nyc/data/subwaydatanyc_2026-05-29_gtfsrt.tar.xz",
+    "event_id": "251909",
+    "feed": "1234567",
+    "previous_alert_id": "515715",
+    "revised_alert_id": "515738",
+    "revision_minute_utc": "2026-05-29T09:37:00+00:00",
+    "snapshots": {
+      "after": {
+        "download_utc": "2026-05-29T09:38:01.923000+00:00",
+        "member": "nycsubway_1234567_20260529T093801.923Z_acu2536uq3h7.gtfsrt",
+        "member_sha256": "00a9aeefd486cff43c08d1b7d33ac129e9a92cf097d057b8f1a86e088d07dde1",
+        "producer_utc": "2026-05-29T09:37:58+00:00",
+        "trip_updates_with_stop_lists": {
+          "1": 14,
+          "2": 21
+        }
+      },
+      "before": {
+        "download_utc": "2026-05-29T09:36:59.676000+00:00",
+        "member": "nycsubway_1234567_20260529T093659.676Z_fpbxyq23lyuv.gtfsrt",
+        "member_sha256": "2bc37c435b5e2955a0391fc57ade8af27c248f7e56c28fb5a37aa7b971cee4dd",
+        "producer_utc": "2026-05-29T09:36:55+00:00",
+        "trip_updates_with_stop_lists": {
+          "1": 14,
+          "2": 22
+        }
+      }
+    }
+  }
+]

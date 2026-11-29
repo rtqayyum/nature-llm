@@ -81,3 +81,7 @@ Full snapshots and pilot predictions are reproducible local outputs. This checkp
 ## Persistence-label review checkpoint
 
 A fixed internal reading of 32 development events showed why first state changes cannot automatically stand for instruction end times. Six of 24 change-flagged sample cases explicitly ended at least one instruction; eleven introduced new instructions. The proposed next target is instruction-specific reported restoration, with explicit ambiguity and censoring treatment. [Reviewed source messages](persistence/review/README.md) · [Supervision specification](persistence/INSTRUCTION_LABELS.md)
+
+## Early-warning feasibility
+
+Four raw train-feed snapshots bracket two published NYC endpoint revisions. This enables a development comparison of when new stopping instructions appear in each source and whether those instructions help forecast hour-ahead rail and bike volumes. [Evidence, research alternatives and recommended pilot](early_warning/README.md)
