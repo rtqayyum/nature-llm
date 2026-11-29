@@ -21,3 +21,7 @@ The existing alert sources support a reported-state task immediately. Whether th
 root=research/alert_study/revised_hypothesis/persistence
 python "$root/build_ledger.py" "$CACHE" "$root/ledger"
 ~~~
+
+## Completed internal review
+
+The 32-case stratified review found that first transitions mix newly added instructions, restoration, omitted wording and metadata changes. The proposed supervision unit is now a specific operational instruction, with an endpoint that explicitly reports its restoration or replacement. [Readings and source projections](review/README.md) · [Label specification](INSTRUCTION_LABELS.md)

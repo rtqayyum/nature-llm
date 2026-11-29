@@ -1,0 +1,33 @@
+event_id,stratum,first_alert_id,chosen_alert_id,final_alert_id,category,final_explicit_delay,reading
+240145,native0_roles0,490580,490600,490600,cause_addressed_delays_remain,1,The signal problem is described as addressed; delays remain explicit. No special station instruction was initially stated.
+246929,native0_roles0,504888,504896,504896,cause_addressed_delays_remain,1,The signal problem is described as addressed; downtown A/C delays remain explicit.
+243834,native0_roles0,498393,498395,498395,cause_addressed_delays_remain,1,The train was moved; F/G delays remain explicit.
+241840,native0_roles0,494149,494149,494149,no_interpretable_end,1,Only the initial signal-problem delay notice is archived.
+249933,native0_roles0,511033,511033,511033,no_interpretable_end,1,Only the initial signal-malfunction delay notice is archived.
+246200,native0_roles0,503367,503371,503371,cause_addressed_delays_remain,1,The response to the person in need occurred; B delays continue in both directions.
+232914,native0_roles0,475165,475165,475165,no_interpretable_end,1,Only one archived message already describes delays after removal of a train car.
+244699,native0_roles0,500183,500191,500191,cause_addressed_delays_remain,1,The disruptive-passenger response occurred; delays continue.
+233386,native0_roles1,476181,476185,476185,instruction_omitted,1,"The later message says the rail replacement concluded, with delays, and omits the express instruction without explicitly restoring station calls."
+242661,native0_roles1,495905,495906,495906,instruction_omitted,1,The later message says the police response occurred and omits both temporary termini; it does not explicitly restore the through service.
+235371,native0_roles1,480580,480582,480626,new_instruction,1,Temporary termini at Chambers St and 2 Av are added. The final message later restores regular service while delays remain.
+232793,native0_roles1,474919,474922,474940,new_instruction,1,The chosen update introduces a Sutphin Blvd skip and an express segment. The final update explicitly restores stopping at Sutphin Blvd while delays remain.
+249964,native0_roles1,511103,511129,511129,instruction_omitted,1,The later message says the mechanical problem was addressed; it omits the Chambers St terminus while delays remain.
+245522,native0_roles1,501933,501936,501936,explicit_instruction_restoration,1,"The update explicitly restores service from Brooklyn to Manhattan, addressing the earlier Brooklyn turnback, while delays remain."
+244436,native0_roles1,499682,499692,499692,instruction_omitted,1,The update says the switch problem was addressed; the Queensboro Plaza terminus disappears without explicit through-service restoration.
+235435,native0_roles1,480708,480710,480716,new_instruction,1,The update introduces express service from Kings Hwy to 59 St. The final message later reports regular service restored with delays.
+244912,native1_roles0,500601,500603,500633,new_instruction,1,The E express instruction is replaced by a reroute via M. The final message concerns different directions and routes and cannot certify complete closure of the original state.
+240806,native1_roles0,491943,491946,491946,partial_instruction_restoration,1,"Express stops resume on the original local segment, but the update does not explicitly address the lower-level boarding instruction. Delays remain."
+238149,native1_roles0,486440,486443,486443,explicit_instruction_restoration,1,The update explicitly restores regular stops for the rerouted N service while delays remain.
+232572,native1_roles0,474451,474452,474471,new_instruction,1,The chosen update introduces A/C and E reroutes and expands affected routes; the final message later restores scheduled stops with delays.
+238934,native1_roles0,488057,488120,488401,new_instruction,1,The 6 severe-delay state changes to delays plus local 6X operation. Storm recovery and delays remain in the final message.
+237696,native1_roles0,485500,485504,485518,new_instruction,1,The chosen update introduces an R reroute. The final message later explicitly restores regular service while delays remain.
+237650,native1_roles0,485414,485425,485425,explicit_instruction_restoration,1,The update explicitly restores regular Brooklyn stops for D/N after replacement of the rail; delays remain.
+247924,native1_roles0,506963,506971,506971,explicit_instruction_restoration,1,The update explicitly restores express stops for E/F on the original local segment; delays remain.
+234519,native1_roles1,478502,478503,478505,new_instruction,1,"The chosen update introduces an express segment. The final update later restores scheduled stops, with delays."
+245732,native1_roles1,502447,502449,502506,new_instruction,1,The chosen update introduces local A operation and an alternative for C service; the final message still reports C delays.
+237321,native1_roles1,484764,484787,484798,new_instruction,1,The chosen update adds J to affected routes and an M short turn at 2 Av; the final message still reports J/M delays.
+247128,native1_roles1,505325,505339,505348,different_instruction,1,The express segment for downtown 6 changes to local operation for 6X. This is a changed instruction while the switch problem persists.
+246660,native1_roles1,504308,504310,504338,metadata_only,0,"The chosen text repeats the initial operational instructions verbatim, while native fields add R and delays. The final message still describes rerouting and adds local N operation."
+243389,native1_roles1,497447,497450,497450,explicit_instruction_restoration,1,The update explicitly restores express stops between 96 St and 72 St after earlier local operation; delays remain.
+234171,native1_roles1,477827,477830,477830,instruction_omitted,1,The later message reports delays after rail replacement and omits the express instruction without explicitly restoring scheduled stops.
+245640,native1_roles1,502228,502229,502232,new_instruction,1,The chosen update introduces an express segment. The final message later restores scheduled stops with delays.

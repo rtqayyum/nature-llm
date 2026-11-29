@@ -1,0 +1,16 @@
+{
+  "category_counts": {
+    "cause_addressed_delays_remain": 5,
+    "different_instruction": 1,
+    "explicit_instruction_restoration": 5,
+    "instruction_omitted": 5,
+    "metadata_only": 1,
+    "new_instruction": 11,
+    "no_interpretable_end": 3,
+    "partial_instruction_restoration": 1
+  },
+  "changed_sample": 24,
+  "final_explicit_delay": 31,
+  "sample_events": 32,
+  "sample_sha256": "0a1d9fdcda4fe8207ae0461e08369cf1f6b6700d2fda5a9a72c02f8fdfef5a05"
+}

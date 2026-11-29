@@ -77,3 +77,7 @@ python "$root/pilot.py" "$CACHE" "$root/development_updates/snapshots.jsonl" "$r
 ~~~
 
 Full snapshots and pilot predictions are reproducible local outputs. This checkpoint publishes source receipts, diagnostic tables, scores and code.
+
+## Persistence-label review checkpoint
+
+A fixed internal reading of 32 development events showed why first state changes cannot automatically stand for instruction end times. Six of 24 change-flagged sample cases explicitly ended at least one instruction; eleven introduced new instructions. The proposed next target is instruction-specific reported restoration, with explicit ambiguity and censoring treatment. [Reviewed source messages](persistence/review/README.md) · [Supervision specification](persistence/INSTRUCTION_LABELS.md)
