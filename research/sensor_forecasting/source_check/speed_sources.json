@@ -1,0 +1,205 @@
+{
+  "scope": "development source availability only",
+  "england": {
+    "metadata_url": "https://webtris.nationalhighways.co.uk/api/v1.0/sites",
+    "metadata_sha256": "ff358e67ab1383c302752907024f52cafb77a1950dd948ff1967d8094e007070",
+    "catalogue_rows": 20076,
+    "day": "2025-10-01",
+    "regions": [
+      {
+        "region": "Greater Manchester",
+        "radius_km": 25,
+        "catalogue_records": 1808,
+        "listed_active": 804,
+        "sample_road": "M602",
+        "probed_sites": 8
+      },
+      {
+        "region": "West Midlands",
+        "radius_km": 25,
+        "catalogue_records": 1836,
+        "listed_active": 866,
+        "sample_road": "M6",
+        "probed_sites": 8
+      }
+    ],
+    "samples": [
+      {
+        "region": "Greater Manchester",
+        "site_id": "1809",
+        "site_name": "M602/6056B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1809&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "3f5d0b795a8591eee58911a991a24a1c930bb0169b2c0a7d4bbc9e841c88e725"
+      },
+      {
+        "region": "Greater Manchester",
+        "site_id": "1128",
+        "site_name": "M602/6055A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1128&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "8c9c15ed858ffaef2bb226a51617250c228c8603f2fa22dd843d251e44f7751a"
+      },
+      {
+        "region": "Greater Manchester",
+        "site_id": "4512",
+        "site_name": "M602/6053B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=4512&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "72cdefdd10a60153968551bbdb8a81f734a60d80854a0fd062cb05e403657d12"
+      },
+      {
+        "region": "Greater Manchester",
+        "site_id": "5688",
+        "site_name": "M602/6051A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=5688&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "259afe042fb9837c321031635675de768aeaaa7b908c9662e640f5937760892b"
+      },
+      {
+        "region": "Greater Manchester",
+        "site_id": "3326",
+        "site_name": "M602/6037B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=3326&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "3ebedb517117dcda2a6853d4ba15b185c4934c94a564d29bca7c334a61a7b1cd"
+      },
+      {
+        "region": "Greater Manchester",
+        "site_id": "3509",
+        "site_name": "M602/6034A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=3509&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "e027c17d4f0f75007fc82a00872ca24fd1b3c4e9b2a19a4a2675fdd7cc553b3d"
+      },
+      {
+        "region": "Greater Manchester",
+        "site_id": "1563",
+        "site_name": "M602/6029B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1563&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "603519b8617df62aa20a6a7ad6a54b90237022b97973e76e0fb4adea5834dd06"
+      },
+      {
+        "region": "Greater Manchester",
+        "site_id": "4427",
+        "site_name": "M602/6028A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=4427&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "a57ad9ba3a61249b105f844fd57d51052561ce6c143040ff3fde6022cd381f98"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "2965",
+        "site_name": "M6/5834A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=2965&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 0,
+        "sha256": "a4cf30509a6ad956cb3610148e32b78bce6f133d9bccb068fc54d0618fa72702"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "4749",
+        "site_name": "M6/5832B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=4749&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 0,
+        "sha256": "9061ad7dd6fbe631a6a71bb73ecbeb27fdd1c4f666438a932d593c84dc3408d6"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "1366",
+        "site_name": "M6/5831A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1366&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 0,
+        "sha256": "4551b2bdf42545bc16a451459a44c2eeebb6f1882facd18e56f5b85612b0c36e"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "2418",
+        "site_name": "M6/5835B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=2418&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 94,
+        "sha256": "40b43db18fae7792d9d4d740473e38c08da4d9aade0b86ae4280fb6eda1b8aee"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "1712",
+        "site_name": "M6/5829B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1712&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 0,
+        "sha256": "452592d0803f88935c3f6b969497d7d524f982e4f94f2fc632a4ad357f9f63a5"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "5596",
+        "site_name": "M6/5826A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=5596&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 0,
+        "sha256": "abd2267938ec2d790ed9997a13e1e90a2ea8ed1c86e2e7ddcfa2f256a6664eb4"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "1675",
+        "site_name": "M6/5838A",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=1675&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 95,
+        "sha256": "09c974620a8f647d200e39eeb6566c14e135fdff3635ccc5bb7e778f2b35baa1"
+      },
+      {
+        "region": "West Midlands",
+        "site_id": "553",
+        "site_name": "M6/5826B",
+        "url": "https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=553&start_date=01102025&end_date=01102025&page=1&page_size=100",
+        "rows": 96,
+        "distinct_intervals": 96,
+        "positive_speed_and_observed_volume": 96,
+        "sha256": "987301b990ad2d2e8e028ab5eb6e1d6e83ef6ab932e5edec61792df7a86344a0"
+      }
+    ]
+  },
+  "madrid": {
+    "day": "2024-08-01",
+    "archive_sha256": "09179106e033820d627d1704314c0aa3208a597f1286f7f232b802595a7787be",
+    "categories": [
+      {
+        "type": "C30",
+        "positive_speed_and_observed_flow_site_quarters": 10279,
+        "distinct_monitor_ids": 116
+      },
+      {
+        "type": "M30",
+        "positive_speed_and_observed_flow_site_quarters": 25236,
+        "distinct_monitor_ids": 268
+      }
+    ]
+  }
+}

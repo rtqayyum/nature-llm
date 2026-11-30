@@ -1,0 +1,9 @@
+{
+  "source_sha256": "09179106e033820d627d1704314c0aa3208a597f1286f7f232b802595a7787be",
+  "raw_eligible": 55497,
+  "raw_onsets": 30,
+  "raw_sustained": 7,
+  "matched_operating_threshold_counts": 9,
+  "target_and_future_perturbation_issue_times": 3,
+  "tested_sites_per_issue": 64
+}

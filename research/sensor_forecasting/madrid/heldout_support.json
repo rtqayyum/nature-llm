@@ -1,0 +1,17 @@
+{
+  "planned_roads": 16,
+  "scored_roads": 16,
+  "planned_sites": 64,
+  "scored_sites": 60,
+  "sites_with_onsets": 6,
+  "roads_with_onsets": 5,
+  "days": 10,
+  "days_with_onsets": 9,
+  "eligible": 55497,
+  "site_onsets": 30,
+  "prevalence": 0.000540569760527596,
+  "sustained_eligible": 55109,
+  "sustained_site_onsets": 7,
+  "bootstrap_replicates": 500,
+  "largest_site_share_of_onsets": 0.3
+}
