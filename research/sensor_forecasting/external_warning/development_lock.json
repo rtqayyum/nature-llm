@@ -1,0 +1,39 @@
+{
+  "choice": "larger",
+  "rules": {
+    "calendar": {
+      "threshold": 0.18118864297866824,
+      "model_sha256": "d17af94e780114f6f0979fb9349263efb1a48e346ebc02756db8d3a6f28324e4"
+    },
+    "logistic": {
+      "threshold": 0.1303257392346859,
+      "model_sha256": "aa0e06023519dd462b173db56afc96dda83751f4fdc73b7dacbf13c859b5339e"
+    },
+    "reference": {
+      "threshold": 0.15549178421497345,
+      "model_sha256": "838dc6a7b3bade49bf32cc766bd592fb8be657e2eeb0b798c3ad56d53a427f12"
+    },
+    "extra": {
+      "threshold": 0.1580963283777237,
+      "model_sha256": "8bfffdf7b698dd9d64346e49c5ff0b269d73c71ef630242e095269822baaa89d"
+    },
+    "placement": {
+      "threshold": 0.1461153192818166,
+      "model_sha256": "ee1a93bc026a3a99f109482a490df29fb1e8bbcfe328becff0c73d030ae609ce"
+    },
+    "larger": {
+      "threshold": 0.26255674183368777,
+      "model_sha256": "e45f36910a2ac414ce452aa01545eff0808c358778737e075f3d0b2254df19d1"
+    }
+  },
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.3.5",
+  "development_table_sha256": "3989cfdb27d1a8aa9b29908ecdfd919b0a7fb581c37915ae7a460ded46f4aaa1",
+  "development_regions": [
+    "Madrid",
+    "Greater Manchester",
+    "West Midlands"
+  ],
+  "external_month": "2026-02",
+  "false_alert_allowance_per_section_day": 0.25
+}

@@ -1,0 +1,51 @@
+region,section,label_sites,eligible_quarters,observable_events,corroborated_starts_in_section
+Madrid,M-30 inner 000-005,7,2966,13,13
+Madrid,M-30 inner 005-010,7,2954,4,4
+Madrid,M-30 inner 010-015,6,2966,1,1
+Madrid,M-30 inner 015-020,5,2972,8,8
+Madrid,M-30 inner 020-025,6,2966,12,12
+Madrid,M-30 inner 025-030,5,2966,24,24
+Madrid,M-30 inner 030-035,2,2897,0,0
+Madrid,M-30 outer 000-005,6,2966,0,0
+Madrid,M-30 outer 005-010,6,2935,2,2
+Madrid,M-30 outer 010-015,5,2966,0,0
+Madrid,M-30 outer 015-020,6,2972,5,5
+Madrid,M-30 outer 020-025,6,2966,24,24
+Madrid,M-30 outer 025-030,7,2966,30,30
+Madrid,M-30 outer 030-035,2,2908,7,7
+Greater Manchester,M56 A 805-810,3,2838,9,9
+Greater Manchester,M56 A 810-815,4,2854,15,15
+Greater Manchester,M56 A 815-820,4,2830,2,2
+Greater Manchester,M56 B 805-810,4,2836,45,45
+Greater Manchester,M56 B 810-815,5,2854,39,39
+Greater Manchester,M56 B 815-820,1,0,0,0
+Greater Manchester,M60 A 910-915,5,2819,36,36
+Greater Manchester,M60 A 930-935,3,2833,4,4
+Greater Manchester,M60 A 935-940,2,2693,3,3
+Greater Manchester,M60 B 910-915,4,2831,2,2
+Greater Manchester,M60 B 925-930,1,0,0,0
+Greater Manchester,M60 B 930-935,4,2833,48,48
+Greater Manchester,M62 A 140-145,4,2811,38,38
+Greater Manchester,M62 A 155-160,3,2826,7,7
+Greater Manchester,M62 A 160-165,1,0,0,0
+Greater Manchester,M62 B 140-145,5,2827,4,4
+Greater Manchester,M62 B 155-160,0,0,0,0
+Greater Manchester,M62 B 160-165,3,2816,0,0
+West Midlands,M42 A 640-645,1,0,0,0
+West Midlands,M42 A 645-650,2,2854,1,1
+West Midlands,M42 A 650-655,2,2848,11,11
+West Midlands,M42 B 640-645,2,2666,18,18
+West Midlands,M42 B 645-650,3,2854,31,31
+West Midlands,M42 B 650-655,2,2797,7,7
+West Midlands,M5 A 700-705,2,2854,25,25
+West Midlands,M5 A 705-710,4,2854,16,16
+West Midlands,M5 A 710-715,5,2854,23,23
+West Midlands,M5 B 700-705,3,2854,49,49
+West Midlands,M5 B 705-710,4,2854,30,30
+West Midlands,M5 B 710-715,5,2854,30,30
+West Midlands,M6 A 575-580,2,2601,29,29
+West Midlands,M6 A 580-585,3,2545,32,32
+West Midlands,M6 A 585-590,3,2848,41,41
+West Midlands,M6 B 575-580,2,2755,6,6
+West Midlands,M6 B 580-585,2,2848,22,22
+West Midlands,M6 B 585-590,2,0,0,0

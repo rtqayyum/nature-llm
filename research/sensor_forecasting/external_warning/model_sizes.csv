@@ -1,0 +1,7 @@
+arm,size,size_unit,full_fit_local_cpu_wall_seconds
+calendar,672,time_of_week_rates,0.001
+logistic,59,coefficients_with_intercept,0.43
+reference,455,fitted_tree_nodes,0.29
+extra,455,fitted_tree_nodes,0.313
+placement,455,fitted_tree_nodes,0.283
+larger,7320,fitted_tree_nodes,0.999

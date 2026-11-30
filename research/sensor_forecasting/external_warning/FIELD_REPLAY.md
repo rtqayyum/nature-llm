@@ -1,0 +1,5 @@
+# Calendar-time diagnostic
+
+Specified after registering the primary comparison and before external accuracy or warning counts were accessed. The primary replay scores issue quarters with adequate future target observation and applies its cooldown on those opportunities. An actual warning system must advance its clock even when outcome measurements will later be missing.
+
+In a secondary replay, issue and suppress warnings across every calendar quarter using only the frozen scores, section identity, threshold and one-hour cooldown. Afterwards classify issuances on observable opportunities as hits or false alerts. Classify all other issuances as unverified. Report the total issued, verified false alerts and unverified alerts, with lower and upper false burden per full calendar section-day obtained by assigning every unverified alert to either extreme. This diagnostic cannot select or tune an investment. The allowance remains 0.25 per observable section-day in the registered primary comparison.

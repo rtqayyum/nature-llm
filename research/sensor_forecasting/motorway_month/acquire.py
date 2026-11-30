@@ -46,10 +46,11 @@ def item(region, route, way, mark, site_id, name, lat, lon, centre, family):
                 centre_km=math.hypot(x-cx,y-cy), family=family)
 
 
-def select_inventory(cache):
+def select_inventory(cache, centres=CENTRES, include_madrid=True):
     items = []
-    m = pd.read_csv(cache/"sites-2024-07.csv",sep=";")
-    for r in m.dropna(subset=["nombre","latitud","longitud"]).itertuples():
+    m = pd.read_csv(cache/"sites-2024-07.csv",sep=";") if include_madrid else None
+    madrid_sites = m.dropna(subset=["nombre","latitud","longitud"]).itertuples() if m is not None else ()
+    for r in madrid_sites:
         pm = re.fullmatch(r"PM([12])(\d{3})1",str(r.nombre))
         tunnel = re.fullmatch(r"(\d{2})([NX])C(\d{2})PM\d{2}",str(r.nombre))
         if pm and r.tipo_elem=="M30":
@@ -60,7 +61,7 @@ def select_inventory(cache):
             continue
         items.append(item("Madrid","M-30",way,marker,r.id,r.nombre,r.latitud,r.longitud,(40.4168,-3.7038),family))
     uk = json.loads((cache/"uk-sites.json").read_bytes())["sites"]
-    for region,(lat,lon,routes) in CENTRES.items():
+    for region,(lat,lon,routes) in centres.items():
         for r in uk:
             match = re.fullmatch(r"(M\d+)/(\d+)([AB])",str(r["Name"]))
             if not match or match[1] not in routes or r["Status"]!="Active" or not r.get("Latitude") or not r.get("Longitude"):
@@ -98,15 +99,15 @@ def select_inventory(cache):
     return sites,pd.DataFrame(statistics)
 
 
-def fetch_report(row, cache):
+def fetch_report(row, cache, start="25082025", end="30092025", folder="month_webtris"):
     """Use equivalent public hosts on transient failures; preserve original bytes and provenance."""
-    suffix = f"reports/daily?sites={row.id}&start_date=25082025&end_date=30092025&page=1&page_size=4000"
-    file = cache/"month_webtris"/f"{row.id}.json.gz"
+    suffix = f"reports/daily?sites={row.id}&start_date={start}&end_date={end}&page=1&page_size=4000"
+    file = cache/folder/f"{row.id}.json.gz"
     sourcefile = file.with_suffix(".source.json")
     if file.exists() and sourcefile.exists():
         raw = gzip.decompress(file.read_bytes())
         source = json.loads(sourcefile.read_text())
-        if sha(raw)!=source["sha256"]:
+        if sha(raw)!=source["sha256"] or not source["url"].endswith(suffix):
             raise ValueError(f"cached site hash mismatch: {row.id}")
     else:
         errors = []

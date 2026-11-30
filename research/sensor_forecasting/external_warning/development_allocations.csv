@@ -1,0 +1,252 @@
+region,hidden_parity,design,candidate_sites,rank,id,road,way,section
+Madrid,0,reference,36,1,6676,M-30,inner,M-30 inner 005-010
+Madrid,0,reference,36,2,6753,M-30,outer,M-30 outer 005-010
+Madrid,0,reference,36,3,3597,M-30,outer,M-30 outer 025-030
+Madrid,0,reference,36,4,6698,M-30,inner,M-30 inner 025-030
+Madrid,0,reference,36,5,3494,M-30,outer,M-30 outer 025-030
+Madrid,0,reference,36,6,3820,M-30,inner,M-30 inner 005-010
+Madrid,0,reference,36,7,6732,M-30,outer,M-30 outer 005-010
+Madrid,0,reference,36,8,6689,M-30,inner,M-30 inner 015-020
+Madrid,0,reference,36,9,6914,M-30,inner,M-30 inner 025-030
+Madrid,0,reference,36,10,3532,M-30,outer,M-30 outer 015-020
+Madrid,0,reference,36,11,6898,M-30,outer,M-30 outer 005-010
+Madrid,0,reference,36,12,3816,M-30,inner,M-30 inner 005-010
+Madrid,0,extra,36,1,6676,M-30,inner,M-30 inner 005-010
+Madrid,0,extra,36,2,6753,M-30,outer,M-30 outer 005-010
+Madrid,0,extra,36,3,3597,M-30,outer,M-30 outer 025-030
+Madrid,0,extra,36,4,6698,M-30,inner,M-30 inner 025-030
+Madrid,0,extra,36,5,3494,M-30,outer,M-30 outer 025-030
+Madrid,0,extra,36,6,3820,M-30,inner,M-30 inner 005-010
+Madrid,0,extra,36,7,6732,M-30,outer,M-30 outer 005-010
+Madrid,0,extra,36,8,6689,M-30,inner,M-30 inner 015-020
+Madrid,0,extra,36,9,6914,M-30,inner,M-30 inner 025-030
+Madrid,0,extra,36,10,3532,M-30,outer,M-30 outer 015-020
+Madrid,0,extra,36,11,6898,M-30,outer,M-30 outer 005-010
+Madrid,0,extra,36,12,3816,M-30,inner,M-30 inner 005-010
+Madrid,0,extra,36,13,6771,M-30,outer,M-30 outer 025-030
+Madrid,0,extra,36,14,6699,M-30,inner,M-30 inner 025-030
+Madrid,0,extra,36,15,3799,M-30,inner,M-30 inner 005-010
+Madrid,0,extra,36,16,6853,M-30,outer,M-30 outer 015-020
+Madrid,0,extra,36,17,6700,M-30,inner,M-30 inner 025-030
+Madrid,0,extra,36,18,6734,M-30,outer,M-30 outer 005-010
+Madrid,0,extra,36,19,6770,M-30,outer,M-30 outer 025-030
+Madrid,0,extra,36,20,3815,M-30,inner,M-30 inner 005-010
+Madrid,0,extra,36,21,3801,M-30,inner,M-30 inner 025-030
+Madrid,0,extra,36,22,6743,M-30,outer,M-30 outer 005-010
+Madrid,0,extra,36,23,3560,M-30,outer,M-30 outer 025-030
+Madrid,0,extra,36,24,6664,M-30,inner,M-30 inner 005-010
+Madrid,0,placement,36,1,3820,M-30,inner,M-30 inner 005-010
+Madrid,0,placement,36,2,6743,M-30,outer,M-30 outer 005-010
+Madrid,0,placement,36,3,3494,M-30,outer,M-30 outer 025-030
+Madrid,0,placement,36,4,6676,M-30,inner,M-30 inner 005-010
+Madrid,0,placement,36,5,6737,M-30,outer,M-30 outer 005-010
+Madrid,0,placement,36,6,1017,M-30,inner,M-30 inner 015-020
+Madrid,0,placement,36,7,3799,M-30,inner,M-30 inner 005-010
+Madrid,0,placement,36,8,6753,M-30,outer,M-30 outer 005-010
+Madrid,0,placement,36,9,3532,M-30,outer,M-30 outer 015-020
+Madrid,0,placement,36,10,3816,M-30,inner,M-30 inner 005-010
+Madrid,0,placement,36,11,6698,M-30,inner,M-30 inner 025-030
+Madrid,0,placement,36,12,6771,M-30,outer,M-30 outer 025-030
+Madrid,1,reference,41,1,7117,M-30,inner,M-30 inner 010-015
+Madrid,1,reference,41,2,3533,M-30,outer,M-30 outer 020-025
+Madrid,1,reference,41,3,6894,M-30,outer,M-30 outer 010-015
+Madrid,1,reference,41,4,6696,M-30,inner,M-30 inner 020-025
+Madrid,1,reference,41,5,6769,M-30,outer,M-30 outer 020-025
+Madrid,1,reference,41,6,6878,M-30,inner,M-30 inner 010-015
+Madrid,1,reference,41,7,6690,M-30,inner,M-30 inner 020-025
+Madrid,1,reference,41,8,6870,M-30,outer,M-30 outer 010-015
+Madrid,1,reference,41,9,6756,M-30,outer,M-30 outer 010-015
+Madrid,1,reference,41,10,6871,M-30,inner,M-30 inner 010-015
+Madrid,1,reference,41,11,3558,M-30,outer,M-30 outer 020-025
+Madrid,1,reference,41,12,6695,M-30,inner,M-30 inner 020-025
+Madrid,1,reference,41,13,10175,M-30,inner,M-30 inner 000-005
+Madrid,1,reference,41,14,6766,M-30,outer,M-30 outer 020-025
+Madrid,1,extra,41,1,7117,M-30,inner,M-30 inner 010-015
+Madrid,1,extra,41,2,3533,M-30,outer,M-30 outer 020-025
+Madrid,1,extra,41,3,6894,M-30,outer,M-30 outer 010-015
+Madrid,1,extra,41,4,6696,M-30,inner,M-30 inner 020-025
+Madrid,1,extra,41,5,6769,M-30,outer,M-30 outer 020-025
+Madrid,1,extra,41,6,6878,M-30,inner,M-30 inner 010-015
+Madrid,1,extra,41,7,6690,M-30,inner,M-30 inner 020-025
+Madrid,1,extra,41,8,6870,M-30,outer,M-30 outer 010-015
+Madrid,1,extra,41,9,6756,M-30,outer,M-30 outer 010-015
+Madrid,1,extra,41,10,6871,M-30,inner,M-30 inner 010-015
+Madrid,1,extra,41,11,3558,M-30,outer,M-30 outer 020-025
+Madrid,1,extra,41,12,6695,M-30,inner,M-30 inner 020-025
+Madrid,1,extra,41,13,10175,M-30,inner,M-30 inner 000-005
+Madrid,1,extra,41,14,6766,M-30,outer,M-30 outer 020-025
+Madrid,1,extra,41,15,6691,M-30,inner,M-30 inner 020-025
+Madrid,1,extra,41,16,6765,M-30,outer,M-30 outer 010-015
+Madrid,1,extra,41,17,6772,M-30,outer,M-30 outer 030-035
+Madrid,1,extra,41,18,6875,M-30,inner,M-30 inner 010-015
+Madrid,1,extra,41,19,6758,M-30,outer,M-30 outer 010-015
+Madrid,1,extra,41,20,6694,M-30,inner,M-30 inner 020-025
+Madrid,1,extra,41,21,6687,M-30,inner,M-30 inner 010-015
+Madrid,1,extra,41,22,6767,M-30,outer,M-30 outer 020-025
+Madrid,1,extra,41,23,6729,M-30,outer,M-30 outer 000-005
+Madrid,1,extra,41,24,6692,M-30,inner,M-30 inner 020-025
+Madrid,1,extra,41,25,3836,M-30,outer,M-30 outer 020-025
+Madrid,1,extra,41,26,6685,M-30,inner,M-30 inner 010-015
+Madrid,1,extra,41,27,6763,M-30,outer,M-30 outer 010-015
+Madrid,1,extra,41,28,6654,M-30,inner,M-30 inner 000-005
+Madrid,1,placement,41,1,6758,M-30,outer,M-30 outer 010-015
+Madrid,1,placement,41,2,6772,M-30,outer,M-30 outer 030-035
+Madrid,1,placement,41,3,10175,M-30,inner,M-30 inner 000-005
+Madrid,1,placement,41,4,6711,M-30,inner,M-30 inner 030-035
+Madrid,1,placement,41,5,6870,M-30,outer,M-30 outer 010-015
+Madrid,1,placement,41,6,7117,M-30,inner,M-30 inner 010-015
+Madrid,1,placement,41,7,3533,M-30,outer,M-30 outer 020-025
+Madrid,1,placement,41,8,6654,M-30,inner,M-30 inner 000-005
+Madrid,1,placement,41,9,6871,M-30,inner,M-30 inner 010-015
+Madrid,1,placement,41,10,6756,M-30,outer,M-30 outer 010-015
+Madrid,1,placement,41,11,6687,M-30,inner,M-30 inner 010-015
+Madrid,1,placement,41,12,6696,M-30,inner,M-30 inner 020-025
+Madrid,1,placement,41,13,6766,M-30,outer,M-30 outer 020-025
+Madrid,1,placement,41,14,6690,M-30,inner,M-30 inner 020-025
+Greater Manchester,0,reference,18,1,34,M56,A,M56 A 815-820
+Greater Manchester,0,reference,18,2,14641,M62,A,M62 A 155-160
+Greater Manchester,0,reference,18,3,1056,M56,B,M56 B 805-810
+Greater Manchester,0,reference,18,4,3736,M60,A,M60 A 935-940
+Greater Manchester,0,reference,18,5,2371,M56,B,M56 B 805-810
+Greater Manchester,0,reference,18,6,4609,M56,A,M56 A 805-810
+Greater Manchester,0,extra,18,1,34,M56,A,M56 A 815-820
+Greater Manchester,0,extra,18,2,14641,M62,A,M62 A 155-160
+Greater Manchester,0,extra,18,3,1056,M56,B,M56 B 805-810
+Greater Manchester,0,extra,18,4,3736,M60,A,M60 A 935-940
+Greater Manchester,0,extra,18,5,2371,M56,B,M56 B 805-810
+Greater Manchester,0,extra,18,6,4609,M56,A,M56 A 805-810
+Greater Manchester,0,extra,18,7,17635,M60,B,M60 B 925-930
+Greater Manchester,0,extra,18,8,14792,M62,A,M62 A 155-160
+Greater Manchester,0,extra,18,9,19584,M56,A,M56 A 815-820
+Greater Manchester,0,extra,18,10,3436,M56,B,M56 B 805-810
+Greater Manchester,0,extra,18,11,14691,M62,A,M62 A 155-160
+Greater Manchester,0,extra,18,12,5161,M56,A,M56 A 805-810
+Greater Manchester,0,placement,18,1,1056,M56,B,M56 B 805-810
+Greater Manchester,0,placement,18,2,5161,M56,A,M56 A 805-810
+Greater Manchester,0,placement,18,3,17635,M60,B,M60 B 925-930
+Greater Manchester,0,placement,18,4,2371,M56,B,M56 B 805-810
+Greater Manchester,0,placement,18,5,14641,M62,A,M62 A 155-160
+Greater Manchester,0,placement,18,6,284,M56,A,M56 A 805-810
+Greater Manchester,1,reference,39,1,3460,M56,B,M56 B 810-815
+Greater Manchester,1,reference,39,2,2790,M56,A,M56 A 810-815
+Greater Manchester,1,reference,39,3,4984,M56,B,M56 B 810-815
+Greater Manchester,1,reference,39,4,3929,M56,A,M56 A 810-815
+Greater Manchester,1,reference,39,5,14721,M62,A,M62 A 160-165
+Greater Manchester,1,reference,39,6,14770,M62,B,M62 B 160-165
+Greater Manchester,1,reference,39,7,17591,M60,B,M60 B 930-935
+Greater Manchester,1,reference,39,8,5565,M56,A,M56 A 810-815
+Greater Manchester,1,reference,39,9,2694,M56,B,M56 B 810-815
+Greater Manchester,1,reference,39,10,4508,M60,A,M60 A 930-935
+Greater Manchester,1,reference,39,11,5926,M56,B,M56 B 810-815
+Greater Manchester,1,reference,39,12,330,M56,A,M56 A 810-815
+Greater Manchester,1,reference,39,13,5243,M56,B,M56 B 810-815
+Greater Manchester,1,extra,39,1,3460,M56,B,M56 B 810-815
+Greater Manchester,1,extra,39,2,2790,M56,A,M56 A 810-815
+Greater Manchester,1,extra,39,3,4984,M56,B,M56 B 810-815
+Greater Manchester,1,extra,39,4,3929,M56,A,M56 A 810-815
+Greater Manchester,1,extra,39,5,14721,M62,A,M62 A 160-165
+Greater Manchester,1,extra,39,6,14770,M62,B,M62 B 160-165
+Greater Manchester,1,extra,39,7,17591,M60,B,M60 B 930-935
+Greater Manchester,1,extra,39,8,5565,M56,A,M56 A 810-815
+Greater Manchester,1,extra,39,9,2694,M56,B,M56 B 810-815
+Greater Manchester,1,extra,39,10,4508,M60,A,M60 A 930-935
+Greater Manchester,1,extra,39,11,5926,M56,B,M56 B 810-815
+Greater Manchester,1,extra,39,12,330,M56,A,M56 A 810-815
+Greater Manchester,1,extra,39,13,5243,M56,B,M56 B 810-815
+Greater Manchester,1,extra,39,14,17660,M60,B,M60 B 930-935
+Greater Manchester,1,extra,39,15,5803,M60,A,M60 A 930-935
+Greater Manchester,1,extra,39,16,14624,M62,B,M62 B 160-165
+Greater Manchester,1,extra,39,17,3553,M60,B,M60 B 930-935
+Greater Manchester,1,extra,39,18,17585,M60,A,M60 A 930-935
+Greater Manchester,1,extra,39,19,14703,M62,A,M62 A 160-165
+Greater Manchester,1,extra,39,20,1978,M60,B,M60 B 930-935
+Greater Manchester,1,extra,39,21,17242,M62,B,M62 B 160-165
+Greater Manchester,1,extra,39,22,17550,M62,A,M62 A 140-145
+Greater Manchester,1,extra,39,23,18085,M62,B,M62 B 140-145
+Greater Manchester,1,extra,39,24,17258,M60,B,M60 B 910-915
+Greater Manchester,1,extra,39,25,18160,M62,A,M62 A 140-145
+Greater Manchester,1,extra,39,26,18127,M62,B,M62 B 140-145
+Greater Manchester,1,placement,39,1,3460,M56,B,M56 B 810-815
+Greater Manchester,1,placement,39,2,17591,M60,B,M60 B 930-935
+Greater Manchester,1,placement,39,3,2790,M56,A,M56 A 810-815
+Greater Manchester,1,placement,39,4,2694,M56,B,M56 B 810-815
+Greater Manchester,1,placement,39,5,14770,M62,B,M62 B 160-165
+Greater Manchester,1,placement,39,6,17585,M60,A,M60 A 930-935
+Greater Manchester,1,placement,39,7,5565,M56,A,M56 A 810-815
+Greater Manchester,1,placement,39,8,17660,M60,B,M60 B 930-935
+Greater Manchester,1,placement,39,9,5243,M56,B,M56 B 810-815
+Greater Manchester,1,placement,39,10,3929,M56,A,M56 A 810-815
+Greater Manchester,1,placement,39,11,14721,M62,A,M62 A 160-165
+Greater Manchester,1,placement,39,12,5926,M56,B,M56 B 810-815
+Greater Manchester,1,placement,39,13,4984,M56,B,M56 B 810-815
+West Midlands,0,reference,23,1,141,M5,A,M5 A 705-710
+West Midlands,0,reference,23,2,2347,M5,B,M5 B 705-710
+West Midlands,0,reference,23,3,10265,M42,A,M42 A 645-650
+West Midlands,0,reference,23,4,10560,M42,B,M42 B 645-650
+West Midlands,0,reference,23,5,13303,M42,B,M42 B 645-650
+West Midlands,0,reference,23,6,4185,M6,B,M6 B 585-590
+West Midlands,0,reference,23,7,5915,M6,A,M6 A 585-590
+West Midlands,0,reference,23,8,18167,M5,A,M5 A 705-710
+West Midlands,0,extra,23,1,141,M5,A,M5 A 705-710
+West Midlands,0,extra,23,2,2347,M5,B,M5 B 705-710
+West Midlands,0,extra,23,3,10265,M42,A,M42 A 645-650
+West Midlands,0,extra,23,4,10560,M42,B,M42 B 645-650
+West Midlands,0,extra,23,5,13303,M42,B,M42 B 645-650
+West Midlands,0,extra,23,6,4185,M6,B,M6 B 585-590
+West Midlands,0,extra,23,7,5915,M6,A,M6 A 585-590
+West Midlands,0,extra,23,8,18167,M5,A,M5 A 705-710
+West Midlands,0,extra,23,9,18156,M5,B,M5 B 705-710
+West Midlands,0,extra,23,10,4403,M42,A,M42 A 645-650
+West Midlands,0,extra,23,11,18103,M5,B,M5 B 705-710
+West Midlands,0,extra,23,12,18185,M5,A,M5 A 705-710
+West Midlands,0,extra,23,13,11310,M42,B,M42 B 645-650
+West Midlands,0,extra,23,14,18082,M5,A,M5 A 705-710
+West Midlands,0,extra,23,15,18176,M5,B,M5 B 705-710
+West Midlands,0,extra,23,16,561,M42,B,M42 B 645-650
+West Midlands,0,placement,23,1,2347,M5,B,M5 B 705-710
+West Midlands,0,placement,23,2,10265,M42,A,M42 A 645-650
+West Midlands,0,placement,23,3,10560,M42,B,M42 B 645-650
+West Midlands,0,placement,23,4,4185,M6,B,M6 B 585-590
+West Midlands,0,placement,23,5,5915,M6,A,M6 A 585-590
+West Midlands,0,placement,23,6,18103,M5,B,M5 B 705-710
+West Midlands,0,placement,23,7,11310,M42,B,M42 B 645-650
+West Midlands,0,placement,23,8,18176,M5,B,M5 B 705-710
+West Midlands,1,reference,28,1,1189,M6,A,M6 A 580-585
+West Midlands,1,reference,28,2,729,M6,B,M6 B 580-585
+West Midlands,1,reference,28,3,5703,M6,A,M6 A 580-585
+West Midlands,1,reference,28,4,18163,M5,B,M5 B 710-715
+West Midlands,1,reference,28,5,553,M6,B,M6 B 580-585
+West Midlands,1,reference,28,6,18153,M5,A,M5 A 710-715
+West Midlands,1,reference,28,7,567,M42,A,M42 A 650-655
+West Midlands,1,reference,28,8,1675,M6,A,M6 A 580-585
+West Midlands,1,reference,28,9,1398,M6,A,M6 A 580-585
+West Midlands,1,reference,28,10,18164,M5,B,M5 B 710-715
+West Midlands,1,extra,28,1,1189,M6,A,M6 A 580-585
+West Midlands,1,extra,28,2,729,M6,B,M6 B 580-585
+West Midlands,1,extra,28,3,5703,M6,A,M6 A 580-585
+West Midlands,1,extra,28,4,18163,M5,B,M5 B 710-715
+West Midlands,1,extra,28,5,553,M6,B,M6 B 580-585
+West Midlands,1,extra,28,6,18153,M5,A,M5 A 710-715
+West Midlands,1,extra,28,7,567,M42,A,M42 A 650-655
+West Midlands,1,extra,28,8,1675,M6,A,M6 A 580-585
+West Midlands,1,extra,28,9,1398,M6,A,M6 A 580-585
+West Midlands,1,extra,28,10,18164,M5,B,M5 B 710-715
+West Midlands,1,extra,28,11,18158,M5,A,M5 A 710-715
+West Midlands,1,extra,28,12,1633,M42,B,M42 B 650-655
+West Midlands,1,extra,28,13,11581,M42,A,M42 A 650-655
+West Midlands,1,extra,28,14,4400,M5,A,M5 A 710-715
+West Midlands,1,extra,28,15,10722,M42,B,M42 B 640-645
+West Midlands,1,extra,28,16,1011,M5,B,M5 B 700-705
+West Midlands,1,extra,28,17,341,M5,A,M5 A 700-705
+West Midlands,1,extra,28,18,10733,M42,A,M42 A 640-645
+West Midlands,1,extra,28,19,105,M42,B,M42 B 650-655
+West Midlands,1,placement,28,1,5703,M6,A,M6 A 580-585
+West Midlands,1,placement,28,2,729,M6,B,M6 B 580-585
+West Midlands,1,placement,28,3,553,M6,B,M6 B 580-585
+West Midlands,1,placement,28,4,1011,M5,B,M5 B 700-705
+West Midlands,1,placement,28,5,1675,M6,A,M6 A 580-585
+West Midlands,1,placement,28,6,10733,M42,A,M42 A 640-645
+West Midlands,1,placement,28,7,341,M5,A,M5 A 700-705
+West Midlands,1,placement,28,8,1398,M6,A,M6 A 580-585
+West Midlands,1,placement,28,9,6264,M5,B,M5 B 700-705
+West Midlands,1,placement,28,10,11581,M42,A,M42 A 650-655

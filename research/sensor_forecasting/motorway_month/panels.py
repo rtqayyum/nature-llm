@@ -43,12 +43,12 @@ def madrid_records(cache, sites, clock):
     return pd.concat(pieces,ignore_index=True)
 
 
-def uk_records(cache, sites, clock):
-    receipts=pd.read_csv(HERE/"webtris_sources.csv").set_index("id")
+def uk_records(cache, sites, clock, receipts_path=HERE/"webtris_sources.csv", folder="month_webtris"):
+    receipts=pd.read_csv(receipts_path).set_index("id")
     pieces=[]
     for r in sites.itertuples():
         receipt=receipts.loc[r.id]
-        data=gzip.decompress((cache/"month_webtris"/f"{r.id}.json.gz").read_bytes())
+        data=gzip.decompress((cache/folder/f"{r.id}.json.gz").read_bytes())
         assert sha(data)==receipt.sha256
         if not data or int(receipt.returned_rows)==0:
             continue
@@ -71,6 +71,10 @@ def build(cache, region):
     sites=pd.read_csv(HERE/"inventory.csv").query("region == @region").sort_values("id")
     clock=calendar(region)
     records=(madrid_records if region=="Madrid" else uk_records)(cache,sites,clock)
+    save_panel(cache,region,sites,clock,records)
+
+
+def save_panel(cache,region,sites,clock,records):
     pos=clock.get_indexer(records.t)
     if (pos<0).any():
         raise ValueError("Off-grid or out-of-window source timestamp")
