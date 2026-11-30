@@ -1,0 +1,30 @@
+{
+  "fixed_sensor_data.h5": {
+    "bytes": 198769937,
+    "md5": "41868a528ed15a458291ab79cecfe0e7",
+    "sha256": "a927a1d3418c9a3f0ff7a6df74b30bd87b67428424b63eb8cf8cfb21adbb27f8",
+    "source": "Qishen Zhou, MMTD fixed-sensor release, Zenodo 18781181",
+    "url": "https://zenodo.org/api/records/18781181/files/fixed_sensor_data.h5/content"
+  },
+  "records-2024-08.zip": {
+    "bytes": 80343465,
+    "md5": "aac7a4d9e62098d004170deb9a0a61b6",
+    "sha256": "09179106e033820d627d1704314c0aa3208a597f1286f7f232b802595a7787be",
+    "source": "Ayuntamiento de Madrid, CC BY 4.0",
+    "url": "https://datos.madrid.es/dataset/208627-0-transporte-ptomedida-historico/resource/208627-29-transporte-ptomedida-historico-zip/download/208627-29-transporte-ptomedida-historico-zip.zip"
+  },
+  "road_info.h5": {
+    "bytes": 8870021,
+    "md5": "609383e4419fddc201a1d48c6d41a614",
+    "sha256": "fd9137915ca577b4c05e62b1bb624628faa63103b255eb121973b31d64753a06",
+    "source": "Qishen Zhou, MMTD fixed-sensor release, Zenodo 18781181",
+    "url": "https://zenodo.org/api/records/18781181/files/road_info.h5/content"
+  },
+  "sites-2024-07.csv": {
+    "bytes": 684824,
+    "md5": "4593d1b73b60aa112bb0034f5ba3bb9d",
+    "sha256": "c00fdad36209df3be8c8a45dc01dd082af53b09d2b4aacf5b1c3038fc27df799",
+    "source": "Ayuntamiento de Madrid, CC BY 4.0",
+    "url": "https://datos.madrid.es/dataset/202468-0-intensidad-trafico/resource/202468-271-intensidad-trafico-csv/download/202468-271-intensidad-trafico-csv.csv"
+  }
+}
