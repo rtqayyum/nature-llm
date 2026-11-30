@@ -1,0 +1,29 @@
+[
+  {
+    "region": "Madrid",
+    "sites_checked": 85,
+    "components_identical": 306,
+    "local_runs_identical": 637,
+    "corroborated_identical": 112,
+    "example_event": "MAD-20240801T0300-6699",
+    "raw_speed_and_flow_pairs_checked": 8
+  },
+  {
+    "region": "Greater Manchester",
+    "sites_checked": 85,
+    "components_identical": 499,
+    "local_runs_identical": 1068,
+    "corroborated_identical": 213,
+    "example_event": "MAN-20250901T0700-17591",
+    "raw_speed_and_flow_pairs_checked": 8
+  },
+  {
+    "region": "West Midlands",
+    "sites_checked": 89,
+    "components_identical": 624,
+    "local_runs_identical": 1360,
+    "corroborated_identical": 313,
+    "example_event": "WMD-20250901T0700-11310",
+    "raw_speed_and_flow_pairs_checked": 8
+  }
+]

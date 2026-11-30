@@ -1,0 +1,29 @@
+{
+  "sites-2024-07.csv": {
+    "sha256": "c00fdad36209df3be8c8a45dc01dd082af53b09d2b4aacf5b1c3038fc27df799",
+    "md5": "4593d1b73b60aa112bb0034f5ba3bb9d",
+    "bytes": 684824,
+    "url": "https://datos.madrid.es/dataset/202468-0-intensidad-trafico/resource/202468-271-intensidad-trafico-csv/download/202468-271-intensidad-trafico-csv.csv",
+    "provider": "Ayuntamiento de Madrid"
+  },
+  "records-2024-07.zip": {
+    "sha256": "5afbd55fe1f23b46b3f8ec992aeb8a4e676d80763287b91a72f1378c68b6f20f",
+    "md5": "044549521bf1a9c1fac9d0c6589e21b0",
+    "bytes": 83759652,
+    "url": "https://datos.madrid.es/dataset/208627-0-transporte-ptomedida-historico/resource/208627-36-transporte-ptomedida-historico-zip/download/208627-36-transporte-ptomedida-historico-zip.zip",
+    "provider": "Ayuntamiento de Madrid"
+  },
+  "records-2024-08.zip": {
+    "sha256": "09179106e033820d627d1704314c0aa3208a597f1286f7f232b802595a7787be",
+    "md5": "aac7a4d9e62098d004170deb9a0a61b6",
+    "bytes": 80343465,
+    "url": "https://datos.madrid.es/dataset/208627-0-transporte-ptomedida-historico/resource/208627-29-transporte-ptomedida-historico-zip/download/208627-29-transporte-ptomedida-historico-zip.zip",
+    "provider": "Ayuntamiento de Madrid"
+  },
+  "uk-sites.json": {
+    "sha256": "ff358e67ab1383c302752907024f52cafb77a1950dd948ff1967d8094e007070",
+    "bytes": 4387233,
+    "provider": "National Highways",
+    "url": "https://webtris.nationalhighways.co.uk/api/v1.0/sites"
+  }
+}

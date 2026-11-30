@@ -1,0 +1,156 @@
+[
+  {
+    "region": "Madrid",
+    "road": "M-30",
+    "way": "inner",
+    "sites": 43,
+    "slots_per_site": 3648,
+    "first_slot": "2024-07-25 00:00:00",
+    "last_slot": "2024-08-31 23:45:00",
+    "file": "madrid_M-30_inner.npz",
+    "sha256": "74d225e090d2d25a814314ee4ec3ff89f1567e1c01ecbd31a6d40230bda7c97e"
+  },
+  {
+    "region": "Madrid",
+    "road": "M-30",
+    "way": "outer",
+    "sites": 42,
+    "slots_per_site": 3648,
+    "first_slot": "2024-07-25 00:00:00",
+    "last_slot": "2024-08-31 23:45:00",
+    "file": "madrid_M-30_outer.npz",
+    "sha256": "1221fa354735f2db8f4f6430f0c2d8f5a2e8571082146cca189b783e0edce08d"
+  },
+  {
+    "region": "Greater Manchester",
+    "road": "M56",
+    "way": "A",
+    "sites": 13,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "greater_manchester_M56_A.npz",
+    "sha256": "e92b23a7bce9ba182f5718553f7a44d459cd6e37bf49c344bc94cd09220088f1"
+  },
+  {
+    "region": "Greater Manchester",
+    "road": "M56",
+    "way": "B",
+    "sites": 14,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "greater_manchester_M56_B.npz",
+    "sha256": "de982816de319fd4c8f77a76a4e7074c031670bf70b10e2cc8de7b7f995ba408"
+  },
+  {
+    "region": "Greater Manchester",
+    "road": "M60",
+    "way": "A",
+    "sites": 13,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "greater_manchester_M60_A.npz",
+    "sha256": "38401039a3ad656bb815864ba44b7c7f6d7e5af9999b13e86ba223441e9548ac"
+  },
+  {
+    "region": "Greater Manchester",
+    "road": "M60",
+    "way": "B",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "greater_manchester_M60_B.npz",
+    "sha256": "946fe303ec567b2438af2511e8276357f3c5e56d2cf6cf66fba3d84c963ad5c1"
+  },
+  {
+    "region": "Greater Manchester",
+    "road": "M62",
+    "way": "A",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "greater_manchester_M62_A.npz",
+    "sha256": "332afe461909021171a6864e58879743f941de66109458e07bea6f5a2002dc0d"
+  },
+  {
+    "region": "Greater Manchester",
+    "road": "M62",
+    "way": "B",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "greater_manchester_M62_B.npz",
+    "sha256": "a3a358aeee667bf8387876ef700740fc1c75311753ce6188689b199b0af503d1"
+  },
+  {
+    "region": "West Midlands",
+    "road": "M42",
+    "way": "A",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "west_midlands_M42_A.npz",
+    "sha256": "09113e9a169d2b85a555ae695f24fdf80e5f85a38d5e2deeab49916f93ce0139"
+  },
+  {
+    "region": "West Midlands",
+    "road": "M42",
+    "way": "B",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "west_midlands_M42_B.npz",
+    "sha256": "4334a3febbf31ea8d1ac906acbfc4a44eca33683a26e27927250333a069bf5e4"
+  },
+  {
+    "region": "West Midlands",
+    "road": "M5",
+    "way": "A",
+    "sites": 14,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "west_midlands_M5_A.npz",
+    "sha256": "09d0ca4381917dcd2bf48d0599c790b093802177facd3724eb09eb6f8176928a"
+  },
+  {
+    "region": "West Midlands",
+    "road": "M5",
+    "way": "B",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "west_midlands_M5_B.npz",
+    "sha256": "0d43ab3ddfb3a5350a3c18b20a889d7cff7d18377c6cb43c6f89f82396862c7a"
+  },
+  {
+    "region": "West Midlands",
+    "road": "M6",
+    "way": "A",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "west_midlands_M6_A.npz",
+    "sha256": "0e0945304c8fc156fb7face76287cd3482b1a2753f5f27b0c3defcf1e5a7a7ec"
+  },
+  {
+    "region": "West Midlands",
+    "road": "M6",
+    "way": "B",
+    "sites": 15,
+    "slots_per_site": 3552,
+    "first_slot": "2025-08-25 00:00:00",
+    "last_slot": "2025-09-30 23:45:00",
+    "file": "west_midlands_M6_B.npz",
+    "sha256": "e47dfc4f276bb6864c49c798b1ee6b78d0ebc78773e65aad7bb123548f0c3450"
+  }
+]

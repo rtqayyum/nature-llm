@@ -1,0 +1,13 @@
+region,scenario,local_runs,all_components,local_only_components,corroborated_episodes,sections_with_episodes,cross_section_episodes
+Madrid,primary,637,306,194,112,12,47
+Madrid,relative_50,373,201,125,76,10,27
+Madrid,relative_70,889,371,238,133,14,70
+Madrid,include_reported_zero,637,306,194,112,12,47
+Greater Manchester,primary,1068,499,286,213,14,54
+Greater Manchester,relative_50,906,426,249,177,13,48
+Greater Manchester,relative_70,1338,612,340,272,15,72
+Greater Manchester,include_reported_zero,1068,499,286,213,14,54
+West Midlands,primary,1360,624,311,313,18,155
+West Midlands,relative_50,1131,563,287,276,18,123
+West Midlands,relative_70,1570,683,308,375,18,195
+West Midlands,include_reported_zero,1360,624,311,313,18,155
