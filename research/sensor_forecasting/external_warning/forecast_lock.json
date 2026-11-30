@@ -1,0 +1,20 @@
+{
+  "development_lock_sha256": "3528f0f2b28ab4eb2c62b39b260308cfbda235f3d7764e5a96ec56229e57deb3",
+  "external_sources_sha256": "5d5c66ea228de44d703005f23dd08f0d3db415a934b8a4247b560ab46dec03e3",
+  "external_inventory_sha256": "77477397f51d17fc452d15f576731b147f1d13b7729e95902f4936b0f274f1c0",
+  "external_allocations_sha256": "ac092fb2ef59fc5faf3d1b1f23b895f7bafd27b619d65291d8e608b2aa93d909",
+  "prediction_hashes": {
+    "calendar": "5e5eac7ae14a49683e35da4f3fcffbf04b93f56418393bed235c065478f9f4a4",
+    "logistic": "d7337704414c7b56fd42c94c869f5503e32172161093b128389565587159d1bc",
+    "reference": "5e44ad7249f515110119be4215629b89181687ff1ee86af5245133d0887beb9b",
+    "extra": "99d6f471226f3f451113c3664c3e44cce3651f7e6a6b4dfcbc192790b5fcaf93",
+    "placement": "a907e350d96fe50ff9c9e49e264bc3c11233390915d957b8f146d355065f961b",
+    "larger": "3a23daef3dc7a29938f0fb330c7a47918e6dc4969ded354b55435ee2f1d22d74"
+  },
+  "shape": [
+    15,
+    2688
+  ],
+  "clock": "2026-02-01 through 2026-02-28 in 15-minute increments",
+  "source_buffer_quarters": 1
+}
