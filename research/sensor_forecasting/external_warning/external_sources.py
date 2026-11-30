@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from common import EXTERNAL,HERE,MONTHLY
-from acquire import SOURCES,fetch_report,select_inventory,sha,xy_km
+from acquire import SOURCES,fetch_report,select_inventory,sha,store_receipts,xy_km
 from panels import save_panel,uk_records
 
 
@@ -44,7 +44,7 @@ def main():
     if any("error" in r for r in receipts):
         raise RuntimeError([r for r in receipts if "error" in r])
     manifest=HERE/"external_sources.csv"
-    pd.DataFrame(receipts).to_csv(manifest,index=False)
+    store_receipts(pd.DataFrame(receipts),manifest,a.cache,a.frozen_map)
     sites=sites.sort_values("id")
     clock=pd.date_range("2026-01-25","2026-03-01",freq="15min",inclusive="left")
     records=uk_records(a.cache,sites,clock,manifest,folder)

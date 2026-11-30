@@ -14,9 +14,9 @@ from acquire import HERE, SOURCES, sha
 from panels import MONTHS, calendar, short
 
 
-def independent(region, cache, metadata):
+def independent(region, cache, metadata, calendar_grid=None, within_section=False):
     panel=np.load(cache/f"road_panel_{short(region)}.npz")
-    clock=calendar(region)
+    clock=calendar(region) if calendar_grid is None else calendar_grid
     assert np.array_equal(panel["ids"],metadata.id)
     rows=[]
     valid_by_site={}
@@ -41,7 +41,8 @@ def independent(region, cache, metadata):
             rows.append((r.id,r.road,r.way,r.section,r.marker_km,r.x,r.y,start,after-1))
     phases=pd.DataFrame(rows,columns=["id","road","way","section","km","x","y","s","e"])
     edges=[]
-    for _,g in phases.groupby(["road","way"]):
+    groups=["road","way","section"] if within_section else ["road","way"]
+    for _,g in phases.groupby(groups):
         ordered=list(g.sort_values("s").itertuples())
         for i,a in enumerate(ordered):
             for b in ordered[i+1:]:

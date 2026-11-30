@@ -1,0 +1,18 @@
+{
+  "development_choice": "larger",
+  "criteria": {
+    "at_least_50_external_events": true,
+    "at_least_four_event_sections": true,
+    "gain_at_least_5pp_vs_both": false,
+    "positive_lower_bound_vs_both": false,
+    "within_false_warning_allowance": true
+  },
+  "meets_all": false,
+  "sections_with_events": 14,
+  "mapped_sections": 15,
+  "mapped_sites": 69,
+  "masked_eligible_sites": 48,
+  "hidden_site_and_future_perturbation_issues": 3,
+  "complementary_deployments": 2,
+  "feature_designs": 3
+}

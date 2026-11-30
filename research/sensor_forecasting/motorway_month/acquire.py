@@ -143,6 +143,19 @@ def fetch_report(row, cache, start="25082025", end="30092025", folder="month_web
     return {"region":row.region,"id":row.id,"site":row.site,**source}
 
 
+def store_receipts(frame,path,cache,verify):
+    if verify and path.exists():
+        keys=["site","http_status","byte_count","sha256","returned_rows"]
+        before=pd.read_csv(path).set_index("id").sort_index()[keys]
+        after=frame.set_index("id").sort_index()[keys]
+        if not before.equals(after):
+            mismatch=cache/(path.parent.name+"-"+path.name)
+            frame.to_csv(mismatch,index=False)
+            raise ValueError(f"Source material changed. New receipts saved to {mismatch}")
+        return
+    frame.to_csv(path,index=False)
+
+
 def main():
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("cache",type=Path)
@@ -169,9 +182,10 @@ def main():
             if i%25==0 or i==len(requests):
                 print(f"{i}/{len(requests)} site reports checked",flush=True)
     table=pd.DataFrame(results)
-    table.to_csv(HERE/"webtris_sources.csv",index=False)
     if any("error" in r for r in results):
+        table.to_csv(cache/"incomplete_webtris_sources.csv",index=False)
         raise RuntimeError("one or more site reports could not be downloaded; retry the same sample")
+    store_receipts(table,HERE/"webtris_sources.csv",cache,args.frozen_map)
 
 
 if __name__=="__main__":

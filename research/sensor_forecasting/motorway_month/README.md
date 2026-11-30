@@ -1,5 +1,7 @@
 # A month of sustained motorway slowdowns in three regions
 
+The subsequent external test on the M4, M25 and M40 is complete. [Slough warning study and manuscript](../external_warning/README.md)
+
 **1 December 2026.** The three development months contain 638 spatially corroborated episodes across seven named motorways. All three regions met the predeclared planning criteria to proceed to a fresh regional forecasting test. Event counts are measures of data availability.
 
 | Region and census month | Eligible / sampled sites | Directional sections with events / sampled | Corroborated episodes | Counts in the four full weeks | Final partial week | Largest section share |

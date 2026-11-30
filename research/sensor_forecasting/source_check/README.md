@@ -1,5 +1,7 @@
 # Can a new region tell whether to add sensors or improve its model?
 
+**Subsequent result.** The full development census and the external Slough test are complete. [638 corroborated development episodes](../motorway_month/README.md) · [External forecast results and manuscript](../external_warning/README.md)
+
 The Madrid urban pilot used a municipal load index and observed 30 onsets on the test streets. A stronger study would evaluate sustained losses of measured speed on comparable road networks. Its practical question is which change provides additional warning under the same false-alert allowance, and whether a decision learned elsewhere works in an unseen metropolitan area. This is a proposed follow-on study.
 
 ## Measured source availability

@@ -1,0 +1,9 @@
+{
+  "raw_site_reports_verified": 69,
+  "raw_site_quarters_compared": 231840,
+  "normalized_speed_and_flow_fields_match": true,
+  "independently_reconstructed_section_onsets": 156,
+  "total_individually_checked_forecasts": 241920,
+  "operating_policies_reproduced": 6,
+  "frozen_scores_and_primary_issued_warning_matches_agree": true
+}
