@@ -1,0 +1,13 @@
+{
+  "urban_mapped_sites": 4498,
+  "eligible_named_families": 231,
+  "designated_families": 48,
+  "all_sites_on_designated_roads": 1232,
+  "donor_candidates": 1565,
+  "target_sites": 192,
+  "minimum_donor_to_any_designated_site_m": 150.322,
+  "archive_rows": 13214710,
+  "retained_valid_raw_readings": 4719852,
+  "conflicting_site_quarters": 0,
+  "valid_site_quarters": 4719852
+}

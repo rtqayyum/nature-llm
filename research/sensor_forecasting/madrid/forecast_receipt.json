@@ -1,0 +1,25 @@
+{
+  "choice": "learn10_small",
+  "calibration_metric": "r05",
+  "forecast_order": "inventory id, ascending issue slot",
+  "calibration_rows": 20656,
+  "calibration_events": 7,
+  "fit_rows": 117521,
+  "fit_events": 44,
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "sha256": {
+    "calendar": "681c41ac96af49b9ea5fe9f6bfa74d89858ecf152492eb0b51044f463f2ea671",
+    "geo05_small": "930361b4fdcaf9a270ff9bcb47cfc6dee795f1c1a3a8164efdc26da99500b535",
+    "geo10_small": "ea3f48a9fcf2af0f5af8c0c797cffdc7af3a06d37ee5c05916272e8de088d409",
+    "geo10_logistic": "47c0c6d4b069b53b2ac5ec9b190ed2f59950d85b48395ea66346c658b4e01a3b",
+    "geo10_large": "93a4f44c0130e3bb13bb42a0e2aedd08cfc404b531a5760f07c08ce7a83cceb8",
+    "geo20_small": "7d510ac9c1c5c26b3f405d6be5fd1bdaf3e2cffc92856c089a7dddbee1f8a0ed",
+    "learn10_small": "169fe2184d062ef4487f4622c9178c8c320e32184f342acc9ccb5c18989a272a",
+    "rand10_small": "d10a9b9ac73ee5ed32737df5d787062640d0edfa4ec07dc778626adc38c45ea1",
+    "geo10_large_chronos": "57e49810235c1a9f8d10987c12bdbd3d14fe6bc217ad4fb4345ba9368c9e8e57"
+  },
+  "inventory_sha256": "a7c29dda85ed6bfbf3d32faaf6036c6309ca6b8de75655036f0f167eb6ce55b0",
+  "placements_sha256": "79a05ee3e05df636b5bffd904c88e2657e9fe1199f3fd25f7e8de4a745f8fbc8",
+  "calibration_sha256": "22415b4456bfc9c12ba62dbb90f0a03eac66277ebe229955bb590dee7c285897"
+}

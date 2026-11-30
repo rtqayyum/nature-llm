@@ -1,0 +1,83 @@
+[
+  {
+    "arm": "calendar",
+    "sites": 0,
+    "size": 672,
+    "size_unit": "quarter_of_week_rates",
+    "features": 1,
+    "cpu_wall_seconds": 0.002,
+    "sha256": "681c41ac96af49b9ea5fe9f6bfa74d89858ecf152492eb0b51044f463f2ea671"
+  },
+  {
+    "arm": "geo05_small",
+    "sites": 79,
+    "size": 455,
+    "size_unit": "fitted_tree_nodes",
+    "features": 57,
+    "cpu_wall_seconds": 0.612,
+    "sha256": "930361b4fdcaf9a270ff9bcb47cfc6dee795f1c1a3a8164efdc26da99500b535"
+  },
+  {
+    "arm": "geo10_small",
+    "sites": 157,
+    "size": 455,
+    "size_unit": "fitted_tree_nodes",
+    "features": 57,
+    "cpu_wall_seconds": 0.616,
+    "sha256": "ea3f48a9fcf2af0f5af8c0c797cffdc7af3a06d37ee5c05916272e8de088d409"
+  },
+  {
+    "arm": "geo10_logistic",
+    "sites": 157,
+    "size": 115,
+    "size_unit": "coefficients_with_intercept",
+    "features": 57,
+    "cpu_wall_seconds": 1.564,
+    "sha256": "47c0c6d4b069b53b2ac5ec9b190ed2f59950d85b48395ea66346c658b4e01a3b"
+  },
+  {
+    "arm": "geo10_large",
+    "sites": 157,
+    "size": 7320,
+    "size_unit": "fitted_tree_nodes",
+    "features": 57,
+    "cpu_wall_seconds": 1.781,
+    "sha256": "93a4f44c0130e3bb13bb42a0e2aedd08cfc404b531a5760f07c08ce7a83cceb8"
+  },
+  {
+    "arm": "geo20_small",
+    "sites": 313,
+    "size": 455,
+    "size_unit": "fitted_tree_nodes",
+    "features": 57,
+    "cpu_wall_seconds": 0.473,
+    "sha256": "7d510ac9c1c5c26b3f405d6be5fd1bdaf3e2cffc92856c089a7dddbee1f8a0ed"
+  },
+  {
+    "arm": "learn10_small",
+    "sites": 157,
+    "size": 455,
+    "size_unit": "fitted_tree_nodes",
+    "features": 57,
+    "cpu_wall_seconds": 0.451,
+    "sha256": "169fe2184d062ef4487f4622c9178c8c320e32184f342acc9ccb5c18989a272a"
+  },
+  {
+    "arm": "rand10_small",
+    "sites": 157,
+    "size": 455,
+    "size_unit": "fitted_tree_nodes",
+    "features": 57,
+    "cpu_wall_seconds": 0.413,
+    "sha256": "d10a9b9ac73ee5ed32737df5d787062640d0edfa4ec07dc778626adc38c45ea1"
+  },
+  {
+    "arm": "geo10_large_chronos",
+    "sites": 157,
+    "size": 7320,
+    "size_unit": "fitted_tree_nodes",
+    "features": 60,
+    "cpu_wall_seconds": 1.879,
+    "sha256": "57e49810235c1a9f8d10987c12bdbd3d14fe6bc217ad4fb4345ba9368c9e8e57"
+  }
+]
