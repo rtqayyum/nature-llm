@@ -38,9 +38,9 @@ def equal_false(cases,lookups,scores,budget):
     return [np.sort(np.asarray(t,dtype=int)) for t in slots]
 
 
-def pooled_metrics(table,alarms):
+def pooled_metrics(table,alarms,areas=CENTRES):
     rows=[]
-    for area in [*CENTRES,"pooled"]:
+    for area in [*areas,"pooled"]:
         df=table if area=="pooled" else table[table.cohort.str.startswith(area)]
         detail=alarms if area=="pooled" else alarms[alarms.cohort.str.startswith(area)]
         for (policy,arm),g in df.groupby(["policy","arm"]):
@@ -56,19 +56,19 @@ def pooled_metrics(table,alarms):
     return pd.DataFrame(rows)
 
 
-def intervals(eventlog,lock):
-    proposed=lock["proposed"]
-    numerical=lock["numerical"]
-    extension=lock["best_qwen_extension"]
-    pairs=list(dict.fromkeys([(proposed,c) for c in [lock["strongest_classical"],"schedule","logistic","boosted","prior_combination","qwen"]]
-              +[(extension,numerical),("qwen","categorical_logistic"),("qwen","schedule")]))
+def intervals(eventlog,lock,cohorts=TEST,dest=HERE,comparisons=None):
+    if comparisons is None:
+        proposed,numerical,extension=lock["proposed"],lock["numerical"],lock["best_qwen_extension"]
+        comparisons=[(proposed,c) for c in [lock["strongest_classical"],"schedule","logistic","boosted","prior_combination","qwen"]]
+        comparisons.extend([(extension,numerical),("qwen","categorical_logistic"),("qwen","schedule")])
+    pairs=list(dict.fromkeys(comparisons))
     output=[]
     for policy,sub in eventlog.groupby("policy"):
         by_area={}
         sections={}
-        for cohort in TEST:
+        for cohort in cohorts:
             t=sub[sub.cohort==cohort].pivot(index=["section","onset_order","onset_slot"],columns="arm",values="hit").reset_index()
-            with np.load(HERE/"forecasts"/f"{cohort}.npz") as archive:
+            with np.load(dest/"forecasts"/f"{cohort}.npz") as archive:
                 section_names=archive["sections"].tolist()
             area=cohort.split("_")[0]
             assert area not in sections or sections[area]==section_names

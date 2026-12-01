@@ -145,6 +145,16 @@ def prepare_area(cache, area):
     return p,profile,models
 
 
+def qwen_evidence(p,pri):
+    table=pd.read_csv(HERE/"qwen_state_scores.csv")
+    grid=np.full((4,4,4,4),np.nan)
+    grid[tuple(table[c] for c in ["prior","speed","trend","flow"])]=table.log_odds
+    ib=bins(p,pri)
+    raw=grid[ib]
+    assert np.isfinite(raw).all()
+    return raw,np.clip(raw-grid[ib[0],0,0,0],-2,2)
+
+
 def regional_scores(cache,key,commissioned,truth=False):
     hist,profile,models=commissioned
     p=make_packet(arrays(cache,key),truth=truth)
@@ -161,14 +171,8 @@ def regional_scores(cache,key,commissioned,truth=False):
         scores[arm]=(np.full(pri.shape,model) if isinstance(model,float) else
                      model.predict_proba(x.reshape(-1,x.shape[-1]))[:,1].reshape(pri.shape)).astype(np.float32)
     scores.update(analogues(hist,p,pri))
-    table=pd.read_csv(HERE/"qwen_state_scores.csv")
-    grid=np.full((4,4,4,4),np.nan)
-    grid[tuple(table[c] for c in ["prior","speed","trend","flow"])]=table.log_odds
-    ib=bins(p,pri)
-    raw=grid[ib]
-    assert np.isfinite(raw).all()
+    raw,residual=qwen_evidence(p,pri)
     scores["qwen"]=expit(raw).astype(np.float32)
-    residual=np.clip(raw-grid[ib[0],0,0,0],-2,2)
     for arm in VARIANTS:
         for tag,weight in (("half",.5),("full",1.)):
             scores[arm+"_qwen_"+tag]=expit(logits(scores[arm])+weight*residual).astype(np.float32)
