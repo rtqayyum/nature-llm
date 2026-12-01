@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 
-from sources import COHORTS, HERE, MONTHLY, PRIOR, inventory, panel, sha
+from sources import CENTRES, CONFIRM, COHORTS, FRESH, HERE, MONTHLY, PRIOR, inventory, panel, sha
 from common import sections_of
 from census import site_eligibility
 from episodes import WARMUP, link_runs, neighbors, site_runs
@@ -43,12 +43,16 @@ def read_raw(cache, cohort, site, manifest):
     return obs
 
 
-def run(cache):
-    issues = pd.read_csv(HERE/"issued.csv.gz")
+def run(cache, confirmation=False):
+    output = CONFIRM if confirmation else HERE
+    cohorts = FRESH if confirmation else COHORTS
+    issues = pd.read_csv(output/"issued.csv.gz")
     trace, cover = [], []
     lock = json.loads((HERE/"development_lock.json").read_text())
     arms = [lock["historical_choice"],"pressure","reference"]
-    for key in COHORTS:
+    if confirmation:
+        arms.insert(0, lock["live_history_comparison"])
+    for key in cohorts:
         arrays = panel(cache, key)
         sites, clock, speed, _, valid = arrays
         comparisons = visibility(arrays)
@@ -68,7 +72,7 @@ def run(cache):
         runs = site_runs(speed[segment],valid[segment],ref[segment],np.ones(len(segment),bool),.6)
         runs["component"] = link_runs(runs,neighbors(points),valid[segment])
         onset, issue = int(row.onset_slot)+WARMUP, int(row.issue_slot)+WARMUP
-        manifest = pd.read_csv(HERE/"sources"/f"{key}.csv").set_index("id")
+        manifest = pd.read_csv(output/"sources"/f"{key}.csv").set_index("id")
         event = next(g for _,g in runs.groupby("component") if g.i.nunique()>=2 and g.start.min()==onset)
         first = event.sort_values(["start","i"]).drop_duplicates("i").head(2)
         for r in first.itertuples():
@@ -88,24 +92,34 @@ def run(cache):
                           "site_onset":str(clock[r.start]),"reference_kmh":raw_ref,"threshold_kmh":.6*raw_ref,
                           **dict(zip(["minus30_kmh","minus15_kmh","onset_kmh","plus15_kmh"],kmh)),
                           "raw_sha256":manifest.loc[s.id,"sha256"]})
-    br = inventory("bristol")
-    old = pd.concat([pd.read_csv(PRIOR/"external_inventory.csv"),pd.read_csv(MONTHLY/"inventory.csv").query("region != 'Madrid'")])
-    ang = np.pi/180
-    lat1,lat2 = br.lat.to_numpy()[:,None]*ang, old.lat.to_numpy()*ang
-    dlon = (br.lon.to_numpy()[:,None]-old.lon.to_numpy())*ang
-    hav = np.sin((lat1-lat2)/2)**2 + np.cos(lat1)*np.cos(lat2)*np.sin(dlon/2)**2
-    separation = float(2*6371.0088*np.arcsin(np.sqrt(hav)).min())
-    assert not set(br.id)&set(old.id)
-    pd.DataFrame(trace).to_csv(HERE/"source_examples.csv",index=False)
-    pd.DataFrame(cover).to_csv(HERE/"coverage.csv",index=False)
-    metadata={"minimum_bristol_distance_to_old_english_sites_km":separation,"shared_site_ids":0,
+    previous = pd.concat([pd.read_csv(PRIOR/"external_inventory.csv"),pd.read_csv(MONTHLY/"inventory.csv").query("region != 'Madrid'")])
+    if confirmation:
+        previous = pd.concat([previous,inventory("bristol")])
+    separation = {}
+    for area in (CENTRES if confirmation else ["bristol"]):
+        sites = inventory(area)
+        ang = np.pi/180
+        lat1,lat2 = sites.lat.to_numpy()[:,None]*ang, previous.lat.to_numpy()*ang
+        dlon = (sites.lon.to_numpy()[:,None]-previous.lon.to_numpy())*ang
+        hav = np.sin((lat1-lat2)/2)**2 + np.cos(lat1)*np.cos(lat2)*np.sin(dlon/2)**2
+        separation[area] = float(2*6371.0088*np.arcsin(np.sqrt(hav)).min())
+        assert not set(sites.id)&set(previous.id)
+        previous = pd.concat([previous,sites])
+    pd.DataFrame(trace).to_csv(output/"source_examples.csv",index=False)
+    pd.DataFrame(cover).to_csv(output/"coverage.csv",index=False)
+    metadata={"minimum_distance_to_old_english_sites_km":separation,"shared_site_ids":0,
               "feature_visibility_checks":sum(c["hidden_future_perturbations"] for c in cover),
               "traced_detector_runs":len(trace),"February_control_values_reproduced":lock["february_controls"]}
-    (HERE/"audit.json").write_text(json.dumps(metadata,indent=2)+"\n")
+    if not confirmation:
+        metadata = {"minimum_bristol_distance_to_old_english_sites_km":separation["bristol"],
+                    **{k:v for k,v in metadata.items() if k!="minimum_distance_to_old_english_sites_km"}}
+    (output/"audit.json").write_text(json.dumps(metadata,indent=2)+"\n")
 
 
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("cache", type=Path)
+    cli.add_argument("--confirmation", action="store_true")
+    args=cli.parse_args()
     with threadpool_limits(limits=2):
-        run(cli.parse_args().cache)
+        run(args.cache, args.confirmation)

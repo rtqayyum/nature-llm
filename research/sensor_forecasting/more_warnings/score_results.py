@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from sources import AREAS, COHORTS, HERE, dates, panel, sha
+from sources import AREAS, CENTRES, CONFIRM, COHORTS, FRESH, HERE, dates, panel, sha
 from predictors import COMBINATIONS
 from operating import BUDGETS, issued, metrics, outcomes, ranked
 from targets import build_cases
@@ -35,14 +35,16 @@ def independent(scores, threshold, reset):
     return np.asarray(ticks, dtype=int)
 
 
-def collect(cache):
+def collect(cache, confirmation=False):
+    output = CONFIRM if confirmation else HERE
+    areas, cohorts = (CENTRES, FRESH) if confirmation else (AREAS, COHORTS)
     lock = json.loads((HERE / "development_lock.json").read_text())
-    receipt = json.loads((HERE / "forecast_lock.json").read_text())
+    receipt = json.loads((output / "forecast_lock.json").read_text())
     assert receipt["development_sha256"] == sha((HERE / "development_lock.json").read_bytes())
     tables, issues, events, equal, checks = [], [], [], [], {}
-    for key in COHORTS:
+    for key in cohorts:
         frec = receipt["cohorts"][key]
-        path = HERE / "forecasts" / f"{key}.npz"
+        path = output / "forecasts" / f"{key}.npz"
         assert sha(path.read_bytes()) == frec["file_sha256"]
         assert sha((cache / f"road_panel_{key}.npz").read_bytes()) == frec["panel_sha256"]
         sites, clock, speed, _, valid = panel(cache, key)
@@ -76,17 +78,17 @@ def collect(cache):
         checks[key] = {"sections":len(cases), "events": sum(len(c["events"]) for c in cases),
                        "quarters_per_section":len(cases[0]["mask"]), "arms_checked":len(ARM_ORDER)}
     tables = pd.DataFrame(tables)
-    tables.to_csv(HERE / "monthly_metrics.csv", index=False)
+    tables.to_csv(output / "monthly_metrics.csv", index=False)
     equal = pd.DataFrame(equal)
-    equal.to_csv(HERE / "equal_warning_count.csv", index=False)
+    equal.to_csv(output / "equal_warning_count.csv", index=False)
     opts = {"method":"gzip", "mtime":0}
     issued_df = pd.DataFrame(issues, columns=["cohort","arm","section","issue_slot","outcome","onset_slot"])
     issued_df["onset_slot"] = issued_df.onset_slot.astype("Int64")
-    issued_df.to_csv(HERE / "issued.csv.gz", index=False, compression=opts)
+    issued_df.to_csv(output / "issued.csv.gz", index=False, compression=opts)
     ev = pd.DataFrame(events, columns=["cohort","arm","section","onset_order","onset_slot","hit"])
-    ev.to_csv(HERE / "events.csv.gz", index=False, compression=opts)
+    ev.to_csv(output / "events.csv.gz", index=False, compression=opts)
     parts = []
-    for area in [*AREAS, "pooled"]:
+    for area in [*areas, "pooled"]:
         region_rows = tables if area=="pooled" else tables[tables.cohort.str.startswith(area)]
         for (arm,budget), g in region_rows.groupby(["arm","development_allowance"]):
             m = g[["events","hits","misses","false_alerts","unverified","total_issued","observable_section_days","calendar_section_days"]].sum()
@@ -97,32 +99,44 @@ def collect(cache):
                               precision=h/(h+f) if h+f else None, false_per_observable_day=f/m.observable_section_days,
                               upper_false_per_calendar_day=(f+u)/m.calendar_section_days, median_lead_minutes=med))
     regional = pd.DataFrame(parts)
-    regional.to_csv(HERE / "regional_metrics.csv", index=False)
-    ci = bootstrap(ev, lock)
-    ci.to_csv(HERE / "paired_intervals.csv", index=False)
+    regional.to_csv(output / "regional_metrics.csv", index=False)
+    ci = bootstrap(ev, lock, output, areas, cohorts, confirmation)
+    ci.to_csv(output / "paired_intervals.csv", index=False)
     primary = regional.query("development_allowance == .25").set_index(["arm","area"])
     decisions = {}
-    for arm in [lock["blind_choice"],lock["historical_choice"]]:
-        limits = ci.query("arm == @arm and control == 'reference'").set_index("area")
-        decisions[arm] = bool(limits.loc["bristol","gain_pp"]>=5 and limits.loc["bristol","lower_pp"]>0
-                         and limits.loc["slough","gain_pp"]>0 and all(primary.loc[(arm,r),"false_per_observable_day"]<=.25 for r in AREAS))
-    (HERE/"decision.json").write_text(json.dumps(dict(strong_gain=decisions,
-         primary_geography="bristol", independent_policy_replays=checks), indent=2)+"\n")
+    if confirmation:
+        arm = lock["live_history_comparison"]
+        limits = ci[(ci.arm==arm) & (ci.control=="reference")].set_index("area")
+        decisions[arm] = all(limits.loc[r,"gain_pp"]>=5 and limits.loc[r,"lower_pp"]>0
+                             and primary.loc[(arm,r),"false_per_observable_day"]<=.25 for r in areas)
+        for control in ("schedule","pressure"):
+            sub = ci[(ci.arm==arm) & (ci.control==control)].set_index("area")
+            decisions["gain_over_"+control] = bool(sub.loc["pooled","lower_pp"]>0
+                                                and all(sub.loc[r,"gain_pp"]>0 for r in areas))
+    else:
+        for arm in [lock["blind_choice"],lock["historical_choice"]]:
+            limits = ci.query("arm == @arm and control == 'reference'").set_index("area")
+            decisions[arm] = bool(limits.loc["bristol","gain_pp"]>=5 and limits.loc["bristol","lower_pp"]>0
+                             and limits.loc["slough","gain_pp"]>0 and all(primary.loc[(arm,r),"false_per_observable_day"]<=.25 for r in areas))
+    (output/"decision.json").write_text(json.dumps(dict(strong_gain=decisions,
+         primary_geography=list(areas) if confirmation else "bristol", independent_policy_replays=checks), indent=2)+"\n")
     print(primary[["events","hits","false_alerts","unverified","recall","false_per_observable_day","median_lead_minutes"]].to_string())
     print(ci.to_string(index=False))
     print("Passed strong gain criteria", decisions)
 
 
-def bootstrap(ev, lock):
+def bootstrap(ev, lock, output, areas, cohorts, confirmation):
     comparisons = [("pressure","reference"),("pressure","speed"),(lock["historical_choice"],"reference"),
                    (lock["live_history_comparison"],"schedule"),(lock["historical_choice"],"pressure")]
     if lock["historical_choice"]!="schedule":
         comparisons.append((lock["historical_choice"],"schedule"))
+    if confirmation:
+        comparisons.extend([(lock["live_history_comparison"], a) for a in ("reference","pressure","schedule")])
     comparisons = list(dict.fromkeys(comparisons))
     strata = {}
-    for key in COHORTS:
+    for key in cohorts:
         rows = ev[ev.cohort==key].pivot(index=["section","onset_order","onset_slot"], columns="arm", values="hit").reset_index()
-        with np.load(HERE/"forecasts"/f"{key}.npz") as file:
+        with np.load(output/"forecasts"/f"{key}.npz") as file:
             sections = file["sections"].tolist()
         days = len(dates(key))//96 - 7
         tally = np.zeros((len(sections), days, 1+len(comparisons)), dtype=int)
@@ -134,8 +148,8 @@ def bootstrap(ev, lock):
         strata[key] = (sections, tally)
     rng = np.random.default_rng(20261201)
     reps, direct = {}, {}
-    for area in AREAS:
-        keys = [k for k in COHORTS if k.startswith(area)]
+    for area in areas:
+        keys = [k for k in cohorts if k.startswith(area)]
         assert strata[keys[0]][0] == strata[keys[1]][0]
         n = len(strata[keys[0]][0])
         a = np.zeros((1000, 1+len(comparisons)), dtype=int)
@@ -165,4 +179,6 @@ def bootstrap(ev, lock):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("cache", type=Path)
-    collect(cli.parse_args().cache)
+    cli.add_argument("--confirmation", action="store_true")
+    args = cli.parse_args()
+    collect(args.cache, args.confirmation)

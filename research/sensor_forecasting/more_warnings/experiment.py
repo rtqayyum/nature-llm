@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 from threadpoolctl import threadpool_limits
 
-from sources import COHORTS, HERE, PRIOR, REGIONS, inventory, panel, sha
+from sources import AREAS, CENTRES, CONFIRM, COHORTS, FRESH, HERE, PRIOR, REGIONS, panel, sha
 from predictors import COMBINATIONS, apply_profile, commissioning, fit, make_packet, predict
 from operating import BUDGETS, settings, trim
 import models as legacy
@@ -76,39 +76,45 @@ def development(cache):
     print("Historical selection", history, flush=True)
 
 
-def external(cache):
+def external(cache, confirmation=False):
     lock = json.loads((HERE / "development_lock.json").read_text())
+    output = CONFIRM if confirmation else HERE
+    areas, cohorts = (CENTRES, FRESH) if confirmation else (AREAS, COHORTS)
     models = {}
     for a, digest in lock["models"].items():
         fp = cache / "warning_models" / f"{a}.joblib"
         assert sha(fp.read_bytes()) == digest
         models[a] = joblib.load(fp)
-    forecasts = HERE / "forecasts"
+    forecasts = output / "forecasts"
     forecasts.mkdir(exist_ok=True)
     receipts = {}
-    histories = {area: commissioning(panel(cache, area+"_history"), recent=True) for area in ("bristol", "slough")}
-    for key in COHORTS:
+    histories = {area: commissioning(panel(cache, area+"_history"), recent=True) for area in areas}
+    for key in cohorts:
         area = key.split("_")[0]
         p = make_packet(panel(cache, key), truth=False)
         scores = {a: (legacy.predict(m, a, p) if a in ("reference","larger") else predict(m, p, a)) for a,m in models.items()}
         scores.update(apply_profile(histories[area], p["clock"], scores["pressure"]))
         for s in scores.values():
             assert s.shape == scores["reference"].shape and np.isfinite(s).all()
-        p["allocation"].query("design == 'reference'").to_csv(HERE / "sources" / f"allocation_{key}.csv", index=False)
+        p["allocation"].query("design == 'reference'").to_csv(output / "sources" / f"allocation_{key}.csv", index=False)
         path = forecasts / f"{key}.npz"
         np.savez_compressed(path, sections=p["sections"], **scores)
-        hist = "slough_area" if area=="slough" else "bristol_history"
+        hist = "slough_area" if area=="slough" else area+"_history"
         receipts[key] = {"file_sha256": sha(path.read_bytes()), "panel_sha256": sha((cache/f"road_panel_{key}.npz").read_bytes()),
                          "commissioning_panel_sha256": sha((cache/f"road_panel_{hist}.npz").read_bytes()),
                          "scores_sha256": {a: hashlib.sha256(s.tobytes()).hexdigest() for a,s in scores.items()},
-                         "shape": list(scores["reference"].shape), "source_sha256": sha((HERE/"sources"/f"{key}.csv").read_bytes())}
-    dump(HERE / "forecast_lock.json", {"development_sha256": sha((HERE/"development_lock.json").read_bytes()), "cohorts": receipts})
+                         "shape": list(scores["reference"].shape), "source_sha256": sha((output/"sources"/f"{key}.csv").read_bytes())}
+    dump(output / "forecast_lock.json", {"development_sha256": sha((HERE/"development_lock.json").read_bytes()), "cohorts": receipts})
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("stage", choices=["develop","predict"])
     cli.add_argument("cache", type=Path)
+    cli.add_argument("--confirmation", action="store_true")
     a = cli.parse_args()
     with threadpool_limits(limits=2):
-        (development if a.stage=="develop" else external)(a.cache)
+        if a.stage == "develop":
+            development(a.cache)
+        else:
+            external(a.cache, a.confirmation)
