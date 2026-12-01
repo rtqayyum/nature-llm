@@ -1,0 +1,4 @@
+source_url,research_received_utc,sha256,case_date,road,direction,junctions,local_clock,event
+https://motorways.me/m1/crash-j15-j14-southbound-1-dec-2026-1svkje9,2026-12-01T12:10:10.344317+00:00,fead30a64f2b9a519c249500260adcda3a3cb5e74b9a2ab996eda2c6631a8efc,2026-12-01,M1,southbound,15 to 14,07:30,delay_sign_first_listed
+https://motorways.me/m1/crash-j15-j14-southbound-1-dec-2026-1svkje9,2026-12-01T12:10:10.344317+00:00,fead30a64f2b9a519c249500260adcda3a3cb5e74b9a2ab996eda2c6631a8efc,2026-12-01,M1,southbound,15 to 14,08:02,two_lanes_closed
+https://motorways.me/m1/crash-j15-j14-southbound-1-dec-2026-1svkje9,2026-12-01T12:10:10.344317+00:00,fead30a64f2b9a519c249500260adcda3a3cb5e74b9a2ab996eda2c6631a8efc,2026-12-01,M1,southbound,15 to 14,09:25,lane_closure_lifted

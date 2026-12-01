@@ -1,0 +1,11 @@
+figure,question,data
+1,Archive records and sample,archive_index.csv.gz; search_receipts.csv; sample.csv
+2,Eligible IDs by first query date,archive_index.csv.gz
+3,Distance from the notice pin,sample.csv; coverage/sample.csv
+4,Availability during the April screening week,coverage/april_receipts.csv
+5,Coverage for all 24 sampled notices,timing_summary.csv; coverage/timing_summary.csv
+6,Outcomes on complete matched sets,coverage/timing_summary.csv
+7,New onsets under clock shifts,coverage/timing_summary.csv
+8,A trace at a frozen report location,coverage/matched_windows.csv.gz; coverage/sample.csv
+9,A source-specific M1 timeline,timeline_example.csv
+10,Speed reports returned by six sites,source_overlap_probes.csv

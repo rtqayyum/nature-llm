@@ -1,0 +1,26 @@
+{
+  "source_fingerprints_verified": {
+    "archive_date": 30,
+    "archive_id": 24,
+    "april_candidates": 385,
+    "distinct_evaluation_site_reports": 74,
+    "availability_queries": 42,
+    "rss_receipts": 9,
+    "dated_timeline": 1
+  },
+  "outcome_rows_independently_verified": {
+    "unplanned_closures": 276,
+    "coverage": 276
+  },
+  "offline_byte_identical": {
+    "timing_summary.csv": "cd51787c9fed1df1c6a39bd4968fab7b512c79ad9b4ddf6f766fee8fd0dcaa30",
+    "matched_windows.csv.gz": "8e82e2094eb6af4243e49b4d0b9e76881439a7cc9d948d7934766ebe37eca331",
+    "coverage/timing_summary.csv": "52ee0fa734348c51f5afbfc4cbbbec5023a82d6ea41cc56c5273cd96512f8510",
+    "coverage/matched_windows.csv.gz": "99100a09740c6835916777ff170ae8daeb9168ead2f06879a3d4ec8310c3e32c",
+    "figure_index.csv": "74d8731beaa93b3b8039e27700a63d7fdae2c61db45d11a6757fc701c9be916f",
+    "S5_closure_timing.pdf": "10acb2897033dfeed0824309b02df6f7ceb54165d755294be447034169b11991"
+  },
+  "registered_source_gate_passed": false,
+  "external_forecasts_issued": false,
+  "official_authenticated_feed_tested": false
+}

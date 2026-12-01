@@ -71,7 +71,9 @@ def assess(pair, clock, decision):
             rec[f"speed_{label}_{k-1:+d}"]=win[j,k]
     if not np.isfinite(refs).all() or not np.isfinite(win).all():
         return {**rec,"state":"unverified","onset_lead_minutes":None}
-    slow=win<=.6*np.asarray(refs)[:,None]
+    # Conversion from integer mph can round 39 mph and 60% of 65 mph apart.
+    # The registered threshold explicitly includes equality.
+    slow=win<=.6*np.asarray(refs)[:,None]+1e-9
     if slow[:,1].all():
         return {**rec,"state":"already_slow","onset_lead_minutes":None}
     starts=[]
@@ -98,7 +100,7 @@ def score(study=HERE):
                              "direction":r.direction,"site_a":int(r.site_a),"site_b":int(r.site_b),
                              "decision_local":t,"week_lag":weeks,"clock_shift_minutes":shift,**assess(pair,clock,t)})
     frame=pd.DataFrame(rows)
-    frame.to_csv(study/"matched_windows.csv.gz",index=False,compression=GZ,float_format="%.8f")
+    frame.to_csv(study/"matched_windows.csv.gz",index=False,compression=GZ,float_format="%.17g")
     summary=[]
     for shift,g in frame.groupby("clock_shift_minutes"):
         n_verified=g.assign(ok=g.state.ne("unverified")).groupby("archive_id").ok.sum()
