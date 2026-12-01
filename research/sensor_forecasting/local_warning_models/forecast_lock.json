@@ -1,0 +1,49 @@
+{
+  "development_lock_sha256": "cd1d8f9fcc2a4e9256ce02ef2ba9f262ab4751e5504c34184ed81180b5ffb07f",
+  "cohorts": {
+    "kent_april": {
+      "forecast_file_sha256": "5e95deb814816634fbf6dfd7645fcd09cdf83b80c0b5aaae1487d75b922cfcea",
+      "fixed_alerts_per_method": 82,
+      "source_sha256": "3edc3a210c09f5acdcf22cd5e5c1867202c91db89b40cc3f444115a55a6402ba",
+      "shape": [
+        11,
+        2880
+      ],
+      "panel_sha256": "d744063c1ca09a7f8f3d6a855ba7264a24984c50fd789b197c00823985fafdc1",
+      "history_panel_sha256": "7580f0864f5ded644f6bcc0836cb548a7ffcd036ae7b5c70c99687820900fa2a"
+    },
+    "kent_may": {
+      "forecast_file_sha256": "eeb8d224ebbb26143c69acc0b09053411cd623551e0d18f7867a970f952bf155",
+      "fixed_alerts_per_method": 85,
+      "source_sha256": "d190154544ec4a0c00061f6b2aed11c2331d3f9a32024b178018d4d6a88ed1d8",
+      "shape": [
+        11,
+        2976
+      ],
+      "panel_sha256": "8068920f02deed201bbbdf0d2febe611a748ae6bc7c3dbf97ec67a3395f17768",
+      "history_panel_sha256": "7580f0864f5ded644f6bcc0836cb548a7ffcd036ae7b5c70c99687820900fa2a"
+    },
+    "sheffield_april": {
+      "forecast_file_sha256": "37d15d593d5058b6fa2df70a2fd331aed136443309608e358b654d17e01d3e2d",
+      "fixed_alerts_per_method": 90,
+      "source_sha256": "7ebcba80923616ab2dd5894274b7b92f2e4594d611bda91d8f7bc82f20413248",
+      "shape": [
+        12,
+        2880
+      ],
+      "panel_sha256": "38205b2139faed993c19c8f5d3cf8ad3817b43a45244cced8e2244f9c4422dcf",
+      "history_panel_sha256": "c346593887b09d1e5fa7b38023db30823e6a62df1dcfd4c876de94eb9ec980d9"
+    },
+    "sheffield_may": {
+      "forecast_file_sha256": "a651373f23e304a168e4c5fc739dca14576e67b40968ff238d343afe8720c4ad",
+      "fixed_alerts_per_method": 93,
+      "source_sha256": "ae62bff7aa3afd2d9378b9f3a656c6df3f44523626eb009f23b2c7da900e154f",
+      "shape": [
+        12,
+        2976
+      ],
+      "panel_sha256": "df9f73b754e490849cff5dd8a58e7b7b6e4815fc56e9ce248f38e20bda121ed3",
+      "history_panel_sha256": "c346593887b09d1e5fa7b38023db30823e6a62df1dcfd4c876de94eb9ec980d9"
+    }
+  }
+}

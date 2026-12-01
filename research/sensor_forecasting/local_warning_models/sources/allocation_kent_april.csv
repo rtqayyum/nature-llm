@@ -1,0 +1,10 @@
+region,hidden_parity,design,candidate_sites,rank,id,road,way,section
+Kent,0,reference,12,1,4243,M20,A,M20 A 655-660
+Kent,0,reference,12,2,1501,M20,B,M20 B 655-660
+Kent,0,reference,12,3,686,M2,A,M2 A 855-860
+Kent,0,reference,12,4,4521,M20,A,M20 A 655-660
+Kent,1,reference,13,1,769,M2,A,M2 A 850-855
+Kent,1,reference,13,2,3451,M2,A,M2 A 850-855
+Kent,1,reference,13,3,18403,M20,A,M20 A 650-655
+Kent,1,reference,13,4,18505,M20,B,M20 B 650-655
+Kent,1,reference,13,5,30,M2,A,M2 A 850-855

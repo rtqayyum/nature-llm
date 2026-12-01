@@ -1,0 +1,15 @@
+region,hidden_parity,design,candidate_sites,rank,id,road,way,section
+Sheffield,0,reference,16,1,9691,M18,A,M18 A 755-760
+Sheffield,0,reference,16,2,9626,M18,B,M18 B 755-760
+Sheffield,0,reference,16,3,10113,M18,A,M18 A 755-760
+Sheffield,0,reference,16,4,9649,M18,B,M18 B 755-760
+Sheffield,0,reference,16,5,14258,M1,A,M1 A 465-470
+Sheffield,0,reference,16,6,14117,M1,B,M1 B 465-470
+Sheffield,1,reference,22,1,14050,M1,A,M1 A 460-465
+Sheffield,1,reference,22,2,14181,M1,B,M1 B 460-465
+Sheffield,1,reference,22,3,9700,M18,B,M18 B 760-765
+Sheffield,1,reference,22,4,14213,M1,B,M1 B 460-465
+Sheffield,1,reference,22,5,9913,M18,A,M18 A 760-765
+Sheffield,1,reference,22,6,20116,M1,A,M1 A 460-465
+Sheffield,1,reference,22,7,9704,M18,B,M18 B 750-755
+Sheffield,1,reference,22,8,10127,M18,A,M18 A 750-755
