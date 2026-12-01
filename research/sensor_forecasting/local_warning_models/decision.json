@@ -1,0 +1,8 @@
+{
+  "proposed": "analog_72_high_qwen_half",
+  "strongest_classical": "schedule",
+  "large_transferable_gain": false,
+  "criterion_points": 10,
+  "comparison": "fixed common times and total alerts",
+  "bootstrap_draws": 2000
+}

@@ -1,0 +1,5 @@
+cohort,sites,eligible_sites,sections,issue_slots,arms_replayed,visibility_checks,cases
+kent_april,45,24,11,82,10,6,9
+kent_may,45,22,11,85,10,6,10
+sheffield_april,60,37,12,90,10,6,39
+sheffield_may,60,38,12,93,10,6,54
