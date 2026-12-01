@@ -105,7 +105,9 @@ def run(cache, confirmation=False):
         separation[area] = float(2*6371.0088*np.arcsin(np.sqrt(hav)).min())
         assert not set(sites.id)&set(previous.id)
         previous = pd.concat([previous,sites])
-    pd.DataFrame(trace).to_csv(output/"source_examples.csv",index=False)
+    fields = ["cohort","arm","section","issue","section_onset","lead_minutes","site","id","site_onset","reference_kmh",
+              "threshold_kmh","minus30_kmh","minus15_kmh","onset_kmh","plus15_kmh","raw_sha256"]
+    pd.DataFrame(trace,columns=fields).to_csv(output/"source_examples.csv",index=False)
     pd.DataFrame(cover).to_csv(output/"coverage.csv",index=False)
     metadata={"minimum_distance_to_old_english_sites_km":separation,"shared_site_ids":0,
               "feature_visibility_checks":sum(c["hidden_future_perturbations"] for c in cover),

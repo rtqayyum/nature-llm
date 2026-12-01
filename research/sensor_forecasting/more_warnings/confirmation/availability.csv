@@ -1,0 +1,5 @@
+cohort,requested_sites,source_rows_including_reference_week,source_rows_in_forecast_month,sites_with_forecast_month_rows,last_returned_interval_start
+leeds_july,81,46980,0,0,2026-06-30 00:45
+leeds_august,81,0,0,0,
+southampton_july,52,30160,0,0,2026-06-30 00:45
+southampton_august,52,0,0,0,

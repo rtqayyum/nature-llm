@@ -127,13 +127,15 @@ def collect(cache, confirmation=False):
     print("Passed strong gain criteria", decisions)
 
 
-def bootstrap(ev, lock, output, areas, cohorts, confirmation):
+def bootstrap(ev, lock, output, areas, cohorts, confirmation, requested=None):
     comparisons = [("pressure","reference"),("pressure","speed"),(lock["historical_choice"],"reference"),
                    (lock["live_history_comparison"],"schedule"),(lock["historical_choice"],"pressure")]
     if lock["historical_choice"]!="schedule":
         comparisons.append((lock["historical_choice"],"schedule"))
     if confirmation:
         comparisons.extend([(lock["live_history_comparison"], a) for a in ("reference","pressure","schedule")])
+    if requested is not None:
+        comparisons = requested
     comparisons = list(dict.fromkeys(comparisons))
     strata = {}
     for key in cohorts:

@@ -1,0 +1,19 @@
+{
+  "minimum_distance_to_old_english_sites_km": {
+    "leeds": 36.535370745505695,
+    "southampton": 64.75227762691871
+  },
+  "shared_site_ids": 0,
+  "feature_visibility_checks": 24,
+  "traced_detector_runs": 0,
+  "February_control_values_reproduced": {
+    "reference": {
+      "values_reproduced_exactly": 40320,
+      "threshold": 0.15549178421497345
+    },
+    "larger": {
+      "values_reproduced_exactly": 40320,
+      "threshold": 0.26255674183368777
+    }
+  }
+}

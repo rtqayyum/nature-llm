@@ -1,0 +1,37 @@
+{
+  "strong_gain": {
+    "combined_two": null,
+    "gain_over_schedule": null,
+    "gain_over_pressure": null
+  },
+  "primary_geography": [
+    "leeds",
+    "southampton"
+  ],
+  "independent_policy_replays": {
+    "leeds_july": {
+      "sections": 17,
+      "events": 0,
+      "quarters_per_section": 2976,
+      "arms_checked": 8
+    },
+    "leeds_august": {
+      "sections": 17,
+      "events": 0,
+      "quarters_per_section": 2976,
+      "arms_checked": 8
+    },
+    "southampton_july": {
+      "sections": 12,
+      "events": 0,
+      "quarters_per_section": 2976,
+      "arms_checked": 8
+    },
+    "southampton_august": {
+      "sections": 12,
+      "events": 0,
+      "quarters_per_section": 2976,
+      "arms_checked": 8
+    }
+  }
+}

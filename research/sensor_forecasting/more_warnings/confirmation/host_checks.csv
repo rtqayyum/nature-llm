@@ -1,0 +1,9 @@
+cohort,site,url,http_status,returned_rows,sha256
+leeds_july,47,https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=47&start_date=01072026&end_date=31072026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+leeds_july,47,https://apptris-a-uks.azurewebsites.net/api/v1.0/reports/daily?sites=47&start_date=01072026&end_date=31072026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+leeds_august,47,https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=47&start_date=01082026&end_date=31082026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+leeds_august,47,https://apptris-a-uks.azurewebsites.net/api/v1.0/reports/daily?sites=47&start_date=01082026&end_date=31082026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+southampton_july,174,https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=174&start_date=01072026&end_date=31072026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+southampton_july,174,https://apptris-a-uks.azurewebsites.net/api/v1.0/reports/daily?sites=174&start_date=01072026&end_date=31072026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+southampton_august,174,https://webtris.nationalhighways.co.uk/api/v1.0/reports/daily?sites=174&start_date=01082026&end_date=31082026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+southampton_august,174,https://apptris-a-uks.azurewebsites.net/api/v1.0/reports/daily?sites=174&start_date=01082026&end_date=31082026&page=1&page_size=4000,204,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
