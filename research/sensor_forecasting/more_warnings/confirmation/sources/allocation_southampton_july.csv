@@ -1,0 +1,13 @@
+region,hidden_parity,design,candidate_sites,rank,id,road,way,section
+Southampton area,0,reference,17,1,20018,M3,B,M3 B 215-220
+Southampton area,0,reference,17,2,11432,M27,A,M27 A 915-920
+Southampton area,0,reference,17,3,13164,M27,B,M27 B 915-920
+Southampton area,0,reference,17,4,20025,M3,A,M3 A 215-220
+Southampton area,0,reference,17,5,5578,M27,B,M27 B 915-920
+Southampton area,0,reference,17,6,20027,M3,B,M3 B 215-220
+Southampton area,1,reference,17,1,20037,M3,A,M3 A 210-215
+Southampton area,1,reference,17,2,20040,M3,B,M3 B 210-215
+Southampton area,1,reference,17,3,174,M27,A,M27 A 910-915
+Southampton area,1,reference,17,4,20000,M3,A,M3 A 210-215
+Southampton area,1,reference,17,5,20046,M3,B,M3 B 210-215
+Southampton area,1,reference,17,6,4107,M27,B,M27 B 910-915

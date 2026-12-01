@@ -96,7 +96,7 @@ def collect(cache, confirmation=False):
             lead = issued_df[(issued_df.arm==arm) & (issued_df.outcome=="hit") & issued_df.cohort.isin(g.cohort)] if budget==.25 else None
             med = float(((lead.onset_slot-lead.issue_slot)*15).median()) if lead is not None and len(lead) else None
             parts.append(dict(area=area, arm=arm, development_allowance=budget, **m.to_dict(), recall=h/e if e else None,
-                              precision=h/(h+f) if h+f else None, false_per_observable_day=f/m.observable_section_days,
+                              precision=h/(h+f) if h+f else None, false_per_observable_day=f/m.observable_section_days if m.observable_section_days else None,
                               upper_false_per_calendar_day=(f+u)/m.calendar_section_days, median_lead_minutes=med))
     regional = pd.DataFrame(parts)
     regional.to_csv(output / "regional_metrics.csv", index=False)
@@ -107,12 +107,14 @@ def collect(cache, confirmation=False):
     if confirmation:
         arm = lock["live_history_comparison"]
         limits = ci[(ci.arm==arm) & (ci.control=="reference")].set_index("area")
+        complete = (tables.loc[(tables.arm==arm) & (tables.development_allowance==.25),"observable_section_days"]>0).all()
+        enough = complete and all(primary.loc[(arm,r),"events"]>0 for r in areas)
         decisions[arm] = all(limits.loc[r,"gain_pp"]>=5 and limits.loc[r,"lower_pp"]>0
-                             and primary.loc[(arm,r),"false_per_observable_day"]<=.25 for r in areas)
+                             and primary.loc[(arm,r),"false_per_observable_day"]<=.25 for r in areas) if enough else None
         for control in ("schedule","pressure"):
             sub = ci[(ci.arm==arm) & (ci.control==control)].set_index("area")
             decisions["gain_over_"+control] = bool(sub.loc["pooled","lower_pp"]>0
-                                                and all(sub.loc[r,"gain_pp"]>0 for r in areas))
+                                                and all(sub.loc[r,"gain_pp"]>0 for r in areas)) if enough else None
     else:
         for arm in [lock["blind_choice"],lock["historical_choice"]]:
             limits = ci.query("arm == @arm and control == 'reference'").set_index("area")
@@ -171,7 +173,8 @@ def bootstrap(ev, lock, output, areas, cohorts, confirmation):
         for j,(arm,control) in enumerate(comparisons,1):
             vals = 100*res[valid,j]/res[valid,0]
             lo,hi = np.percentile(vals,[2.5,97.5]) if len(vals) else (np.nan,np.nan)
-            output.append(dict(area=area,arm=arm,control=control,gain_pp=100*direct[area][j]/direct[area][0],
+            difference = 100*direct[area][j]/direct[area][0] if direct[area][0] else None
+            output.append(dict(area=area,arm=arm,control=control,gain_pp=difference,
                                lower_pp=lo,upper_pp=hi,finite_replicates=len(vals)))
     return pd.DataFrame(output)
 

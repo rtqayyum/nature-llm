@@ -1,5 +1,6 @@
 """Fixed donor predictors and fourteen-day historical commissioning profile."""
 import numpy as np
+import pandas as pd
 from scipy.ndimage import gaussian_filter1d
 from scipy.special import expit, logit
 from sklearn.ensemble import HistGradientBoostingClassifier
@@ -62,6 +63,8 @@ def pressure_features(sites, clock, speed, flow, valid, allocation):
 def make_packet(arrays, truth=False):
     sites, clock, speed, flow, valid = arrays
     legacy, alloc = build_inputs(sites, clock, speed, valid)
+    if alloc.empty and "design" not in alloc:
+        alloc = pd.DataFrame(columns=["region","hidden_parity","design","candidate_sites","rank","id","road","way","section"])
     extra = pressure_features(sites, clock, speed, flow, valid, alloc)
     pkt = {"features": {"reference": legacy["reference"]}, "pressure": np.concatenate([legacy["reference"], extra], axis=2),
            "clock": clock[WARMUP:], "sections": sections_of(sites).section.to_numpy(dtype=str), "allocation": alloc}
