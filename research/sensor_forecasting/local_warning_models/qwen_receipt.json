@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "llama_cpp_python": "0.3.19",
+  "threads": 5,
+  "state_count": 196,
+  "orderings": 2,
+  "letter_token_ids": [
+    32,
+    33
+  ],
+  "cpu_inference_wall_seconds": 43.665,
+  "states_sha256": "f39f3220fd85420864279f6fb9ccb58b07c2cbf2aad16ce9c5a18a21e55f1b89",
+  "example_prompt": "<|im_start|>system\nYou assess motorway slowdown risk. Choose the more likely class given only the supplied evidence. A new sustained slowdown means two consecutive 15-minute low speeds at two nearby detectors on the hidden road section, after clear traffic. Forecast onset 15 to 45 minutes from now. Remote sensors are on the same motorway in the same direction. The historical rate is for this section and time of week. Answer with one letter.<|im_end|>\n<|im_start|>user\nA = new slowdown, B = no new slowdown.\nHistorical event probability: 2 to under 8%. Remote speed: 60 to 85% of free-flow speed. Recent speed trend: roughly stable. Remote traffic volume: typical.<|im_end|>\n<|im_start|>assistant\n"
+}
