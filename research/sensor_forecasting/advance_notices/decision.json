@@ -1,0 +1,8 @@
+{
+  "large_transferable_gain": false,
+  "primary": "s3",
+  "control": "s1",
+  "cohorts": 24,
+  "quota_per_section_day": 0.25,
+  "planned_notices_only": true
+}

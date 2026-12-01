@@ -10,6 +10,7 @@ from lxml import etree
 
 from data import COHORTS, HERE, RECORDS, arrays, period, save_json, sha
 from forecast import ARMS, CORE, QUOTAS, adjust, inputs
+from notice_records import clean_text
 from audit_new import read_raw, visibility
 from census import site_eligibility
 from episodes import WARMUP, link_runs, neighbors, site_runs
@@ -78,7 +79,7 @@ def trace(cache,select,source,snapshots):
                          "snapshot_sha256":receipt.sha256,"version_sha256":s.version,"work_ref":s.ref,
                          "scheduled_start":str(s.start),"scheduled_end":str(s.end),"published_raw":found.get("PUBLISHED_DATE"),
                          "issue_time":str(clock[WARMUP+ex["issue_slot"]]) if ex["issue_slot"]>=0 else None,
-                         "description":found.get("DESCRIPTION")})
+                         "description":clean_text(found.get("DESCRIPTION"))})
     pd.DataFrame(examples).to_csv(HERE/"trace_examples.csv",index=False)
     pd.DataFrame(series).to_csv(HERE/"trace_speeds.csv",index=False)
 
