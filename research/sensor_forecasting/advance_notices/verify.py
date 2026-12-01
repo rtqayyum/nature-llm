@@ -17,7 +17,7 @@ from episodes import WARMUP, link_runs, neighbors, site_runs
 
 def select_traces(alerts,events,coverage,source):
     primary=alerts[alerts.arm.eq("s3") & alerts.outcome.eq("hit")].copy()
-    baseline=events[events.arm.eq("s1")].set_index(["cohort","section","onset_slot"]).hit
+    baseline=events[events.arm.eq("s1")].groupby(["cohort","section","onset_slot"]).hit.max()
     choices=[]
     for r in primary.itertuples():
         u=int(r.onset_slot)

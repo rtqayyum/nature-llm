@@ -23,12 +23,12 @@ PAIRS += [("s2_s3","s2_llm"),("s2_s3","s3")]
 def covered_events(key,clock,cases,look,witness,source,base_hits):
     result=[]
     for i,case in enumerate(cases):
-        for u in case["events"]:
+        for j,u in enumerate(case["events"]):
             ids=[int(witness[h-1,i,u]) if u>=h and look[i][u-h]==u else -1 for h in (1,2,3)]
             best=next((x for x in ids if x>=0),-1)
             event_time=clock[u]
             info=dict(cohort=key,area=key.split("_")[0],section=case["section"],onset_slot=int(u),
-                      onset_time=str(event_time),s1_hit=int((case["section"],int(u)) in base_hits),
+                      onset_order=j,onset_time=str(event_time),s1_hit=int((case["section"],j) in base_hits),
                       covered15=ids[0]>=0,covered30=ids[1]>=0,covered45=ids[2]>=0,covered=best>=0,
                       record_id=best,ref="",version="",distance_m=None,source_age_hours=None)
             if best>=0:
@@ -58,7 +58,7 @@ def archived_baseline_support(files,works,cache):
             lookup=outcomes(cases)
             witness=exposure(area,sec,clock,files,works)["onset_witness"]
             rows=known[known.cohort==key]
-            hits=set(zip(rows[rows.hit==1].section,rows[rows.hit==1].onset_slot))
+            hits=set(zip(rows[rows.hit==1].section,rows[rows.hit==1].onset_order))
             assert int(sum(len(c["events"]) for c in cases))==len(rows)
             results.extend(covered_events(key,clock,cases,lookup,witness,indexed,hits))
     pd.DataFrame(results).to_csv(HERE/"prior_coverage.csv.gz",index=False,compression=GZIP)
@@ -66,7 +66,7 @@ def archived_baseline_support(files,works,cache):
 
 def paired(event,sections,days):
     selected=event[event.policy=="q250"]
-    wide=selected.pivot(index=["cohort","section","onset_slot"],columns="arm",values="hit").reset_index()
+    wide=selected.pivot(index=["cohort","section","onset_order","onset_slot"],columns="arm",values="hit").reset_index()
     rng=np.random.default_rng(20261201)
     reports=[]
     pooled=None
@@ -164,7 +164,7 @@ def evaluate(cache):
                     issued.extend((key,policy,arm,*row) for row in aa)
                     events.extend((key,policy,arm,*row) for row in ee)
                     if policy=="q250" and arm=="s1":
-                        base_hits={(row[0],row[2]) for row in ee if row[3]}
+                        base_hits={(row[0],row[1]) for row in ee if row[3]}
             coverage.extend(covered_events(key,clock,cases,look,z["onset_witness"],indexed,base_hits))
             observed=lookup!=-2
             native=z["native"]>0
