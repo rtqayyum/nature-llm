@@ -1,0 +1,15 @@
+{
+  "searches": 30,
+  "query_states": {
+    "rows": 30
+  },
+  "archive_rows": 2446,
+  "unique_ids": 1801,
+  "qualifying": 73,
+  "qualifying_with_previous_reason": 2,
+  "sampled": 24,
+  "mapped": 23,
+  "unique_detectors": 45,
+  "sample_sha256": "bfb66384278b66b55635c02db0a3c3278264cbdd4fd1186aa3616b7f6840e0ea",
+  "catalogue_sha256": "ff358e67ab1383c302752907024f52cafb77a1950dd948ff1967d8094e007070"
+}
