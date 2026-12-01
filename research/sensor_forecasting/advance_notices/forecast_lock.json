@@ -1,0 +1,182 @@
+{
+  "study": "S3 advance notices",
+  "cohorts": {
+    "surrey_jan": {
+      "sha256": "6b9250985894d8d12b75f975b5ad0a7cf95716fb26816d056c5fd483327ad9f1",
+      "observations": "c774dd731cf0433a7015c425fe56d03f15e014f4fe0831eb35e3ff04aafdc277",
+      "commissioning": "bd2a09b32f84b5ab2f6124e0bba721c1b79bdb897fe337920958da397f551ab2",
+      "receipt": "a6f5671fe8722b6317db45e518b6b8b1c9c2509695674be814474e190738c48a",
+      "warnings": 46
+    },
+    "surrey_feb": {
+      "sha256": "7248458d241ce01054546d0050b9375847ec5fa3455e5879465d982101accba3",
+      "observations": "b7e32d61958f32a46dc276ec00d5184af59881518fe566f19faefa0f80d1cd9c",
+      "commissioning": "bd2a09b32f84b5ab2f6124e0bba721c1b79bdb897fe337920958da397f551ab2",
+      "receipt": "ecb42bde34bf502db62273ce72787d5b9ecda68b702602cd447ac76094a19ebe",
+      "warnings": 42
+    },
+    "surrey_mar": {
+      "sha256": "fd1f4691c1b251a631a29a96d8a03c7e75ba8ca39c301fc0fe68526bbd7bbb90",
+      "observations": "b518324abbc800d6d49fe4c407df582354d0e9269957411e387c13bc943ba165",
+      "commissioning": "bd2a09b32f84b5ab2f6124e0bba721c1b79bdb897fe337920958da397f551ab2",
+      "receipt": "715ff9460ded6eeba2a9bd151e835c058b268bc6698f405bbaa7e59cfcc4f896",
+      "warnings": 46
+    },
+    "surrey_apr": {
+      "sha256": "31549255930b82ff8cbfc010a90b456c7ef998b6a52aee9ec455e2d9015de870",
+      "observations": "d447f0f1679bd934018a5a8449a4918dfe53909794d0d7daf9837975c822f1b2",
+      "commissioning": "bd2a09b32f84b5ab2f6124e0bba721c1b79bdb897fe337920958da397f551ab2",
+      "receipt": "980153fd4982608227ca82cd1d4a4de7fdfcadf93bd797fb24bd1d03076855fa",
+      "warnings": 45
+    },
+    "surrey_may": {
+      "sha256": "d1010d24401f40161fbbd5254c1a4e4d122d5064d1198def6e0ea5f1d167c3d4",
+      "observations": "b5b6d8523ed1c552fa943805733d7b2ea0621e3d5c864012a3a6fecf30016737",
+      "commissioning": "bd2a09b32f84b5ab2f6124e0bba721c1b79bdb897fe337920958da397f551ab2",
+      "receipt": "1eaf694669e5012cb5f6505390d8627e4cd11d1a6218ac0f5225092a27d0487d",
+      "warnings": 46
+    },
+    "surrey_jun": {
+      "sha256": "73a0ec98112a8a93ab6522fa4333d1de6bf56c5287d634586e13cbbe90327089",
+      "observations": "29dbc0745292bc63cce037700ca82f736debfb4ae036fca5b4d198147b690302",
+      "commissioning": "bd2a09b32f84b5ab2f6124e0bba721c1b79bdb897fe337920958da397f551ab2",
+      "receipt": "1eca1d618f702c46f718d43d2ecf88e66d0b8850e2b89151c9774b7f3269a7c6",
+      "warnings": 45
+    },
+    "essex_jan": {
+      "sha256": "c03bd4523ad43a5154f8d57dbded2d6b1f0ce1ed3e7ff634c43ad41156708df4",
+      "observations": "ee6dcb90616d4f0ef4009e64b5c0ab7fcedfeca7b5d4c65aff365e1addce513b",
+      "commissioning": "c92de5d2c6a99529ef52c0767ea3665bcbe3e54e187925b9a2a633d95e817a24",
+      "receipt": "b91e8592a97b45aa79bbf007c2dc800089a76ba166afb60478c5d1f7c1ebc3e0",
+      "warnings": 46
+    },
+    "essex_feb": {
+      "sha256": "3775bee85ac8773e7ee4e23deb08c6b8203c1aca51bedb580e60c83045938467",
+      "observations": "6ca6aae7faa667c3711781e001127858d65a19f2f8aae8eb8b10f39e3f0b8024",
+      "commissioning": "c92de5d2c6a99529ef52c0767ea3665bcbe3e54e187925b9a2a633d95e817a24",
+      "receipt": "96adea44241e45f73d5cac396f98d7b4bbd1549a36db93473a4ee9cd776f69d1",
+      "warnings": 42
+    },
+    "essex_mar": {
+      "sha256": "76bd5df69c5d9a9b7e6e0256d7c23067282785f30142bf021d8774bae37752c6",
+      "observations": "81f7cfb836e843f959f89cf3ed45bb3df73db734bb9c22ba4dc27e3944d597bf",
+      "commissioning": "c92de5d2c6a99529ef52c0767ea3665bcbe3e54e187925b9a2a633d95e817a24",
+      "receipt": "34b4a376f55ab32ea85f8f4e71de49169085c52868031d99666ceafa570503ca",
+      "warnings": 46
+    },
+    "essex_apr": {
+      "sha256": "ee70b9cc890258c557de60a10ec8714b953ecabb8f52c42b18b427688bbbe211",
+      "observations": "cae0b39748f2c3e7e196380558ef60eb92664d280ca48cc12199dcbac7bee956",
+      "commissioning": "c92de5d2c6a99529ef52c0767ea3665bcbe3e54e187925b9a2a633d95e817a24",
+      "receipt": "846635fff7e77273382e06c71e0089c5bb7a726e37ebd6a7fbe5320e30f75658",
+      "warnings": 45
+    },
+    "essex_may": {
+      "sha256": "5830628511b168e2187d7e0c821b80ec8558bc65aed4990b4921af0adc9c5b3c",
+      "observations": "43b9e6149bf27c5795fd90035bd2b8a07b8a50597dba8e93efe9e382108a00c9",
+      "commissioning": "c92de5d2c6a99529ef52c0767ea3665bcbe3e54e187925b9a2a633d95e817a24",
+      "receipt": "ade674a0f58a5b436d5926abe8fc694d1f1df4342a0ef10a3f3f66f670bf1d59",
+      "warnings": 46
+    },
+    "essex_jun": {
+      "sha256": "a11059f6bd956095b9093f1192bb65db24a8188a0db4535783ff54ebea87c7b2",
+      "observations": "5af4321f6a17c16f3dbc1bb2e4f3197fe1981fd15176bb55e11221a60555ccd8",
+      "commissioning": "c92de5d2c6a99529ef52c0767ea3665bcbe3e54e187925b9a2a633d95e817a24",
+      "receipt": "3039c0151b3af8ab5e930236346bf21d05a7d7f0e1b08c589c44fae2f9d8e6db",
+      "warnings": 45
+    },
+    "cheshire_jan": {
+      "sha256": "55a0ce85cf38bdfe8ee01f095b5a132270db8d1b34eaada9d4e84d6033cee59b",
+      "observations": "6518fc68aaa3267e880f50a02ec1e29984af6abfd710c406e252280b88fc921a",
+      "commissioning": "dac39307627af36432b04866b0285d71ea053bf96ebe18ace2a01feba0f8957b",
+      "receipt": "12be6798f980c966446b3e0cc6535052b3a694cf8b4ded0524832346f17704e9",
+      "warnings": 46
+    },
+    "cheshire_feb": {
+      "sha256": "045d44b6a17649a525bd95f06e1baf23d66e84a92dc5c30c9eaf4b31992ed8ee",
+      "observations": "497fe96cdd3615ebd79dda20b34296799227e5cd629b75b33e60fe2a9c514dee",
+      "commissioning": "dac39307627af36432b04866b0285d71ea053bf96ebe18ace2a01feba0f8957b",
+      "receipt": "fca3cd6802be42985b320032db80250b3e74672b53cad2c80ee1443b77eaba6d",
+      "warnings": 42
+    },
+    "cheshire_mar": {
+      "sha256": "0788ab1972cc856dbfa938316fb0fe70a6b95851f2548e356ada84aed07d15c1",
+      "observations": "71b88dcce068aa8ba44535e4472bc15c85ab6e355e75adc316d75df7c4cfcdfb",
+      "commissioning": "dac39307627af36432b04866b0285d71ea053bf96ebe18ace2a01feba0f8957b",
+      "receipt": "cb896a000e0de1eb388935bb1a762c63a87790e4b5a2ac7bbc29a33c54b08dac",
+      "warnings": 46
+    },
+    "cheshire_apr": {
+      "sha256": "22c7a5e6d3ea81dd90f36a3a89ee9cb19795c5e83e112d761a1cfd40f4293ac0",
+      "observations": "b91c83f80d878d224da3d2313eb2e873fa3f98b242ae4fcadb27f516030dddde",
+      "commissioning": "dac39307627af36432b04866b0285d71ea053bf96ebe18ace2a01feba0f8957b",
+      "receipt": "0fb2d2bab625a30b4e1524833d989daa7d419e411ad99cb78a953cb11622d8a5",
+      "warnings": 45
+    },
+    "cheshire_may": {
+      "sha256": "9e999379a6712a34c051d7bcccc9e509f2f4c479ef17b440e357966d9618ecf2",
+      "observations": "ac65fbfd620fdb7133c8bb1f71d1916527df7660c626c6652e4ab42431cd1734",
+      "commissioning": "dac39307627af36432b04866b0285d71ea053bf96ebe18ace2a01feba0f8957b",
+      "receipt": "0620632b5aaef0ba20c63b8d0916ac55e537bfd084e937d0992220acee4eea4e",
+      "warnings": 46
+    },
+    "cheshire_jun": {
+      "sha256": "fd915765f6e60f66839f122570b0e65537d70c0fbe427fcf9aa86fde05ddf6e2",
+      "observations": "f2d4f7ddcd4ef3db9592d7ad0886acbb9c7540736ab6bd2d9154f94a1249d7a5",
+      "commissioning": "dac39307627af36432b04866b0285d71ea053bf96ebe18ace2a01feba0f8957b",
+      "receipt": "0e4ba00b2304812c472f786145ed06f724b46547d5ba9a6d6dd703b5209bb245",
+      "warnings": 45
+    },
+    "mersey_jan": {
+      "sha256": "9c53ed3ed2b39e7fa6831f53c6215b3af9587cba5dbeca263e684ab4a040d933",
+      "observations": "99a49f9f7c5d0162f5687515646fb8c07fa6deaff1a68d3b22846295345cd260",
+      "commissioning": "8f0be84e01969e4c874d0a5796c10417d46d6d9b8a714dfd8b6209453838e954",
+      "receipt": "7d43642b05341d5053e53465bec0056eb1ddb9bfa880c64ed414c1019e4ac5f7",
+      "warnings": 46
+    },
+    "mersey_feb": {
+      "sha256": "834cc1c361da52b6da863b4b441dc80e0752367987167d37aff034697c83d2ab",
+      "observations": "0e86673f6bc0ab89cc0b07c8bc2ef38508c7f59877c07c66464fb75d14f86c91",
+      "commissioning": "8f0be84e01969e4c874d0a5796c10417d46d6d9b8a714dfd8b6209453838e954",
+      "receipt": "b790a6b34aeae4eaeb2db1152beb66de450fd0622a3654255ffd5208fffce40d",
+      "warnings": 42
+    },
+    "mersey_mar": {
+      "sha256": "a6c92e8624dd7fe9be0df12e4af727c7a0875f7696b1de7b3ff019a4c80868ed",
+      "observations": "f3eb6c45c3fdee227afbe5094562c67dddcb6f2510ed9860597fa3edac947c14",
+      "commissioning": "8f0be84e01969e4c874d0a5796c10417d46d6d9b8a714dfd8b6209453838e954",
+      "receipt": "7299efad053cbfbcd4166df0c65c4bdd9d09c9fd6b3cfac47dc365c524e9d370",
+      "warnings": 46
+    },
+    "mersey_apr": {
+      "sha256": "46ad4f90ae5767080b22d71c4b89c2c9af9318b7d5e4c4b8e409b0eb7610d7dd",
+      "observations": "c2aa1704c5d9669463de5acd494ec215e8e537e316528b893fa26a89e3ebce6c",
+      "commissioning": "8f0be84e01969e4c874d0a5796c10417d46d6d9b8a714dfd8b6209453838e954",
+      "receipt": "9a012aca2f852289b3f68d9f462d18cf33de8f123fb2d22883dcef786975e5ad",
+      "warnings": 45
+    },
+    "mersey_may": {
+      "sha256": "62ebb52917bf06ccbf845f47107163054e698ffde45b248b49247709d62d9da5",
+      "observations": "14945d8a159a9d1a2d3bf8e02a772f3a103feb16512111c5b3387fd2f8576570",
+      "commissioning": "8f0be84e01969e4c874d0a5796c10417d46d6d9b8a714dfd8b6209453838e954",
+      "receipt": "52498c370a0754e8e007dc5ddf1d021a4fa08cb02ceba1230b14959805a64a5f",
+      "warnings": 46
+    },
+    "mersey_jun": {
+      "sha256": "9adbdfb5c1b69c8950b25653c95658a8c71f1fc55d832bab8fb2d35e7b8d6611",
+      "observations": "337cad10f97cc32fb07cadeebf398ed7fa0a5bf9aca90df4272bfe5f861284c4",
+      "commissioning": "8f0be84e01969e4c874d0a5796c10417d46d6d9b8a714dfd8b6209453838e954",
+      "receipt": "d389a199f9c1e2c026bcf49f220ea2f0226d8482ba88bd3d530b5ff631fc2e83",
+      "warnings": 45
+    }
+  },
+  "inputs": {
+    "sources/weekly_snapshots.csv": "f649b07b08f1192c1cf0c585ff9a8d225e3ca12934c8bf751817865cbe05171c",
+    "sources/linked_versions.csv.gz": "6919a9ac8f793ba18f0735ea9527353f14e00520950f6117d5648a79c34f678e",
+    "sources/descriptions.csv.gz": "d1882d03416f124290ce5692216a1039c763a1ceab66e65a23f077162e216f20",
+    "sources/inventory.csv": "e98280a19d577a5188fa79173762811047ed767a8bbc3c3d8c61f25b62177506",
+    "qwen_weights.csv": "df50ffe8cdff6ffcd9216da0336fe075580dfc32a5849a4c9c65a91818ec20a5",
+    "qwen_notice_logits.csv.gz": "b41e343f9f309dfe6628ddebf80d25cf530bf25b73613c84036fba8008dde271"
+  },
+  "base_study": "dd292d1e6ee8b949d21355bf2fbe1216fbdbc801"
+}
