@@ -1,0 +1,53 @@
+{
+  "original_model_lock": "cd1d8f9fcc2a4e9256ce02ef2ba9f262ab4751e5504c34184ed81180b5ffb07f",
+  "cohorts": {
+    "leicester_march": {
+      "file_sha256": "b0aba555ee9f5742116cf696aa2f9caef15851e0716fdcdad64bc92a98210446",
+      "monthly_panel_sha256": "74d2bc730a16d0f174f9c1f55f1012085f320ce64d4ce3c662e2b35abaaa7b27",
+      "history_sha256": "a42c78619d40596e19f39a0ff205e4460a08a1ea5d10fa02c0d594aa40ba4f67",
+      "thresholds_sha256": "f2e140069923f55a60ba52090f466c7100b255d206f822702225a8f68ddd9dee",
+      "source_receipts_sha256": "c5c5e80207ab9abe2beb23947b87afb7b8670f930ef3985b97ae39aefe30254d",
+      "warnings_for_every_policy": 46,
+      "score_shape": [
+        6,
+        2976
+      ]
+    },
+    "leicester_april": {
+      "file_sha256": "68336843b50a302879c8032e6671276dd17da9d2463291c15d7c4499a2a6225a",
+      "monthly_panel_sha256": "81b5f89c06a03e39fd052128ce247f92650e8e564a665a017478ed5f3f59b1de",
+      "history_sha256": "a42c78619d40596e19f39a0ff205e4460a08a1ea5d10fa02c0d594aa40ba4f67",
+      "thresholds_sha256": "f2e140069923f55a60ba52090f466c7100b255d206f822702225a8f68ddd9dee",
+      "source_receipts_sha256": "d9d1b628df2216772a9c6fcb3e0b6eac4c9c30519c8eb44c9529255e9dc0e92e",
+      "warnings_for_every_policy": 45,
+      "score_shape": [
+        6,
+        2880
+      ]
+    },
+    "preston_march": {
+      "file_sha256": "ef104bbe0b01034298caa4f8b59ea09eb1cf555f5df01e4d277b67f623f1eb08",
+      "monthly_panel_sha256": "84d5052b5c3c641bfc8404f6d2d5880e477784485e2d57a13827acd0e6fb5615",
+      "history_sha256": "42e6fe5ee4c78e7ac6c37b7fea49acc15320d9d5f6897713d7d4180e106cea74",
+      "thresholds_sha256": "1957aa4c46d87abc1de9d556e1cc36297f156aac8dc8420c01b0109c142e07f0",
+      "source_receipts_sha256": "299f97e5dcc29fafe00bbdb71344e69fb33654352bb097a7f6456729fc6801c9",
+      "warnings_for_every_policy": 100,
+      "score_shape": [
+        13,
+        2976
+      ]
+    },
+    "preston_april": {
+      "file_sha256": "fe9794759208ac736816918d032f91bf326649935d62da49cdaf397ad2ba4905",
+      "monthly_panel_sha256": "e20fa2f6859446ad05864b94e113c2b5a4050c77ab517688daf2e8fc573beb79",
+      "history_sha256": "42e6fe5ee4c78e7ac6c37b7fea49acc15320d9d5f6897713d7d4180e106cea74",
+      "thresholds_sha256": "1957aa4c46d87abc1de9d556e1cc36297f156aac8dc8420c01b0109c142e07f0",
+      "source_receipts_sha256": "bbd509e0605b7f820299d345ebe8294cea75d3e71529f7fa612c38235b2cd4e4",
+      "warnings_for_every_policy": 97,
+      "score_shape": [
+        13,
+        2880
+      ]
+    }
+  }
+}
