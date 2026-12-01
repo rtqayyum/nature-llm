@@ -1,0 +1,270 @@
+{
+  "group": "development",
+  "cohorts": {
+    "surrey_mar": {
+      "actions": "aae5604507c8423b20eb994c302df986932bebe7e46b4910267919710cc3e72d",
+      "inputs": "b518324abbc800d6d49fe4c407df582354d0e9269957411e387c13bc943ba165",
+      "scores": {
+        "season14": "1fa157ba47392a8b339d0c5c4613d5b744a1bf40751d8c9e7f85749d59389251",
+        "analogue14": "2ed470372f92ba2f03d58a89dfd8177e4971f28fec6f7fc69050515e8db4350b",
+        "qwen14": "8e4398aeb9b730824091d632749602e424b20f0e1f7cf23215c4b56bee7ae869",
+        "season56": "8b57408dc1c7f0aee5aa0d2152b4eeec5a06b3db512eff6a1a48b4e00cc2c1ba",
+        "analogue56": "f330ddd15d5ed2fec3085d09d3dca594fe55a30b92250cc1acb4190d59ee804b",
+        "qwen56": "089bcd0811f11aa3f4858d3d666d3239db20eb0fde5d31f5f5989d277fa27a02",
+        "logistic56": "27f3ccf84a991a742a6ea9890cb5bd942e5b29cc3cd910d35ba9a7cd32d134f3",
+        "boosted56": "092422023cffabfaa78e19420b09022b660c0c6ff8eed51499edf1b0b33c4248"
+      },
+      "primary_warnings": 46
+    },
+    "surrey_apr": {
+      "actions": "4af07ad3ef59f31b42fcc6f653050cc43bbc21d4434141ff5449da435f597464",
+      "inputs": "d447f0f1679bd934018a5a8449a4918dfe53909794d0d7daf9837975c822f1b2",
+      "scores": {
+        "season14": "e7175bc5b0327ab6cdba4c5615b504f0b89782fc92b8a9b14c1cf60edf7d5126",
+        "analogue14": "c9c4de215b693eb87774931c81ccc5789836fe1533ee4fc2735aa4fea2650931",
+        "qwen14": "63eb208e0e743f78d43f67a9dc85c07bf2a922a9eeb06369e98942d1225c8b95",
+        "season56": "be85d03b1125f9dfab3c4dca736dd4bdef4ba685df22d8bbcd1903fa09327a8d",
+        "analogue56": "0610a7b4241a175a3e730e1f76415e090a9a791ee51961f49245b04d5636c1eb",
+        "qwen56": "beb895e0f946320e694fbc3a1efd54d1cb2890e3a9baae70c79c9be37017fc3b",
+        "logistic56": "550cb0de2db70f1e7d94e39184ef03b8ee7744c9b3b541e97de3f38edeb178eb",
+        "boosted56": "66a67236fbf5960c2957d60831af95971243c0a35220235b34d565ed21426083"
+      },
+      "primary_warnings": 45
+    },
+    "surrey_may": {
+      "actions": "0315cfe737b5797b34ea2dda4350de533fddae34e5bf795f8ec0780c1334e813",
+      "inputs": "b5b6d8523ed1c552fa943805733d7b2ea0621e3d5c864012a3a6fecf30016737",
+      "scores": {
+        "season14": "44af022fb8b28fc4f99fbb6d1751b841f65021e7381a054471af4b48c7c4ca65",
+        "analogue14": "1b3db0a92dcc2375ddce16403244dc64b249c3c6a1ff90468cc056df9f5f5bad",
+        "qwen14": "36a7b64c79a9e608a4ce421b32a2694b9e4798e28dc5dc6fe157cc384985552b",
+        "season56": "033acbcecff8e9c81d1ffe9a0552f6de3c292c3dd5c0283e42e8207c33ec1ede",
+        "analogue56": "3a249f91903f4670db726a6682591ba121603bbb9ff101622d7199e85f8d7e50",
+        "qwen56": "30b78a4b911427d7b38e37c4062693cfaa742f01aac5a8c38f339ec72adc31d5",
+        "logistic56": "a3405c1360f34fd74bc8ebeb2ec07d0e1b20d785506e8dd66f13f2046bd26a98",
+        "boosted56": "32a131b3c1dc974ac64dfc3088adc17ec23aa93d18e13d092fb6886de0a1d9e3"
+      },
+      "primary_warnings": 46
+    },
+    "surrey_jun": {
+      "actions": "d34e5dd6142f673059290847b3fbc5c2abb7b454ec126b5132bd1f615b22fc6c",
+      "inputs": "29dbc0745292bc63cce037700ca82f736debfb4ae036fca5b4d198147b690302",
+      "scores": {
+        "season14": "7d24968d90f80154c7e8f3247a0c6f021197729e2ab56a3c205a8d692020f09c",
+        "analogue14": "92abdaa532cf7a8dacbfb8b9d28b0c5437267f2889087adc3421658cd1123921",
+        "qwen14": "4b0847b9e228bcfe63a736e8c5c5cedc56cfbafd142d82e679f6be37933143ef",
+        "season56": "05bac9eab21e1b3ddda276f2238f37e8544e8dd8426407e75976abb2a1e7681a",
+        "analogue56": "b1f32893e184bba7d062fa58798e34d340921b99acd34e2d5598bfa83c53f187",
+        "qwen56": "296f6ca23162ed04fac46f239cf7cc3e0e1d681f1ed2e666976b78315ede7bcb",
+        "logistic56": "6f656763c9326e65ba330c3814accddb0337f2331fc1173a391a5f67f0ad58cc",
+        "boosted56": "3fe08a74f3c5b7c4164edf72f93c2575e678d31838dea1662a6fe0bc753f9390"
+      },
+      "primary_warnings": 45
+    },
+    "essex_mar": {
+      "actions": "0b07e504976bebd1f822c39f97f2b4d8523025b10e6eb26f72533f5848e446bb",
+      "inputs": "81f7cfb836e843f959f89cf3ed45bb3df73db734bb9c22ba4dc27e3944d597bf",
+      "scores": {
+        "season14": "1e7e823198c31e8cf06555203e65edf0140f45aa69476a7b14e592089b2fcbb7",
+        "analogue14": "696540284e3e2721bc3609e4423a8c471e5edfe9987240c3aec0adf192acb665",
+        "qwen14": "1b14d1305244c4be26d8b18003b6819a293ce46f611c4f58e700d11f5a3b8731",
+        "season56": "15b9b5ab993ee0099b8669abadd1b2eec06aea623605c959ea95659b2e4d11f8",
+        "analogue56": "90fb0040b615849dfd6cd0742254764c57ff40bdac1d1675791f1993912734a3",
+        "qwen56": "52c1e76af3da99b55ee7d686b8cb5934aee38a123cd917c9caa037cb214db0b1",
+        "logistic56": "6870129ebd182ffdc01a4dd66936e1ac5441ac9e761fcd0f40f0bcf885098744",
+        "boosted56": "d5766fd48592efcbd573fb3fb6b21821a145a3b1acd4b7d669693a6aaa7188cc"
+      },
+      "primary_warnings": 46
+    },
+    "essex_apr": {
+      "actions": "19a76de592f73c0d888214bb8da926794696a48c76e3aaca81e341c3e2d8a239",
+      "inputs": "cae0b39748f2c3e7e196380558ef60eb92664d280ca48cc12199dcbac7bee956",
+      "scores": {
+        "season14": "3c1ec908ab0130bc5ba5620848decf2ec1e3ac64e5d98adf9e8d43f2897d803a",
+        "analogue14": "3f64e897d6aaf0d73f53a8a9e8267eca87e01e5c2f7290b883f12715fc8f5f12",
+        "qwen14": "01d80defec8b009e816dbce7ac341d88db61818c7c5553f88b133c37064bddf4",
+        "season56": "d899bef00aa46ff287e61ee9af048fb24dfec8c4296f14fb680e584c033a83ff",
+        "analogue56": "b08ef0dfe2603c9f45d759563ac38a85b9f6fe51b349e00be746a10d2b7a5277",
+        "qwen56": "4d2109ac5b40e7f3c59e3e4c1c2b32455ba16313709da3156bfe6c4d44c31612",
+        "logistic56": "0efccde33433119a2a3da99a2e8be6a5617244f5f79c116b6faef7bb8bf272d7",
+        "boosted56": "5123430a62646744c2164744f958cba8c6813c0bb20f867fdddfb25ef1bf28de"
+      },
+      "primary_warnings": 45
+    },
+    "essex_may": {
+      "actions": "99cc6564f8ea6bb592453c72d84e68c82da4c9cccb681a3f92d6558e92453bbf",
+      "inputs": "43b9e6149bf27c5795fd90035bd2b8a07b8a50597dba8e93efe9e382108a00c9",
+      "scores": {
+        "season14": "35dc67a1d9074ec61711278fb94be8f9ec9b3ae76faa12974a00ab4430aa095f",
+        "analogue14": "5cd7cf25ad651e0176e7e47a37b2245f3ed7758960f50a7cb56fc4540d454a56",
+        "qwen14": "cdd60175dc8628041c19927430c9eb37be2cf0f077a7e45a09e88233b0dc4f6d",
+        "season56": "4369678ba7e7606469d768c8f7a40decf246677f3746ff66379d64c3ac7f9fae",
+        "analogue56": "5e4a2019d9a72ea56d8c2a6ff0b3ffc68586eb6288af4ecee8d27c245a01908e",
+        "qwen56": "81efca4621f4874df84e59f5a96c5a6f9c4afb24e02bcac44f4cce840163e566",
+        "logistic56": "03fd52921cd048796cd62060ce1f7895bfc1307088130c671499a649c54c7fd6",
+        "boosted56": "2c3217afb5087335e6710d37ae34426f9e1806696f09718d3081687839de220a"
+      },
+      "primary_warnings": 46
+    },
+    "essex_jun": {
+      "actions": "8e444207ac05cd20cb6e4f90117afb7a0721f9c3d2be0b9992ac4c03b376d1b0",
+      "inputs": "5af4321f6a17c16f3dbc1bb2e4f3197fe1981fd15176bb55e11221a60555ccd8",
+      "scores": {
+        "season14": "19c84af45f75c7d22d5e32d7daa69891ec4f281f1c8bfbf7e1d24bb9de0a2d70",
+        "analogue14": "031ed9ac97214264ee3dfc996cd7fffca874c5be86c60106cd25f7b8e9f600d5",
+        "qwen14": "ee08401ddce385b470ba055942fbad2098f1ea8ebf134a299ec63a68b4e91c5c",
+        "season56": "5e733859eb1cfa6b7c41ba0ed27feb86bf63772cd7a09c87925af161eae5b4e5",
+        "analogue56": "665ba9a7b6ce8e4686d6e5acf44ee4df71b09b2abdc33bf4c86e82f87fdc4478",
+        "qwen56": "4780d9ba2c4a6e0c5484e01df12646066e8024c84d375b38ce12b5d43e39ce22",
+        "logistic56": "570ffd3bff7819341604363f31acc61e731eb8680a1174e2e8c07124fbb2a44a",
+        "boosted56": "0ad52846561f69ee3598644dc5722453b0d79cae23eb61e4f18a2bd1de1b4aa6"
+      },
+      "primary_warnings": 45
+    },
+    "cheshire_mar": {
+      "actions": "014a65bd85ed4288eb7af2ec7b26cee67e000c74977e5caac3f523026542c823",
+      "inputs": "71b88dcce068aa8ba44535e4472bc15c85ab6e355e75adc316d75df7c4cfcdfb",
+      "scores": {
+        "season14": "fad8f45a1dfcd48fcd2f8cc43df73f44a423495ae0e16c45bec0b4cf43003eb1",
+        "analogue14": "0c2ab58ea5aba92d0bf4583fe2959da7ec8a96a2906153705e71d2cb324eb596",
+        "qwen14": "3f0bc5f88efb8d137af6123b50a9fba75694a01e8cc8d3e4704de5841df691a3",
+        "season56": "7a39265ddb3a822502cb5770844f4686eac4dfd2345a0fd25a3a8b67a61133e4",
+        "analogue56": "8befa23af86312b9da133ba7a6e08facfbdc5f11c47f4adce2731ff8350e60f9",
+        "qwen56": "8183db95f55cfc9e9631f86bcaa5fe83af62cb73cf5f91171934512179414d2a",
+        "logistic56": "b2fb021bb4489db71649170784578a5715a250506dbc6288857c18b3f5e5b5fb",
+        "boosted56": "9fce9384bdabc4c1d532c4c73ee5382e036252913cd4f03c30501743ab182520"
+      },
+      "primary_warnings": 46
+    },
+    "cheshire_apr": {
+      "actions": "66ca677e9a799c079fe77227f983a155076ee25cb673d959f9cbc84807cc1499",
+      "inputs": "b91c83f80d878d224da3d2313eb2e873fa3f98b242ae4fcadb27f516030dddde",
+      "scores": {
+        "season14": "f41c4673de7a33c0e5ecd4d538b0dd193f007bedaf85a6d94bbfab039f3c3370",
+        "analogue14": "37053d894428e80fa2538647a03c3dd06f6439531031f6506d84019986ea2eeb",
+        "qwen14": "15115e61beca39c402d1aa76fcf63992bc79dcd985e75b28929712f34947bb6a",
+        "season56": "7f725e2f67c8bec59da60017034a2fccfc4372a1913779776cfae9fea9492a9c",
+        "analogue56": "8799aebda05b02c62c4473458b681973c957a904727485c7b932c45fc88e90fb",
+        "qwen56": "2d848893c07b1eb6596b1ac389137839a7ec35921c5ce73af05aaaef30f42788",
+        "logistic56": "2584c6c6f184b0bd5405b34324e878307e13867de63423662a8f02de61564070",
+        "boosted56": "fed325b7ffd88e3c04a221110a3a141bd42761833d394d14a919cada102108fa"
+      },
+      "primary_warnings": 45
+    },
+    "cheshire_may": {
+      "actions": "80be061a57161c05a5456c128f60aa281542dad9ecb796e90b1685100c7ec323",
+      "inputs": "ac65fbfd620fdb7133c8bb1f71d1916527df7660c626c6652e4ab42431cd1734",
+      "scores": {
+        "season14": "1f4f5d96aec08aabc708e6bdd80c37e9ea5925afab4f42f2494f4c899ffd2417",
+        "analogue14": "f6eb3bfbc559a6e2c0ee3febf5604b6b664c2be25c957f71f6e3730dad999932",
+        "qwen14": "8d62ba135aafc5df6995f26f996fc82bc100c3886a46448d2ec542dc442dfbd9",
+        "season56": "b814ea31079c5955814a404f18a5326e1b27dee5e730f24a59bd114c490bb6d2",
+        "analogue56": "c132e13d694273530d8247fcbe5e842c219fd57ec74dc9843b51eb3a1b546877",
+        "qwen56": "c01300fd74c149a53053ba70652909b360c0abe4899040ed627834b9fc0f0ebf",
+        "logistic56": "64419b34a6554e436f2f19a2e061d458db2d6205ccd917951077ecbda6aa4238",
+        "boosted56": "d2bd23fcabcd5750eb2f172602e1f1ec627b9c48162cba060eaa53f34ee45471"
+      },
+      "primary_warnings": 46
+    },
+    "cheshire_jun": {
+      "actions": "5327f7bfdf19968ae6d8ea5e77eeda1e687cbce6f8c22030ad3290ea97ad28f4",
+      "inputs": "f2d4f7ddcd4ef3db9592d7ad0886acbb9c7540736ab6bd2d9154f94a1249d7a5",
+      "scores": {
+        "season14": "aba41139d10b4ab49a9057a85a353c3b8209faa96390b46a9815ff9992675265",
+        "analogue14": "4a814ccd65831dbc9656f4af1ca9e7b4b00708810f03171e4e7b77e1add69c88",
+        "qwen14": "4953988a82e69229a5c0708b5d3b9a9411a5b7ae9336ce1987621742a2de2715",
+        "season56": "aacd9c742c6d18bca040873d41be5eb8c7e591479bb346c22415c67f357417d2",
+        "analogue56": "79dc76b26064cf389b745c2dac5a40bde7609420c35eebc6c48546e2d1447c65",
+        "qwen56": "dbaa0d52d9872d149a3eea20d4f3d86a9f7024d6a28c0abc89e7f11dc335c17d",
+        "logistic56": "69270fc7e952d037cce7d309b8fa48c2576aaac75a1fc3cdae517a0f135880a4",
+        "boosted56": "5cab9127d2b7f884610c38ec8b41475d6e808ef68521a18333e516792d448f0e"
+      },
+      "primary_warnings": 45
+    },
+    "mersey_mar": {
+      "actions": "38a61d2ed493c52f2a68e32ff3f7fedf6b7d11ed2dc2d9229fe51ee0e7e41898",
+      "inputs": "f3eb6c45c3fdee227afbe5094562c67dddcb6f2510ed9860597fa3edac947c14",
+      "scores": {
+        "season14": "acf5d090dc5330e9ca7f45753ddceaba260f2e3324b75b87e0bccbcefb56a559",
+        "analogue14": "510065b8cdc398ac4aa0d56144c6149cdaac22b0ffe96fd7ded7ab2390fc224e",
+        "qwen14": "74509cdbe1eede438a7782459dd07ba676242d40ecb5bd698e395bdefbb508cf",
+        "season56": "ca33a17719008afa4dd4a24eba0793a4fc84043bc9dd68c024fdc60b7ea614ac",
+        "analogue56": "c1bcf8c18984d1995466e2133e0389fc91dc9d050627fd873e5dffbd9c88cbd2",
+        "qwen56": "0add80ab60f159b4c25b7401bc6367355aac15a83a62b9367d23ab3511cb106c",
+        "logistic56": "0b08da4c2438e710feaacd631a8b63d738d91fa6d22df3884f956a5ee36977a4",
+        "boosted56": "4d0262d9ac452ffc0df8e19e2a2d409201b7e835e55f25de2a024ed60f6c5e85"
+      },
+      "primary_warnings": 46
+    },
+    "mersey_apr": {
+      "actions": "b0e41b3307d113e0a7429a5c344d82bae7fefcb500f9b8538ffa80f525f0678c",
+      "inputs": "c2aa1704c5d9669463de5acd494ec215e8e537e316528b893fa26a89e3ebce6c",
+      "scores": {
+        "season14": "8452ca07bee87c028a2c8aea11e18ed5fad0d816b0d54be4c5bed07cad78f39e",
+        "analogue14": "37f2fae202c9d1e174448030d8345b3be56c9d8f8b75f6212ef8ba0d772ed30e",
+        "qwen14": "4090d917496b64d3a88dad30d64bba0f615f5d662d135ed8841559816e450624",
+        "season56": "a0f4c7e97682fb74bfe8a3769785ca735492d663a087216e2bdd85153fcba092",
+        "analogue56": "a9477a54fcd6971f471ca734559bc70a3f1bd344883a6bc7da06b7c2a09e96b6",
+        "qwen56": "22ab5b490896871f08903b2adc6dd36c05aa98554085c9c6d96412384e04b3bf",
+        "logistic56": "2ad06fcd0208673d0c4b7223a27dd44c49c690429aed00fc2211c0338eb00e86",
+        "boosted56": "7162c8c4a877ee4401047af711e8e6c617d5a8890ebae0f3710d57e6f39513af"
+      },
+      "primary_warnings": 45
+    },
+    "mersey_may": {
+      "actions": "6cb0143f0613351fbaa106c8e2ee32a0cdd463dcdb9b894cd3987d80e3f72130",
+      "inputs": "14945d8a159a9d1a2d3bf8e02a772f3a103feb16512111c5b3387fd2f8576570",
+      "scores": {
+        "season14": "f23a24fe64b1339f25d87d3aa37dfbdcb7d08922c96b88c31c42b3a3d4201330",
+        "analogue14": "571a0c10b136ac544e8b513bdb1fc7b3f85b405587bfb41ee6831aa39fd725e7",
+        "qwen14": "14ad303676d8668e7b765b704b11424fe1001a8616b4ec3debfde695ee146554",
+        "season56": "3333cf8c99514af7e8dc16faa05d1f751abae1fe9ac6739f5f744a3949f4f93d",
+        "analogue56": "697965223a2bdf099cd9bcd138d0313088937afb3042a360c9758aeea4b9dc3f",
+        "qwen56": "13be631c1550f2491610cc7ca50e730244c37f63ec8991610d842071eeda5e84",
+        "logistic56": "2df4e6da8af694ae2ea37f07497388760b6c414ca47bd254238db453e9512059",
+        "boosted56": "877862bfb13a4c41db278b611ee7a045d38bdc4a8f019a04c34115fa28ba6f11"
+      },
+      "primary_warnings": 46
+    },
+    "mersey_jun": {
+      "actions": "7e84895c35b794e1e63ffbf3a4481b3a70d7b22e32bec5bdeabaa5f196147e17",
+      "inputs": "337cad10f97cc32fb07cadeebf398ed7fa0a5bf9aca90df4272bfe5f861284c4",
+      "scores": {
+        "season14": "98fd86531b1dc9512b77fc2ca997d8b089e19c4ac5e6e589eb6dd9795e37d177",
+        "analogue14": "50ca4f9782458bd7b1765f793527d1de1ce7d4e562b51f48ba1eda8c324b1213",
+        "qwen14": "588d60abca3c0417beee12e4f2ee99dc4a175e281d5e5eb6b45782c17603c740",
+        "season56": "83332540ff13e5ab2f018cb480c81e8c3759862f47325235a257d2aa8003dba3",
+        "analogue56": "0b5e69e21be342510024d077fc8d8cdcbf284bdc8bc7924ab805153afa538069",
+        "qwen56": "596b463454c634237b383b163d7d7237ab04d3cb0bd5ae03d522dc4fd066ebec",
+        "logistic56": "a4f82d88c4abce086db96b7260f4ce9d07281798ba2b1fa4557768d3ccf6d49b",
+        "boosted56": "c98c8cbc851aadbbde709720191f7c95f72e072b90701c1c5b59b70a3706a2ed"
+      },
+      "primary_warnings": 45
+    }
+  },
+  "training": {
+    "surrey": {
+      "jan": "c774dd731cf0433a7015c425fe56d03f15e014f4fe0831eb35e3ff04aafdc277",
+      "feb": "b7e32d61958f32a46dc276ec00d5184af59881518fe566f19faefa0f80d1cd9c"
+    },
+    "essex": {
+      "jan": "ee6dcb90616d4f0ef4009e64b5c0ab7fcedfeca7b5d4c65aff365e1addce513b",
+      "feb": "6ca6aae7faa667c3711781e001127858d65a19f2f8aae8eb8b10f39e3f0b8024"
+    },
+    "cheshire": {
+      "jan": "6518fc68aaa3267e880f50a02ec1e29984af6abfd710c406e252280b88fc921a",
+      "feb": "497fe96cdd3615ebd79dda20b34296799227e5cd629b75b33e60fe2a9c514dee"
+    },
+    "mersey": {
+      "jan": "99a49f9f7c5d0162f5687515646fb8c07fa6deaff1a68d3b22846295345cd260",
+      "feb": "0e86673f6bc0ab89cc0b07c8bc2ef38508c7f59877c07c66464fb75d14f86c91"
+    }
+  },
+  "files": {
+    "study_data.py": "f0edb2c11bb0672bc4129fef2d878e1160435d10917ed6acdb46983240ab7882",
+    "warning_policy.py": "944e8dd8510ff7759ac6e1cc2de8b2231ddbd7bdd479756f5474e6e3f48a4591",
+    "issue_forecasts.py": "36790c2b17cbb5a254feb5e5950561c2921702aeb357f2f71e42348531c3b409",
+    "PROTOCOL.md": "00581a44735c508e96174f3a329534745f32c2e068a0ff9693055682dce13b3c"
+  },
+  "qwen_state_sha256": "f39f3220fd85420864279f6fb9ccb58b07c2cbf2aad16ce9c5a18a21e55f1b89"
+}

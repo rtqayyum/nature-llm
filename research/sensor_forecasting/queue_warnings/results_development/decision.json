@@ -1,0 +1,7 @@
+{
+  "group": "development",
+  "warning_budget_each": 728,
+  "observable_onsets": 739,
+  "commissioning_and_weekly_plan_gate": false,
+  "guard_superiority_gate": false
+}

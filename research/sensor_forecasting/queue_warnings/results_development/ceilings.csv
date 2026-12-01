@@ -1,0 +1,17 @@
+area,month,events,warnings,seasonal_hits,guard_hits,perfect_section_fixed_times,perfect_section_and_bounded_time
+surrey,mar,38,46,7,7,10,16
+surrey,apr,49,45,5,4,12,22
+surrey,may,39,46,4,2,10,21
+surrey,jun,66,45,8,8,17,23
+essex,mar,52,46,18,18,18,20
+essex,apr,47,45,11,11,17,19
+essex,may,53,46,13,14,18,20
+essex,jun,36,45,8,8,18,20
+cheshire,mar,34,46,1,1,4,9
+cheshire,apr,48,45,3,2,10,17
+cheshire,may,62,46,2,2,3,12
+cheshire,jun,46,45,2,2,5,11
+mersey,mar,33,46,17,17,17,20
+mersey,apr,43,45,16,16,18,23
+mersey,may,35,46,8,7,11,19
+mersey,jun,58,45,7,7,13,21
