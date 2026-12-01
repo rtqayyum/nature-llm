@@ -1,0 +1,7 @@
+{
+  "proposed": "dynamic_analogue",
+  "reference": "static_schedule",
+  "large_transferable_gain": false,
+  "positive_pooled_lower_bound_vs_dynamic_classical": false,
+  "paired_replicates": 2000
+}
