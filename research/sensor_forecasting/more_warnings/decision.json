@@ -1,0 +1,33 @@
+{
+  "strong_gain": {
+    "pressure": false,
+    "schedule": false
+  },
+  "primary_geography": "bristol",
+  "independent_policy_replays": {
+    "bristol_may": {
+      "sections": 16,
+      "events": 180,
+      "quarters_per_section": 2976,
+      "arms_checked": 8
+    },
+    "bristol_june": {
+      "sections": 16,
+      "events": 176,
+      "quarters_per_section": 2880,
+      "arms_checked": 8
+    },
+    "slough_may": {
+      "sections": 15,
+      "events": 151,
+      "quarters_per_section": 2976,
+      "arms_checked": 8
+    },
+    "slough_june": {
+      "sections": 15,
+      "events": 177,
+      "quarters_per_section": 2880,
+      "arms_checked": 8
+    }
+  }
+}
