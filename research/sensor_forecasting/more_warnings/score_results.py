@@ -1,0 +1,168 @@
+"""Score archived forecasts after the forecast digest has been committed."""
+import argparse
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from sources import AREAS, COHORTS, HERE, dates, panel, sha
+from predictors import COMBINATIONS
+from operating import BUDGETS, issued, metrics, outcomes, ranked
+from targets import build_cases
+from evaluate import field_replay
+
+ARM_ORDER = ["reference", "larger", "speed", "pressure", "schedule", *COMBINATIONS]
+
+
+def rule(lock, arm, b):
+    if arm in lock["february_controls"]:
+        return lock["february_controls"][arm]["threshold"], False
+    point = lock["rules"][arm][str(b)]
+    return point["threshold"], point["reset"]
+
+
+def independent(scores, threshold, reset):
+    ticks = []
+    armed, last, low = True, -4, 0
+    for t, score in enumerate(np.asarray(scores, dtype=float)):
+        low = low + 1 if score < .8*threshold else 0
+        if low >= 2:
+            armed = True
+        if score >= threshold and t-last >= 4 and (armed or not reset):
+            ticks.append(t)
+            last, armed = t, False
+    return np.asarray(ticks, dtype=int)
+
+
+def collect(cache):
+    lock = json.loads((HERE / "development_lock.json").read_text())
+    receipt = json.loads((HERE / "forecast_lock.json").read_text())
+    assert receipt["development_sha256"] == sha((HERE / "development_lock.json").read_bytes())
+    tables, issues, events, equal, checks = [], [], [], [], {}
+    for key in COHORTS:
+        frec = receipt["cohorts"][key]
+        path = HERE / "forecasts" / f"{key}.npz"
+        assert sha(path.read_bytes()) == frec["file_sha256"]
+        assert sha((cache / f"road_panel_{key}.npz").read_bytes()) == frec["panel_sha256"]
+        sites, clock, speed, _, valid = panel(cache, key)
+        cases = build_cases(sites, clock, speed, valid)
+        with np.load(path) as source:
+            assert np.array_equal(source["sections"], [c["section"] for c in cases])
+            scores = {a:source[a] for a in ARM_ORDER}
+        look = outcomes(cases)
+        k = None
+        for arm in ARM_ORDER:
+            for b in ((.25,) if arm in ("reference","larger") else BUDGETS):
+                t, reset = rule(lock, arm, b)
+                slots = [issued(s, t, reset) for s in scores[arm]]
+                m, aa, ee = metrics(cases, look, slots, detail=(b==.25))
+                tables.append(dict(cohort=key, arm=arm, development_allowance=b, **m))
+                if b == .25:
+                    for s, ts in zip(scores[arm], slots, strict=True):
+                        np.testing.assert_array_equal(independent(s, t, reset), ts)
+                    assert sum(x[-1] for x in ee) == m["hits"]
+                    issues.extend((key, arm, *x) for x in aa)
+                    events.extend((key, arm, *x) for x in ee)
+                    if arm == "reference":
+                        k = m["hits"]+m["false_alerts"]
+                    if arm in ("reference", "larger"):
+                        old, _ = field_replay(cases, scores[arm], t)
+                        assert (m["hits"], m["false_alerts"], m["unverified"]) == (old["known_hits"], old["known_false"], old["unverified"])
+            assert k is not None
+            m, _, _ = metrics(cases, look, ranked(cases, scores[arm], k))
+            assert m["hits"]+m["false_alerts"] == k and m["unverified"] == 0
+            equal.append(dict(cohort=key, arm=arm, fixed_warning_count=k, **m))
+        checks[key] = {"sections":len(cases), "events": sum(len(c["events"]) for c in cases),
+                       "quarters_per_section":len(cases[0]["mask"]), "arms_checked":len(ARM_ORDER)}
+    tables = pd.DataFrame(tables)
+    tables.to_csv(HERE / "monthly_metrics.csv", index=False)
+    equal = pd.DataFrame(equal)
+    equal.to_csv(HERE / "equal_warning_count.csv", index=False)
+    opts = {"method":"gzip", "mtime":0}
+    issued_df = pd.DataFrame(issues, columns=["cohort","arm","section","issue_slot","outcome","onset_slot"])
+    issued_df["onset_slot"] = issued_df.onset_slot.astype("Int64")
+    issued_df.to_csv(HERE / "issued.csv.gz", index=False, compression=opts)
+    ev = pd.DataFrame(events, columns=["cohort","arm","section","onset_order","onset_slot","hit"])
+    ev.to_csv(HERE / "events.csv.gz", index=False, compression=opts)
+    parts = []
+    for area in [*AREAS, "pooled"]:
+        region_rows = tables if area=="pooled" else tables[tables.cohort.str.startswith(area)]
+        for (arm,budget), g in region_rows.groupby(["arm","development_allowance"]):
+            m = g[["events","hits","misses","false_alerts","unverified","total_issued","observable_section_days","calendar_section_days"]].sum()
+            e,h,f,u = (int(m[x]) for x in ("events","hits","false_alerts","unverified"))
+            lead = issued_df[(issued_df.arm==arm) & (issued_df.outcome=="hit") & issued_df.cohort.isin(g.cohort)] if budget==.25 else None
+            med = float(((lead.onset_slot-lead.issue_slot)*15).median()) if lead is not None and len(lead) else None
+            parts.append(dict(area=area, arm=arm, development_allowance=budget, **m.to_dict(), recall=h/e if e else None,
+                              precision=h/(h+f) if h+f else None, false_per_observable_day=f/m.observable_section_days,
+                              upper_false_per_calendar_day=(f+u)/m.calendar_section_days, median_lead_minutes=med))
+    regional = pd.DataFrame(parts)
+    regional.to_csv(HERE / "regional_metrics.csv", index=False)
+    ci = bootstrap(ev, lock)
+    ci.to_csv(HERE / "paired_intervals.csv", index=False)
+    primary = regional.query("development_allowance == .25").set_index(["arm","area"])
+    decisions = {}
+    for arm in [lock["blind_choice"],lock["historical_choice"]]:
+        limits = ci.query("arm == @arm and control == 'reference'").set_index("area")
+        decisions[arm] = bool(limits.loc["bristol","gain_pp"]>=5 and limits.loc["bristol","lower_pp"]>0
+                         and limits.loc["slough","gain_pp"]>0 and all(primary.loc[(arm,r),"false_per_observable_day"]<=.25 for r in AREAS))
+    (HERE/"decision.json").write_text(json.dumps(dict(strong_gain=decisions,
+         primary_geography="bristol", independent_policy_replays=checks), indent=2)+"\n")
+    print(primary[["events","hits","false_alerts","unverified","recall","false_per_observable_day","median_lead_minutes"]].to_string())
+    print(ci.to_string(index=False))
+    print("Passed strong gain criteria", decisions)
+
+
+def bootstrap(ev, lock):
+    comparisons = [("pressure","reference"),("pressure","speed"),(lock["historical_choice"],"reference"),
+                   (lock["live_history_comparison"],"schedule"),(lock["historical_choice"],"pressure")]
+    if lock["historical_choice"]!="schedule":
+        comparisons.append((lock["historical_choice"],"schedule"))
+    comparisons = list(dict.fromkeys(comparisons))
+    strata = {}
+    for key in COHORTS:
+        rows = ev[ev.cohort==key].pivot(index=["section","onset_order","onset_slot"], columns="arm", values="hit").reset_index()
+        with np.load(HERE/"forecasts"/f"{key}.npz") as file:
+            sections = file["sections"].tolist()
+        days = len(dates(key))//96 - 7
+        tally = np.zeros((len(sections), days, 1+len(comparisons)), dtype=int)
+        for r in rows.to_dict("records"):
+            i, d = sections.index(r["section"]), r["onset_slot"]//96
+            tally[i,d,0] += 1
+            for j,(a,c) in enumerate(comparisons,1):
+                tally[i,d,j] += r[a]-r[c]
+        strata[key] = (sections, tally)
+    rng = np.random.default_rng(20261201)
+    reps, direct = {}, {}
+    for area in AREAS:
+        keys = [k for k in COHORTS if k.startswith(area)]
+        assert strata[keys[0]][0] == strata[keys[1]][0]
+        n = len(strata[keys[0]][0])
+        a = np.zeros((1000, 1+len(comparisons)), dtype=int)
+        for j in range(1000):
+            sec = rng.integers(n,size=n)
+            for k in keys:
+                tally = strata[k][1]
+                days = tally.shape[1]
+                start = rng.integers(days,size=(days+1)//2)
+                sample = np.column_stack([start,(start+1)%days]).ravel()[:days]
+                a[j] += tally[sec[:,None], sample].sum(axis=(0,1))
+        reps[area] = a
+        direct[area] = sum(strata[k][1].sum(axis=(0,1)) for k in keys)
+    reps["pooled"], direct["pooled"] = sum(reps.values()), sum(direct.values())
+    output = []
+    for area in reps:
+        res = reps[area]
+        valid = res[:,0]>0
+        for j,(arm,control) in enumerate(comparisons,1):
+            vals = 100*res[valid,j]/res[valid,0]
+            lo,hi = np.percentile(vals,[2.5,97.5]) if len(vals) else (np.nan,np.nan)
+            output.append(dict(area=area,arm=arm,control=control,gain_pp=100*direct[area][j]/direct[area][0],
+                               lower_pp=lo,upper_pp=hi,finite_replicates=len(vals)))
+    return pd.DataFrame(output)
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("cache", type=Path)
+    collect(cli.parse_args().cache)
