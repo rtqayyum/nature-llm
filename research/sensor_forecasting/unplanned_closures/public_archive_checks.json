@@ -1,0 +1,92 @@
+{
+  "notice": "Historical archive discovery only. A query receipt in December is not an incident-time receipt.",
+  "wayback_availability_queries": [
+    {
+      "name": "available_m1",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fmotorways.me%2Fm1.rss&timestamp=202605260759",
+      "status": 200,
+      "sha256": "60aa0f70f7493187691e78380f18094da77b200876310e4a1e77285fa59e6121",
+      "size": 93,
+      "ct": "application/json",
+      "research_retrieved_utc": "2026-12-01T12:34:59.702231+00:00",
+      "response": {
+        "url": "https://motorways.me/m1.rss",
+        "archived_snapshots": {},
+        "timestamp": "202605260759"
+      }
+    },
+    {
+      "name": "available_m6",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fmotorways.me%2Fm6.rss&timestamp=202605281634",
+      "status": 200,
+      "sha256": "56df23c4e07fe3edfff6b1738294353fe9c844439239c9edab840dca3ac6cf68",
+      "size": 93,
+      "ct": "application/json",
+      "research_retrieved_utc": "2026-12-01T12:34:59.430270+00:00",
+      "response": {
+        "url": "https://motorways.me/m6.rss",
+        "archived_snapshots": {},
+        "timestamp": "202605281634"
+      }
+    },
+    {
+      "name": "available_m4",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fmotorways.me%2Fm4.rss&timestamp=202605310656",
+      "status": 200,
+      "sha256": "6b63dc10624e725e8d6e0d57fab75a0846148aed520a8dcb2a978815a2f5e19b",
+      "size": 93,
+      "ct": "application/json",
+      "research_retrieved_utc": "2026-12-01T12:34:59.189370+00:00",
+      "response": {
+        "url": "https://motorways.me/m4.rss",
+        "archived_snapshots": {},
+        "timestamp": "202605310656"
+      }
+    },
+    {
+      "name": "available_control",
+      "url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.bbc.co.uk%2F&timestamp=202605260759",
+      "status": 200,
+      "sha256": "c161936b0c7d46bf6cb385da58cd0436dd2036ba815d0373ec21a9f654d939e3",
+      "size": 241,
+      "ct": "application/json",
+      "research_retrieved_utc": "2026-12-01T12:35:00.010901+00:00",
+      "response": {
+        "url": "https://www.bbc.co.uk/",
+        "archived_snapshots": {
+          "closest": {
+            "status": "200",
+            "available": true,
+            "url": "http://web.archive.org/web/20260526084252/https://www.bbc.co.uk/",
+            "timestamp": "20260526084252"
+          }
+        },
+        "timestamp": "202605260759"
+      }
+    }
+  ],
+  "common_crawl": {
+    "url": "https://index.commoncrawl.org/collinfo.json",
+    "response_sha256": "8ab76edc881188f77e2a5d4564cf9472c0a469c935fa733737cbb25265749da2",
+    "retrieved_utc": "2026-12-01T12:33:29.432277+00:00",
+    "neighboring_collections": [
+      {
+        "id": "CC-MAIN-2026-25",
+        "name": "June 2026 Index",
+        "timegate": "https://index.commoncrawl.org/CC-MAIN-2026-25/",
+        "cdx-api": "https://index.commoncrawl.org/CC-MAIN-2026-25-index",
+        "from": "2026-06-05T21:48:11",
+        "to": "2026-06-18T19:32:05"
+      },
+      {
+        "id": "CC-MAIN-2026-21",
+        "name": "May 2026 Index",
+        "timegate": "https://index.commoncrawl.org/CC-MAIN-2026-21/",
+        "cdx-api": "https://index.commoncrawl.org/CC-MAIN-2026-21-index",
+        "from": "2026-05-08T07:40:46",
+        "to": "2026-05-21T22:06:58"
+      }
+    ],
+    "collections_overlapping_pilot": 0
+  }
+}
