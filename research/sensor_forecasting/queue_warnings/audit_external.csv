@@ -1,0 +1,13 @@
+area,check,score_fields,action_series,quarter_index_or_count
+northampton,future and current quarter masked,8,33,1189
+northampton,target parity 0 erased,8,0,2976
+northampton,target parity 1 erased,8,0,2976
+reading,future and current quarter masked,8,33,1189
+reading,target parity 0 erased,8,0,2976
+reading,target parity 1 erased,8,0,2976
+taunton,future and current quarter masked,8,33,1189
+taunton,target parity 0 erased,8,0,2976
+taunton,target parity 1 erased,8,0,2976
+gatwick,future and current quarter masked,8,33,1189
+gatwick,target parity 0 erased,8,0,2976
+gatwick,target parity 1 erased,8,0,2976

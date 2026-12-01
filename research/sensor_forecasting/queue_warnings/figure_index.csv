@@ -1,0 +1,14 @@
+figure,question,data
+1,Which methods caught more slowdowns?,totals.csv
+2,How certain are the paired differences?,paired.csv
+3,Does the result travel across corridors?,regional.csv
+4,Where did the weekly plan gain or lose?,monthly.csv
+5,Which change mattered in each sample?,totals.csv; ../results_development/totals.csv
+6,What changes with the warning budget?,totals.csv
+7,Did the methods catch the same events?,paired.csv
+8,What burden did operators take on?,totals.csv
+9,How much warning time did operators get?,totals.csv
+10,How did weekly scheduling spend the alerts?,issued.csv.gz
+11,How often did a live model move a warning?,issued.csv.gz
+12,How much does the timing constraint matter?,expanded_ceiling_posthoc.csv
+13,Could forecasts spend alerts anywhere in the week?,full_clock_totals.csv

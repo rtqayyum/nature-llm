@@ -4,7 +4,7 @@ import itertools
 import numpy as np
 import pandas as pd
 
-from study_data import DEVELOPMENT, EVALUATION, EXTERNAL, HERE, arrays
+from study_data import HERE, arrays
 from diagnostics import build_cases, outcomes
 
 IMPOSSIBLE = -100_000
@@ -54,7 +54,7 @@ def check():
     assert weekly_bound(np.zeros(9 * 96, dtype=bool), 6) == 0
 
 
-def run(group, areas):
+def run(group):
     where = HERE / ("results_" + group)
     table = pd.read_csv(where / "ceilings.csv")
     expanded = []
@@ -71,5 +71,5 @@ def run(group, areas):
 
 if __name__ == "__main__":
     check()
-    run("development", DEVELOPMENT)
-    run("external", EXTERNAL)
+    run("development")
+    run("external")

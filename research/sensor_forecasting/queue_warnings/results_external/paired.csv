@@ -1,0 +1,15 @@
+candidate,control,gained,lost,delta_pp,lo_pp,hi_pp,positive_regions
+season56_weekly,season14_daily,1,3,-1.25,-3.6363636363636362,1.1363636363636365,0
+season56_daily,season14_daily,1,4,-1.875,-4.516220156734099,0.6666666666666666,0
+season14_weekly,season14_daily,0,0,0.0,0.0,0.0,0
+season56_weekly,season56_daily,1,0,0.625,0.0,1.935483870967742,1
+season56_weekly,season14_weekly,1,3,-1.25,-3.6363636363636362,1.1363636363636365,0
+guard_analogue,season14_daily,1,3,-1.25,-3.6363636363636362,1.1363636363636365,0
+guard_analogue,season56_weekly,0,0,0.0,0.0,0.0,0
+guard_analogue,guard_logistic,1,0,0.625,0.0,1.935483870967742,1
+guard_analogue,guard_boosted,1,0,0.625,0.0,1.935483870967742,1
+guard_analogue,fixed_analogue,0,0,0.0,0.0,0.0,0
+fixed_analogue,season56_weekly,0,0,0.0,0.0,0.0,0
+guard_qwen,guard_analogue,0,0,0.0,0.0,0.0,0
+s2_analogue,season14_daily,0,0,0.0,0.0,0.0,0
+s2_qwen,s2_analogue,0,0,0.0,0.0,0.0,0
