@@ -1,0 +1,32 @@
+name: Dutch motorway evidence tables
+on:
+  workflow_run:
+    workflows: ["Dutch motorway capture"]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pool:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && startsWith(github.event.workflow_run.created_at, '2026-12-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9bc263579cf55f5b2d2900870ad883d02252bbf0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml numpy scipy pandas scikit-learn
+      - name: Verify and combine archived captures
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: python research/incident_message_forecasting/netherlands/pool_hosted.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dutch-study-tables-${{ github.event.workflow_run.id }}
+          path: Dutch_Campaign_Tables.zip
+          retention-days: 30
