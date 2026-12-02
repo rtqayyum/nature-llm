@@ -1,0 +1,23 @@
+{
+  "group": "NDW06_220b5961-50f0-4b22-8bc7-c1410aa57182",
+  "section": "A12-r-0121hrr0764ra0",
+  "bulletin_receipt": "2026-12-02T13:30:34.282739+00:00",
+  "target_measurement_minute": "2026-12-02T14:16:00+00:00",
+  "loop_kmh": null,
+  "unavailable_reason": "Exact measurement minute unavailable",
+  "outcome_attribution": "independently observed loop speed; no causal attribution",
+  "complete_verification_window_in_this_archive": false,
+  "section_window": {
+    "first_eligible_onset": "2026-12-02T13:46:00+00:00",
+    "last_eligible_onset": "2026-12-02T14:15:00+00:00",
+    "required_section_minutes": 42,
+    "observed_required_section_minutes": 40,
+    "missing_minutes": [
+      "2026-12-02T13:36:00+00:00",
+      "2026-12-02T14:16:00+00:00"
+    ],
+    "recorded_onsets_in_window": [],
+    "outcome": "unverified",
+    "scope": "one road-verified bulletin on its named section; no policy gain estimate"
+  }
+}

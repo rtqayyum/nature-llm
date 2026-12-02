@@ -1,0 +1,2 @@
+day,new_eligible_situations,mature_distinct_situations,distinct_positive_situations,tmc_confirmed,observed_onsets,onsets_with_full_lookback,reachable_full,valid_section_minutes,possible_section_minutes
+2026-12-02,164,102,6,0,12,11,4,20268,24311

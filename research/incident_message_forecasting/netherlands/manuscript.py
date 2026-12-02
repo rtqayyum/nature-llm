@@ -67,7 +67,20 @@ def create():
  p('Data sources: Nationaal Dataportaal Wegverkeer, Actueel beeld, motorway travel times, measurement-site tables and VILD 6.14.A. https://opendata.ndw.nu/ . Code, protocol and exposure: github.com/rtqayyum/nature-llm/tree/main/research/incident_message_forecasting/netherlands .')
  story.append(PageBreak());head('Geography, coverage and warning outcomes');story.append(Image(str(ROOT/'Dutch_pilot.png'),width=510,height=321));p('The geography and coverage figures use all retained sections. The warning-outcome panel shows the geometry-only primary policies. The incident trajectory is selected in order of receipt and prioritises a complete, road-verified trace.')
  story.append(PageBreak());head('Source, outcome and workload diagnostics');story.append(Image(str(ROOT/'Dutch_diagnostics.png'),width=505,height=477));p('A filled bulletin history is required for the reach denominator. Panels with few or zero events display the observed counts. The common-workload panel requires agreement with the bulletin road code.')
+ # Include the overlapping hosted window as a separately denominated development result.
+ hosted_summary = Path(__file__).parent / 'evidence/46893871410/summary.json'
+ if hosted_summary.exists():
+  ext = json.loads(hosted_summary.read_text())
+  story.append(PageBreak());head('First extended Dutch capture | 2 December 2026')
+  p(f"The hosted replay found {ext['observed_onsets']} slowdowns. Of {ext['onsets_with_full_lookback']} with a complete bulletin history, {ext['reachable_full']} could be reached by a first-received message at 15–45 minutes. Counts on this page cover only the hosted window. The local checkpoint overlaps it.")
+  host_rows = []
+  for label,counts in [('Named section',ext['burden']['official footprint']),('Named plus upstream',ext['burden']['official plus first upstream']),('Named, paired',ext['matched_workload']['official']),('Upstream, paired',ext['matched_workload']['upstream'])]:
+   host_rows.append([label]+[counts[key] for key in ('hit','false','unverified','pending')])
+  table(['Geometry-based policy','Hits','False','Unverified','Pending'],host_rows)
+  p("The paired upstream hit preceded the onset by 38 min 54 s. Fifteen verified false warnings per hit exceeded the protocol limit of four. This archive lacks the location codes required to establish official road agreement.")
+  p("The local road-verified Maarsbergen trace has 40 of 42 required minutes in the hosted archive. The 13:36 and 14:16 UTC readings are missing. The +45-minute speed and interval outcome remain unverified.")
  def foot(c,d):
   c.setFont('Helvetica',8);c.setFillColor(HexColor('#526c70'));c.drawString(40,24,'DUTCH MOTORWAY INCIDENT-MESSAGE STUDY  /  DEVELOPMENT');c.drawRightString(552,24,str(d.page))
  SimpleDocTemplate(str(ROOT/'Dutch_Motorway_Pilot.pdf'),pagesize=A4,leftMargin=40,rightMargin=40,topMargin=38,bottomMargin=40).build(story,onFirstPage=foot,onLaterPages=foot)
 if __name__=='__main__':create()
+
