@@ -1,0 +1,17 @@
+figure,caption
+01_geography,Two physical sections per metropolitan area. Circles mark paired detectors. Basemap geometry © OpenStreetMap contributors.
+02_national_archive,Counts are weekly query returns before cross-week deduplication.
+03_detector_coverage,One interval is five minutes for one directional section. Vehicle coverage varies by time and location.
+04_speed_reference,"Pre-study 85th percentile of valid five-minute night-time medians, estimated separately by station and direction."
+05_incident_volume,A revised situation can occur in more than one week. Both carriageways share the original situation ID.
+06_upstream_distances,Distances follow the routed road axis. Direct overlaps are omitted.
+07_version_lifetimes,"A revision, stated end or two-hour cap ends eligibility, whichever happens first."
+08_weekly_onsets,Dotted line starts temporal testing. Each label requires two independent detectors.
+09_onset_clock,Exploratory diagnostic on the first twelve weeks. A sustained drop at either station qualifies. Test outcomes are excluded.
+10_independent_incidents,Bars are all candidate situations. Diamonds are situations associated with any eligible future onset.
+11_event_corroboration,Only the five-minute paired rule was the primary outcome. Relaxed rules were examined after primary scoring on development weeks only.
+12_test_warning_burden,"Workload thresholds approximate the official volume in calibration. Burden thresholds require positive hits, ≤4 false per hit and ≤10% unverified in calibration."
+13_spatial_actions,Counts concern mapped public versions. One version may supply several candidate sections.
+14_verification,Repeated prediction opportunities within a single bulletin are correlated and do not count as independent training examples.
+15_station_bearings,All direction-1 bearings were compared against the local forward tangent; 45 degrees is the pre-scoring implementation check.
+16_development_models,All methods caught zero of 22 local development onsets. All five statistical models were fitted on the preceding eight weeks.

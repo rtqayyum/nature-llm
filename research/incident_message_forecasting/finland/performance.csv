@@ -1,0 +1,25 @@
+domain,model,operating_point,split,city,events,warnings,hits,false,unknown,redundant
+pooled,Official footprint,as issued,calibration,ALL,0,22,0,20,2,0
+pooled,Official footprint,as issued,calibration,Helsinki,0,4,0,4,0,0
+pooled,Official footprint,as issued,calibration,Tampere,0,14,0,12,2,0
+pooled,Official footprint,as issued,calibration,Turku,0,4,0,4,0,0
+pooled,First upstream,fixed,calibration,ALL,0,20,0,18,2,0
+pooled,First upstream,fixed,calibration,Helsinki,0,8,0,8,0,0
+pooled,First upstream,fixed,calibration,Tampere,0,9,0,7,2,0
+pooled,First upstream,fixed,calibration,Turku,0,3,0,3,0,0
+pooled,Official footprint,as issued,test,ALL,0,13,0,12,1,0
+pooled,Official footprint,as issued,test,Helsinki,0,1,0,0,1,0
+pooled,Official footprint,as issued,test,Tampere,0,11,0,11,0,0
+pooled,Official footprint,as issued,test,Turku,0,1,0,1,0,0
+pooled,First upstream,fixed,test,ALL,0,11,0,10,1,0
+pooled,First upstream,fixed,test,Helsinki,0,4,0,3,1,0
+pooled,First upstream,fixed,test,Tampere,0,7,0,7,0,0
+pooled,First upstream,fixed,test,Turku,0,0,0,0,0,0
+pooled,First upstream,calibration workload,calibration,ALL,0,20,0,18,2,0
+pooled,First upstream,calibration workload,calibration,Helsinki,0,8,0,8,0,0
+pooled,First upstream,calibration workload,calibration,Tampere,0,9,0,7,2,0
+pooled,First upstream,calibration workload,calibration,Turku,0,3,0,3,0,0
+pooled,First upstream,calibration workload,test,ALL,0,11,0,10,1,0
+pooled,First upstream,calibration workload,test,Helsinki,0,4,0,3,1,0
+pooled,First upstream,calibration workload,test,Tampere,0,7,0,7,0,0
+pooled,First upstream,calibration workload,test,Turku,0,0,0,0,0,0

@@ -1,0 +1,4 @@
+model,operating_point,additional_hits,recall_difference_pp,lower_95_pp,upper_95_pp
+Official footprint,as issued,0,,,
+First upstream,fixed,0,,,
+First upstream,calibration workload,0,,,

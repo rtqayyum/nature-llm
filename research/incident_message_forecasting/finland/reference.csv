@@ -1,0 +1,25 @@
+section,station,direction,reference_bins,reference_nights,reference_kmh
+Helsinki H1,117,1,303,7,86.0
+Helsinki H1,103,1,315,7,102.0
+Helsinki H1,117,2,289,7,63.0
+Helsinki H1,103,2,297,7,100.5
+Helsinki H2,167,1,426,7,101.0
+Helsinki H2,175,1,263,7,99.5
+Helsinki H2,167,2,418,7,98.225
+Helsinki H2,175,2,262,7,98.0
+Tampere T1,471,1,445,7,117.5
+Tampere T1,449,1,487,7,103.0
+Tampere T1,471,2,429,7,118.5
+Tampere T1,449,2,479,7,102.0
+Tampere T2,460,1,376,7,106.0
+Tampere T2,463,1,435,7,107.0
+Tampere T2,460,2,389,7,104.0
+Tampere T2,463,2,412,7,106.67499999999998
+Turku U1,227,1,347,7,122.0
+Turku U1,240,1,168,7,121.0
+Turku U1,227,2,271,7,119.25
+Turku U1,240,2,133,7,122.0
+Turku U2,238,1,196,7,103.5
+Turku U2,237,1,228,7,88.0
+Turku U2,238,2,182,7,103.5
+Turku U2,237,2,220,7,87.5

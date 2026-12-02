@@ -1,0 +1,3 @@
+# California development capture
+
+The first receipt of the previously launched collector was recoverable. The forecast evaluation did not treat the interruption as continuous coverage. The verified audit snapshot includes 17 successful message polls from 12:23:55 to 13:04:46 UTC on 2 December 2026, with a largest gap of about 10 minutes 51 seconds. It recorded 168 distinct parsed incident IDs statewide. Across three study districts, 21 unique incidents mapped and 33 mapped version observations were recorded. This is a public-feed and linkage check only. It supplies no verified outcome, method score or completed prospective week. The active-session collector cannot establish future receipt persistence. The Finland results use no California records.

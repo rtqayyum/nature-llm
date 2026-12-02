@@ -1,0 +1,97 @@
+split,city,section,direction,rule,observed,reachable
+train,Helsinki,Helsinki H1,1,any single detector,2,0
+train,Helsinki,Helsinki H1,1,paired within 5 min,0,0
+train,Helsinki,Helsinki H1,1,paired within 15 min,0,0
+train,Helsinki,Helsinki H1,1,paired within 30 min,0,0
+calibration,Helsinki,Helsinki H1,1,any single detector,2,0
+calibration,Helsinki,Helsinki H1,1,paired within 5 min,0,0
+calibration,Helsinki,Helsinki H1,1,paired within 15 min,0,0
+calibration,Helsinki,Helsinki H1,1,paired within 30 min,0,0
+train,Helsinki,Helsinki H1,2,any single detector,3,0
+train,Helsinki,Helsinki H1,2,paired within 5 min,1,0
+train,Helsinki,Helsinki H1,2,paired within 15 min,1,0
+train,Helsinki,Helsinki H1,2,paired within 30 min,1,0
+calibration,Helsinki,Helsinki H1,2,any single detector,7,0
+calibration,Helsinki,Helsinki H1,2,paired within 5 min,0,0
+calibration,Helsinki,Helsinki H1,2,paired within 15 min,0,0
+calibration,Helsinki,Helsinki H1,2,paired within 30 min,0,0
+train,Helsinki,Helsinki H2,1,any single detector,2,1
+train,Helsinki,Helsinki H2,1,paired within 5 min,0,0
+train,Helsinki,Helsinki H2,1,paired within 15 min,0,0
+train,Helsinki,Helsinki H2,1,paired within 30 min,0,0
+calibration,Helsinki,Helsinki H2,1,any single detector,0,0
+calibration,Helsinki,Helsinki H2,1,paired within 5 min,0,0
+calibration,Helsinki,Helsinki H2,1,paired within 15 min,0,0
+calibration,Helsinki,Helsinki H2,1,paired within 30 min,0,0
+train,Helsinki,Helsinki H2,2,any single detector,1,0
+train,Helsinki,Helsinki H2,2,paired within 5 min,0,0
+train,Helsinki,Helsinki H2,2,paired within 15 min,0,0
+train,Helsinki,Helsinki H2,2,paired within 30 min,0,0
+calibration,Helsinki,Helsinki H2,2,any single detector,0,0
+calibration,Helsinki,Helsinki H2,2,paired within 5 min,0,0
+calibration,Helsinki,Helsinki H2,2,paired within 15 min,0,0
+calibration,Helsinki,Helsinki H2,2,paired within 30 min,0,0
+train,Tampere,Tampere T1,1,any single detector,12,1
+train,Tampere,Tampere T1,1,paired within 5 min,0,0
+train,Tampere,Tampere T1,1,paired within 15 min,0,0
+train,Tampere,Tampere T1,1,paired within 30 min,0,0
+calibration,Tampere,Tampere T1,1,any single detector,8,0
+calibration,Tampere,Tampere T1,1,paired within 5 min,0,0
+calibration,Tampere,Tampere T1,1,paired within 15 min,0,0
+calibration,Tampere,Tampere T1,1,paired within 30 min,0,0
+train,Tampere,Tampere T1,2,any single detector,6,1
+train,Tampere,Tampere T1,2,paired within 5 min,0,0
+train,Tampere,Tampere T1,2,paired within 15 min,0,0
+train,Tampere,Tampere T1,2,paired within 30 min,0,0
+calibration,Tampere,Tampere T1,2,any single detector,3,0
+calibration,Tampere,Tampere T1,2,paired within 5 min,0,0
+calibration,Tampere,Tampere T1,2,paired within 15 min,0,0
+calibration,Tampere,Tampere T1,2,paired within 30 min,0,0
+train,Tampere,Tampere T2,1,any single detector,1,0
+train,Tampere,Tampere T2,1,paired within 5 min,0,0
+train,Tampere,Tampere T2,1,paired within 15 min,0,0
+train,Tampere,Tampere T2,1,paired within 30 min,0,0
+calibration,Tampere,Tampere T2,1,any single detector,1,0
+calibration,Tampere,Tampere T2,1,paired within 5 min,0,0
+calibration,Tampere,Tampere T2,1,paired within 15 min,0,0
+calibration,Tampere,Tampere T2,1,paired within 30 min,0,0
+train,Tampere,Tampere T2,2,any single detector,0,0
+train,Tampere,Tampere T2,2,paired within 5 min,0,0
+train,Tampere,Tampere T2,2,paired within 15 min,0,0
+train,Tampere,Tampere T2,2,paired within 30 min,0,0
+calibration,Tampere,Tampere T2,2,any single detector,1,0
+calibration,Tampere,Tampere T2,2,paired within 5 min,0,0
+calibration,Tampere,Tampere T2,2,paired within 15 min,0,0
+calibration,Tampere,Tampere T2,2,paired within 30 min,0,0
+train,Turku,Turku U1,1,any single detector,5,0
+train,Turku,Turku U1,1,paired within 5 min,0,0
+train,Turku,Turku U1,1,paired within 15 min,1,0
+train,Turku,Turku U1,1,paired within 30 min,1,0
+calibration,Turku,Turku U1,1,any single detector,0,0
+calibration,Turku,Turku U1,1,paired within 5 min,0,0
+calibration,Turku,Turku U1,1,paired within 15 min,0,0
+calibration,Turku,Turku U1,1,paired within 30 min,0,0
+train,Turku,Turku U1,2,any single detector,0,0
+train,Turku,Turku U1,2,paired within 5 min,0,0
+train,Turku,Turku U1,2,paired within 15 min,0,0
+train,Turku,Turku U1,2,paired within 30 min,0,0
+calibration,Turku,Turku U1,2,any single detector,0,0
+calibration,Turku,Turku U1,2,paired within 5 min,0,0
+calibration,Turku,Turku U1,2,paired within 15 min,0,0
+calibration,Turku,Turku U1,2,paired within 30 min,0,0
+train,Turku,Turku U2,1,any single detector,1,0
+train,Turku,Turku U2,1,paired within 5 min,0,0
+train,Turku,Turku U2,1,paired within 15 min,0,0
+train,Turku,Turku U2,1,paired within 30 min,0,0
+calibration,Turku,Turku U2,1,any single detector,0,0
+calibration,Turku,Turku U2,1,paired within 5 min,0,0
+calibration,Turku,Turku U2,1,paired within 15 min,0,0
+calibration,Turku,Turku U2,1,paired within 30 min,0,0
+train,Turku,Turku U2,2,any single detector,0,0
+train,Turku,Turku U2,2,paired within 5 min,0,0
+train,Turku,Turku U2,2,paired within 15 min,0,0
+train,Turku,Turku U2,2,paired within 30 min,0,0
+calibration,Turku,Turku U2,2,any single detector,0,0
+calibration,Turku,Turku U2,2,paired within 5 min,0,0
+calibration,Turku,Turku U2,2,paired within 15 min,0,0
+calibration,Turku,Turku U2,2,paired within 30 min,0,0

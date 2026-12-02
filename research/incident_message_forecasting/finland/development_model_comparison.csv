@@ -1,0 +1,8 @@
+model,threshold,training_budget,warnings,hits,false,unknown,redundant
+Logistic,0.1,31,21,0,18,3,0
+Text logistic,0.05,31,19,0,16,3,0
+Gradient boosting,0.01,31,18,0,15,3,0
+Neural MLP,0.025,31,23,0,22,1,0
+Historical analogue,0.99,31,0,0,0,0,0
+Official footprint,,31,22,0,20,2,0
+First upstream,,31,20,0,18,2,0
