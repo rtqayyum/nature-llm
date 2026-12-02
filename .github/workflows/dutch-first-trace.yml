@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: b1ba716a84c8040b383044ba993ad59e9e24576b
+          ref: 2948e09bdf1f77184b32d2b5e2b49d51a73b5207
       - uses: actions/download-artifact@v4
         with:
           name: dutch-motorway-evidence-46893871410
