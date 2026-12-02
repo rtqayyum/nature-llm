@@ -89,4 +89,6 @@ def extract():
   if hashlib.sha256(path.read_bytes()).hexdigest()!=h:raise ValueError('Snapshot checksum mismatch')
   data=messages(path,idx) if feed=='messages' else travel(path,net)
   cache.parent.mkdir(exist_ok=True,parents=True);tmp=cache.with_suffix('.tmp');tmp.write_bytes(gzip.compress(json.dumps(data,separators=(',',':')).encode(),mtime=0));tmp.replace(cache)
+ frozen=ROOT/'analysed_receipts.tmp'
+ frozen.write_text(''.join(json.dumps(r)+'\n' for r in receipts));frozen.replace(ROOT/'analysed_receipts.jsonl')
 if __name__=='__main__':extract()

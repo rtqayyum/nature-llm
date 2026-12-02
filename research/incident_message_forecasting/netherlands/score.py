@@ -11,7 +11,9 @@ def table(name,fields,rows):
 
 def analyze():
  net=json.load(gzip.open(ROOT/'network.json.gz'));sec=net['sections']
- rs=[json.loads(l) for l in (ROOT/'receipts.jsonl').read_text().splitlines() if l]
+ ledger=ROOT/'analysed_receipts.jsonl'
+ if not ledger.exists():ledger=ROOT/'receipts.jsonl'
+ rs=[json.loads(l) for l in ledger.read_text().splitlines() if l]
  seen=set();vers=set();messages=[];actions=[];polls=[];last=None;last_pub=None;first_time=None
  def load(r):return json.load(gzip.open(ROOT/'verified'/r['feed']/(r['sha256']+'.gz')))
  for r in sorted([r for r in rs if r['feed']=='messages' and r.get('sha256')],key=lambda z:z['received']):
@@ -53,7 +55,7 @@ def analyze():
   return keys
  def coverage(t):
   # Need a successful, fresh publication bracketing both ends of the lead-time interval.
-  left=t*60-2700;right=t*60-900
+  left=t*60-2700;right=t*60
   before=[(a,b) for a,b in polls if a<=left];after=[(a,b) for a,b in polls if a>=right]
   if not before or not after:return False
   relevant=[t for t in polls if before[-1][0]<=t[0]<=after[0][0]]
@@ -62,12 +64,16 @@ def analyze():
   for t in evs:
    matches=[a for a in actions if 900<=t*60-a['received']<=2700 and s in chain(a['section'])]
    ert.append(dict(section=s,road=sec[s]['road'],onset=iso(t*60),full_lookback=coverage(t),reachable=bool(matches),groups='|'.join(a['group'] for a in matches)))
- warns=[];traces=[]
+ warns=[];traces=[];decisions=[]
  for a in actions:
   # The pre-issue and landmark readings are outcome-only diagnostics.
   t=a['received'];nearest=int(t//60)
   for rank,k in enumerate(chain(a['section'])):
    vals={};series=speeds[k]
+   left=math.ceil((t+900)/60);right=math.floor((t+2700)/60)
+   hits=[m for m in events[k] if left<=m<=right]
+   outcome=('pending' if hi<right+2 else 'hit' if hits else 'false' if all(m in series for m in range(left-10,right+3)) else 'unverified')
+   decisions.append(dict(group=a['group'],record=a['record'],version=a['version'],kind=a['kind'],subtype=a['subtype'],origin=a['origin'],tmc=a['tmc'],created=a['created'],issue=a['received_utc'],road=sec[k]['road'],side=sec[k]['side'],section=k,rank=rank,distance_m=a['match'][1],bearing_difference_deg=a['match'][2],length_m=sec[k]['length'],outcome=outcome,onset=iso(hits[0]*60) if hits else ''))
    for offset in [-10,-5,-1,0,15,30,45]:
     m=math.floor((t+offset*60)/60) if offset<=0 else math.ceil((t+offset*60)/60)
     vals['speed_'+str(offset)]=series.get(m)
@@ -85,8 +91,23 @@ def analyze():
     result='pending' if not mature else ('hit' if hits else 'false' if all(m in speeds[k] for m in range(start-10,end+3)) else 'unverified')
     if result=='hit':credited.add((k,hits[0]))
     warns.append(dict(policy=policy,group=a['group'],section=k,road=sec[k]['road'],issue=iso(t),outcome=result,event=iso(hits[0]*60) if result=='hit' else ''))
+ # Compare one warning each on the same issues, with a common eligibility/cooldown decision.
+ matched=[];last_direct={};last_up={}
+ by_rank={(r['group'],r['rank']):r for r in decisions}
+ for a in actions:
+  pair=[by_rank.get((a['group'],i)) for i in (0,1)]
+  if any(r is None for r in pair):continue
+  direct,up=pair;t=a['received']
+  if t-last_direct.get(direct['section'],-1e15)<3600 or t-last_up.get(up['section'],-1e15)<3600:continue
+  last_direct[direct['section']]=t;last_up[up['section']]=t
+  for policy,r in zip(['official','upstream'],pair):matched.append(dict(policy=policy,**r))
+ table('matched_workload.csv',['policy','group','issue','road','section','outcome','onset'],matched)
  outcomes=['pending','unverified','hit','false']
  summary=dict(roads=dict(collections.Counter(s['road'] for s in sec.values())),links=len(net['links']),first_message_receipt=iso(polls[0][0]),last_message_receipt=iso(polls[-1][0]),distinct_message_publications=len(polls),first_outcome_minute=iso(lo*60),last_outcome_minute=iso(hi*60),possible_section_minutes=(hi-lo+1)*len(sec),valid_section_minutes=len(ticks),distinct_incident_versions=len(messages),new_eligible_situations=len(actions),new_eligible_by_road=dict(collections.Counter(sec[a['section']]['road'] for a in actions)),tmc_confirmed=sum(a['tmc']=='true' for a in actions),observed_onsets=len(ert),onsets_with_full_lookback=sum(e['full_lookback'] for e in ert),reachable_observed=sum(e['reachable'] for e in ert),reachable_full=sum(e['reachable'] and e['full_lookback'] for e in ert),burden={p:{o:sum(r['policy']==p and r['outcome']==o for r in warns) for o in outcomes} for p in ['official footprint','official plus first upstream']})
+ summary['matched_workload']={policy:{o:sum(r['policy']==policy and r['outcome']==o for r in matched) for o in outcomes} for policy in ['official','upstream']}
+ summary['distinct_positive_situations']=len({r['group'] for r in decisions if r['outcome']=='hit'})
+ summary['mature_distinct_situations']=len({r['group'] for r in decisions if r['outcome']!='pending'})
+ table('decisions.csv',['group','record','version','kind','subtype','origin','tmc','created','issue','road','side','section','rank','distance_m','bearing_difference_deg','length_m','outcome','onset'],decisions)
  table('incident_versions.csv',['group','record','version','kind','subtype','origin','tmc','created','issued','received_utc','section','reason','source_hash'],messages)
  table('onsets.csv',['section','road','onset','full_lookback','reachable','groups'],ert)
  table('warnings.csv',['policy','group','section','road','issue','outcome','event'],warns)
