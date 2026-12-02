@@ -44,6 +44,9 @@ def messages(path,index):
    if typ not in ('Accident','VehicleObstruction'):continue
    row=dict(group=group,record=n.get('id'),version=n.get('version'),kind=typ,created=tag(n,'situationRecordCreationTime'),issued=tag(n,'situationRecordVersionTime'),tmc=tag(n,'knownByTmc'),origin=group.split('_')[0],status=tag(n,'validityStatus'),end=tag(n,'overallEndTime'),subtype=tag(n,'vehicleObstructionType') or tag(n,'accidentType'))
    row['match']=None
+   alert=n.find('.//{*}alertCPoint')
+   if alert is not None:
+    row.update(location_code=tag(alert,'specificLocation'),table_number=tag(alert,'alertCLocationTableNumber'),table_version=tag(alert,'alertCLocationTableVersion'),alert_direction=tag(alert,'alertCDirectionCoded'))
    point=n.find('.//{*}pointByCoordinates')
    if point is not None:
     try:

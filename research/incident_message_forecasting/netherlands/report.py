@@ -12,6 +12,9 @@ def make():
  a=axs.flat[0];a.bar(roads,[d['roads'][r] for r in roads],color=colors);a.set_ylabel('Directed sections');a.set_title('Verified geographic coverage')
  a=axs.flat[1];xs=[sum(net[k]['road']==r for k,_ in speeds) for r in roads];total=d['possible_section_minutes']/len(net);a.bar(roads,[100*x/(total*d['roads'][r]) for r,x in zip(roads,xs)],color=colors);a.set_ylim(0,101);a.set_ylabel('Usable section-minutes (%)');a.set_title('Independent outcome coverage')
  chosen=None
+ manifest=ROOT/'location_audit.csv'
+ if manifest.exists():
+  proven={x['group'] for x in read('location_audit.csv') if x['agreement']=='matches'};tr=[x for x in tr if x['group'] in proven]
  for x in tr:
   if x['rank']=='0' and all(x['speed_'+str(k)] for k in [-1,15,30,45]):chosen=x;break
  if not chosen:chosen=next((x for x in tr if x['rank']=='0'),None)

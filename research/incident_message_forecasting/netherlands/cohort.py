@@ -21,10 +21,17 @@ def merge(files,output):
  for date,inputs in sorted(days.items()):
   dest=output/date;dest.mkdir(exist_ok=True)
   if len({i[3] for i in inputs})!=1:raise ValueError('Map changed inside overlapping captures on '+date)
-  (dest/'network.json.gz').write_bytes(inputs[0][2]);receipts=[];seen=set()
+  (dest/'network.json.gz').write_bytes(inputs[0][2]);receipts=[];seen=set();road_audits={}
   for source,rows,_,fp,m in inputs:
    with zipfile.ZipFile(source) as z:
     catalog.append([date,str(source),fp])
+    if 'location_audit.csv' in m:
+     raw=z.read('location_audit.csv')
+     if hashlib.sha256(raw).hexdigest()!=m['location_audit.csv']:raise ValueError('Location audit checksum mismatch')
+     for row in csv.DictReader(raw.decode().splitlines()):
+      group=row['group']
+      if group in road_audits and row['agreement']!=road_audits[group]['agreement']:raise ValueError('Conflicting road codes in overlapping captures')
+      road_audits[group]=row
     for r in rows:
      if r['feed'] not in ('time','messages') or not r.get('sha256'):continue
      key=(r['feed'],r['sha256'],r['received'])
@@ -37,8 +44,12 @@ def merge(files,output):
       p.parent.mkdir(exist_ok=True,parents=True);p.write_bytes(data)
   (dest/'receipts.jsonl').write_text(''.join(json.dumps(r)+'\n' for r in sorted(receipts,key=lambda r:r['received'])))
   score.ROOT=dest;score.analyze();audit(dest);verify(dest);s=json.loads((dest/'summary.json').read_text());totals.append(dict(day=date,**s))
+  groups={g for g,r in road_audits.items() if r['agreement']=='matches'}
+  score.analyze(groups,dest/'road_checked')
+  with (dest/'merged_road_codes.csv').open('w',newline='') as f:
+   w=csv.writer(f);w.writerow(['group','agreement']);w.writerows((g,r['agreement']) for g,r in sorted(road_audits.items()))
   for r in csv.DictReader((dest/'decisions.csv').open()):
-   decision_rows.append(dict(day=date,**r))
+   decision_rows.append(dict(day=date,road_code=road_audits.get(r['group'],{}).get('agreement','unverified'),**r))
  with (output/'days.csv').open('w',newline='') as f:
   cols=['day','new_eligible_situations','mature_distinct_situations','distinct_positive_situations','tmc_confirmed','observed_onsets','onsets_with_full_lookback','reachable_full','valid_section_minutes','possible_section_minutes']
   w=csv.DictWriter(f,fieldnames=cols,extrasaction='ignore');w.writeheader();w.writerows(totals)

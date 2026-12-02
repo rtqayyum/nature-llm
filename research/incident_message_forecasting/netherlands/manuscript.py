@@ -1,0 +1,73 @@
+"""Render the Dutch development report and ten measured pilot panels."""
+from pathlib import Path
+import csv,gzip,json,collections,datetime,math
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from reportlab.lib.styles import getSampleStyleSheet,ParagraphStyle
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.colors import HexColor
+from reportlab.platypus import Paragraph,Table,TableStyle,Spacer,PageBreak,Image,SimpleDocTemplate
+from network import ROOT
+def read(p):return list(csv.DictReader(open(p)))
+def create():
+ s=json.loads((ROOT/'summary.json').read_text());g=json.loads((ROOT/'road_checked/summary.json').read_text());net=json.load(gzip.open(ROOT/'network.json.gz'))['sections'];loc=read(ROOT/'location_audit.csv');road_s={r['group']:r for r in loc if r['agreement']=='matches'}
+ tr=read(ROOT/'road_checked/traces.csv');road_names=['A1','A2','A4','A12'];a=read(ROOT/'incident_versions.csv')
+ with gzip.open(ROOT/'section_minutes.csv.gz','rt') as f:mins=list(csv.DictReader(f))
+ cols=['#146f78','#c67a38','#686390','#61906d'];fig,axes=plt.subplots(3,2,figsize=(10.8,10.2),layout='constrained')
+ i=axes.flat[0];ar=collections.Counter(x['reason'] for x in a);keys=sorted(ar,key=ar.get);i.barh(keys,[ar[k] for k in keys],color=cols[0]);i.set_title('Incident versions by decision');i.set_xlabel('Distinct record versions')
+ i=axes.flat[1];ls=collections.Counter(r['agreement'] for r in loc);keys=['matches','different','unverified'];i.bar(keys,[ls[k] for k in keys],color=[cols[0],cols[1],'#a2abb0']);i.set_title('Independent bulletin road check');i.set_ylabel('New mapped situations')
+ i=axes.flat[2];arr={r:[] for r in road_names}
+ for row in mins:arr[net[row['section']]['road']].append(float(row['speed_kmh']))
+ v=[arr[r] for r in road_names];i.boxplot(v,tick_labels=road_names,showfliers=False);i.axhline(50,ls='--',lw=1,color=cols[1]);i.set_title('Observed speeds by motorway');i.set_ylabel('Section speed (km/h)')
+ i=axes.flat[3];clock=collections.Counter(r['minute_utc'] for r in mins);x=sorted(clock)
+ i.plot(range(len(x)),[clock[k] for k in x],color=cols[0]);i.axhline(len(net),ls=':',color='#65727b');i.set_ylim(0,len(net)*1.06);i.set_title('Sections with a verified minute');i.set_xlabel('Observed minute index');i.set_ylabel('Directed sections')
+ i=axes.flat[4];on=read(ROOT/'onsets.csv');all_e=collections.Counter(r['road'] for r in on);full=collections.Counter(r['road'] for r in on if r['full_lookback']=='True');early=collections.Counter(r['road'] for r in on if r['full_lookback']=='True' and r['reachable']=='True');ix=np.arange(len(road_names))
+ for offset,lbl,ct,c in [(-.24,'Observed',all_e,cols[2]),(0,'Full history',full,cols[1]),(.24,'Reachable',early,cols[0])]:i.bar(ix+offset,[ct[k] for k in road_names],width=.23,label=lbl,color=c)
+ i.set_xticks(ix,road_names);i.set_title('New slowdowns and bulletin reach');i.set_ylabel('Distinct onsets');i.legend(fontsize=8)
+ i=axes.flat[5];m=g['matched_workload'];b=np.zeros(2)
+ for o,c in zip(['hit','false','unverified','pending'],[cols[0],'#ab4b47','#919ba2','#d5dce0']):
+  vals=np.array([m[k][o] for k in ['official','upstream']]);i.barh([0,1],vals,left=b,color=c,label=o);b+=vals
+ i.set_yticks([0,1],['Direct','Upstream']);i.set_title('One warning per eligible bulletin');i.set_xlabel('Warnings, verified roads');i.legend(fontsize=8)
+ fig.savefig(ROOT/'Dutch_diagnostics.png',dpi=150);plt.close(fig)
+ C=HexColor('#1b555d');styles=getSampleStyleSheet()
+ normal=ParagraphStyle('BodyA',parent=styles['BodyText'],fontName='Helvetica',fontSize=10,leading=15,spaceAfter=8)
+ h=ParagraphStyle('HeadA',parent=styles['Heading2'],textColor=C,spaceAfter=8,spaceBefore=8)
+ title=ParagraphStyle('TitleA',parent=styles['Title'],textColor=HexColor('#173842'),alignment=0,fontSize=23,leading=26,spaceAfter=10)
+ story=[]
+ def p(txt):story.append(Paragraph(txt,normal))
+ def head(txt):story.append(Paragraph(txt,h))
+ def table(labels,data):
+  tab=Table([labels]+data,hAlign='LEFT');tab.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),C),('TEXTCOLOR',(0,0),(-1,0),'white'),('FONTNAME',(0,0),(-1,0),'Helvetica-Bold'),('FONTSIZE',(0,0),(-1,-1),9),('ROWBACKGROUNDS',(0,1),(-1,-1),[HexColor('#eef3f3'),HexColor('#ffffff')]),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),6)]));story.extend([tab,Spacer(1,8)])
+ story.append(Paragraph('Can a public incident bulletin warn of a motorway slowdown?',title));p('Netherlands prospective development pilot | 2 December 2026 | UTC')
+ pct=100*s['valid_section_minutes']/s['possible_section_minutes']
+ p(f"Four motorways supplied {len(net)} directional, 4–6 km sections and {s['links']:,} loop-derived travel-time links. We recorded {s['distinct_message_publications']} distinct bulletin publications. Of {s['possible_section_minutes']:,} possible section-minutes, {s['valid_section_minutes']:,} had usable speeds ({pct:.1f}%). Speed observations were reserved for checking forecasts.")
+ p(f"Geometry assigned {s['new_eligible_situations']} new situations. Official VILD road codes agreed for {len(road_s)}. The remaining records were excluded from the road-verified sensitivity. The number explicitly marked as known to the traffic control centre among road-verified situations was {g['tmc_confirmed']}. The feed's government publisher and the source of each observation are separate attributes.")
+ head('What the warning policies delivered')
+ comp=[]
+ for name,k in [('Official footprint','official footprint'),('Official plus upstream','official plus first upstream')]:
+  r=g['burden'][k];comp.append([name,r['hit'],r['false'],r['unverified'],r['pending']])
+ table(['Road-verified policy','Hits','False','Unverified','Pending'],comp)
+ p(f"The independent speed series contained {s['observed_onsets']} new slowdowns. Of these, {s['onsets_with_full_lookback']} had complete 45-minute bulletin histories and {g['reachable_full']} were geographically and temporally reachable from a road-verified first receipt. The time window ends at {s['last_outcome_minute'][11:16]} UTC. Pending warnings have yet to reach the end of their verification horizon within this archive.")
+ if g['onsets_with_full_lookback']==0:p('The denominator for reach with a complete bulletin history is zero. A percentage improvement in recall cannot be estimated.')
+ p(f"The road-verified data supplied {g['distinct_positive_situations']} distinct situation IDs with a mature positive candidate. The research design requires at least 30 independent positive situations in fitting and 10 in later calibration before comparative modelling. The pilot alone supplies no evidence for a claim of superiority or a target-journal submission.")
+ head('Scope of the comparison');p('The direct policy warns only the matched section. The extension adds its first contiguous upstream section when available. A separate common-workload comparison assigns one warning in each arm to the same eligible bulletins and applies an hour-long cooldown. A false warning concerns a future speed drop and does not disprove the incident.')
+ story.append(PageBreak());head('An inspectable incident and its outcomes')
+ chosen=next((x for x in tr if x['rank']=='0' and all(x['speed_'+str(k)] for k in [-1,15,30,45])),next((x for x in tr if x['rank']=='0'),None))
+ if chosen:
+  x=chosen;info=road_s[x['group']];p(f"First complete road-verified direct trace if available. Situation {x['group']} version {x['version']} was received at {x['issue'][11:19]} UTC. The bulletin's reference names {info['road_in_bulletin']} at {info['junction']}. The travel-time section is {x['section']} ({float(x['length_m'])/1000:.2f} km).")
+  rows=[]
+  for r in [y for y in tr if y['group']==x['group']]:
+   rows.append([['Direct','First upstream','Second upstream'][int(r['rank'])]]+[f"{float(r['speed_'+str(k)]):.1f}" if r['speed_'+str(k)] else 'Unavailable' for k in [-5,0,15,30,45]])
+  table(['Section','−5 min','At issue','+15 min','+30 min','+45 min'],rows);p('Values are km/h. Pre-issue readings use the preceding minute boundary. Post-issue readings are rounded forward to the next minute. Adjudication uses the entire time series; these landmarks illustrate the trace.')
+ head('Eligibility and outcome');p('An incident must be newly observed and directionally aligned. We exclude startup messages, stale creations and large feed gaps. The primary spatial screen uses 60 m and 40 degrees. After discovering an interchange ambiguity at Moordrecht, we added a separately labelled audit using the road number from official VILD 6.14.A. Use the verified subset when discussing named motorways.')
+ p('The section speed equals observed link distance divided by summed travel time, requiring at least 90% length coverage. A new slowdown starts with a transition to three consecutive minutes at or below 50 km/h, following a speed of at least 70 in the prior ten minutes. Each required reading must be present. Repeat onsets within 60 minutes are merged. Warnings earn a hit if the onset is 15–45 minutes after first receipt. Missing verification stays unverified.')
+ head('Exposure and comparison limits');p('This is a single daytime development window. Cases can share a motorway and a congestion episode. Missing observations, adjacent junctions, record updates and coverage of upstream sections all constrain the interpretation. The Dutch study keeps its exposure record separate from Finland. Training uses the 2–9 December development sessions and calibration uses 10–16 December, subject to the independent-positive gates. A confirmatory study would require newly reserved roads and dates.')
+ p('Data sources: Nationaal Dataportaal Wegverkeer, Actueel beeld, motorway travel times, measurement-site tables and VILD 6.14.A. https://opendata.ndw.nu/ . Code, protocol and exposure: github.com/rtqayyum/nature-llm/tree/main/research/incident_message_forecasting/netherlands .')
+ story.append(PageBreak());head('Geography, coverage and warning outcomes');story.append(Image(str(ROOT/'Dutch_pilot.png'),width=510,height=321));p('The geography and coverage figures use all retained sections. The warning-outcome panel shows the geometry-only primary policies. The incident trajectory is selected in order of receipt and prioritises a complete, road-verified trace.')
+ story.append(PageBreak());head('Source, outcome and workload diagnostics');story.append(Image(str(ROOT/'Dutch_diagnostics.png'),width=505,height=477));p('A filled bulletin history is required for the reach denominator. Panels with few or zero events display the observed counts. The common-workload panel requires agreement with the bulletin road code.')
+ def foot(c,d):
+  c.setFont('Helvetica',8);c.setFillColor(HexColor('#526c70'));c.drawString(40,24,'DUTCH MOTORWAY INCIDENT-MESSAGE STUDY  /  DEVELOPMENT');c.drawRightString(552,24,str(d.page))
+ SimpleDocTemplate(str(ROOT/'Dutch_Motorway_Pilot.pdf'),pagesize=A4,leftMargin=40,rightMargin=40,topMargin=38,bottomMargin=40).build(story,onFirstPage=foot,onLaterPages=foot)
+if __name__=='__main__':create()

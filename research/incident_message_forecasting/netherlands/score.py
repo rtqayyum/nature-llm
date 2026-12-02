@@ -5,11 +5,13 @@ from pathlib import Path
 from network import ROOT
 from extract import iso,ts
 
-def table(name,fields,rows):
- with (ROOT/name).open('w',newline='') as f:
+def write_table(root,name,fields,rows):
+ with (root/name).open('w',newline='') as f:
   w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows(rows)
 
-def analyze():
+def analyze(allowed_groups=None,output=None):
+ target=ROOT if output is None else output;target.mkdir(exist_ok=True,parents=True)
+ def table(name,fields,rows):write_table(target,name,fields,rows)
  net=json.load(gzip.open(ROOT/'network.json.gz'));sec=net['sections']
  ledger=ROOT/'analysed_receipts.jsonl'
  if not ledger.exists():ledger=ROOT/'receipts.jsonl'
@@ -26,6 +28,7 @@ def analyze():
    if key in vers:continue
    vers.add(key);cre=ts(b['created']) if b['created'] else 0;ver=ts(b['issued']) if b['issued'] else 0
    reason=('present at start' if last is None else 'existing situation' if g in seen else 'group duplicate' if g in seen_this else 'receipt gap' if now-last>180 or pub-last_pub>180 else 'later version' if str(b['version'])!='1' else 'older creation' if cre<last_pub-1 or ver>now or cre>now else 'inactive' if b['status']=='suspended' or (b['end'] and ts(b['end'])<=now) else 'unmatched' if not b['match'] else 'eligible')
+   if reason=='eligible' and allowed_groups is not None and g not in allowed_groups:reason='road code not verified'
    row=dict(**b,received=now,received_utc=iso(now),source_hash=r['sha256'],reason=reason,section=(b['match'] or [None])[0])
    messages.append(row)
    if reason=='eligible':actions.append(row);seen_this.add(g);new+=1
@@ -113,10 +116,10 @@ def analyze():
  table('warnings.csv',['policy','group','section','road','issue','outcome','event'],warns)
  tracefields=['group','version','source_hash','kind','tmc','issue','section','rank','length_m']+[x+str(i) for i in [-10,-5,-1,0,15,30,45] for x in ['speed_','source_']]
  table('traces.csv',tracefields,traces)
- with gzip.open(ROOT/'section_minutes.csv.gz','wt',newline='') as f:
+ with gzip.open(target/'section_minutes.csv.gz','wt',newline='') as f:
   w=csv.writer(f);w.writerow(['section','minute_utc','speed_kmh','source_sha256'])
   for k,s in speeds.items():
    for m,v in sorted(s.items()):w.writerow([k,iso(m*60),v,sources[k,m]])
- (ROOT/'summary.json').write_text(json.dumps(summary,indent=2))
+ (target/'summary.json').write_text(json.dumps(summary,indent=2))
  print(json.dumps(summary))
 if __name__=='__main__':analyze()

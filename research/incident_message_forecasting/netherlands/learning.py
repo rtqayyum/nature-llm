@@ -17,7 +17,7 @@ from sklearn.neural_network import MLPClassifier
 def run(root):
  table=root/'pooled_candidates.csv';dest=root/'learning_gate.json'
  if not table.exists():dest.write_text(json.dumps({'decision':'insufficient','reason':'no candidate rows'},indent=2));return
- df=pd.read_csv(table,keep_default_na=False);df=df[df.outcome.isin(['hit','false'])].copy()
+ df=pd.read_csv(table,keep_default_na=False);df=df[df.outcome.isin(['hit','false']) & df.road_code.eq('matches')].copy()
  df['week_day']=pd.to_datetime(df.issue,utc=True).dt.weekday.astype(str);hr=pd.to_datetime(df.issue,utc=True).dt.hour+pd.to_datetime(df.issue,utc=True).dt.minute/60
  df['clock_sin']=np.sin(2*np.pi*hr/24);df['clock_cos']=np.cos(2*np.pi*hr/24)
  earliest=df.groupby('group').day.min();df=df[df.day==df.group.map(earliest)]

@@ -3,7 +3,7 @@ from network import ROOT
 from datetime import datetime,timezone
 import zipfile,hashlib
 def pack():
- files=[*ROOT.glob('*.py'),*ROOT.glob('*.md'),ROOT/'network.json.gz',ROOT/'receipts.jsonl',ROOT/'summary.json',ROOT/'section_minutes.csv.gz',*ROOT.glob('*.csv'),*ROOT.glob('*.png'),*ROOT.glob('verified/*/*.gz')]
+ files=[*ROOT.glob('*.py'),*ROOT.glob('*.md'),ROOT/'network.json.gz',ROOT/'receipts.jsonl',ROOT/'summary.json',ROOT/'section_minutes.csv.gz',*ROOT.glob('*.csv'),*ROOT.glob('*.png'),*ROOT.glob('verified/*/*.gz'),*ROOT.glob('road_checked/*.csv'),*ROOT.glob('road_checked/*.json'),*ROOT.glob('*.pdf')]
  dest=ROOT/'Dutch_Motorway_Evidence.zip';manifest=[]
  with zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
   for p in sorted(set(files)):
