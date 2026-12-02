@@ -8,14 +8,6 @@
 #SBATCH --time=02:00:00
 set -euo pipefail
 
-if type module >/dev/null 2>&1; then
-    module load python/3.10.20
-    python_lib="$(dirname "$(dirname "$(readlink -f "$(command -v python3)")")")/lib"
-    if [[ -f "$python_lib/libpython3.10.so.1.0" ]]; then
-        export LD_LIBRARY_PATH="$python_lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
-    fi
-fi
-python3 -c 'import sys; assert (3, 10) <= sys.version_info[:2] <= (3, 12), "Use Python 3.10 to 3.12"'
 root="${DUTCH_WORK_DIR:-$HOME/nature-llm/work/dutch_replay}"
 mkdir -p "$root"
 run=$(mktemp -d "$root/job-${SLURM_JOB_ID:-local}-XXXXXX")
@@ -23,8 +15,32 @@ cd "$run"
 echo "Result directory: $run"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS="${SLURM_CPUS_PER_TASK:-1}"
 export PYTHONNOUSERSITE=1
-python3 -m venv venv
+# Batch shells can resolve python3 to a different interpreter than the login shell.
+echo "Default python3: $(command -v python3 || true) $(python3 -V 2>&1 || true)"
+venv_ready=false
+for candidate in python3.10 python3.11 python3.12 python3; do
+    if command -v "$candidate" >/dev/null 2>&1 &&
+       "$candidate" -c 'import ensurepip, ssl, sys, venv; sys.exit(not (3, 10) <= sys.version_info[:2] <= (3, 12))' 2>/dev/null &&
+       "$candidate" -m venv --clear "$run/venv"; then
+        venv_ready=true
+        break
+    fi
+done
+if [[ "$venv_ready" == false ]]; then
+    if [[ "$(uname -sm)" != "Linux x86_64" ]]; then
+        echo "No usable Python 3.10–3.12 on PATH; bundled Python requires Linux x86_64." >&2
+        exit 1
+    fi
+    echo "Installing a verified standalone Python 3.11.14 in $run"
+    release=https://github.com/astral-sh/python-build-standalone/releases/download/20251014
+    archive=cpython-3.11.14%2B20251014-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz
+    curl -fsSL --retry 3 --max-time 300 "$release/$archive" -o cpython.tar.gz
+    echo "91ab434738647ab45d630aaa02e3808bb516239beeb52f7799c12a12d1557a38  cpython.tar.gz" | sha256sum --check
+    tar -xzf cpython.tar.gz
+    "$run/python/bin/python3.11" -m venv --clear "$run/venv"
+fi
 py="$run/venv/bin/python"
+"$py" -c 'import sys; print("Replay interpreter:", sys.executable, sys.version, flush=True)'
 "$py" -m pip install --only-binary=:all: --disable-pip-version-check numpy==1.26.4 scipy==1.13.1 pandas==2.2.3 scikit-learn==1.5.2 lxml==5.3.2
 
 # Use the project's existing verified GitHub inventory reader; no Git installation required.
