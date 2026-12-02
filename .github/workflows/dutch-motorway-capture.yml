@@ -21,9 +21,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install numpy scipy lxml matplotlib
+      - run: python -m pip install numpy scipy lxml 'matplotlib>=3.9' reportlab
       - run: python -u capture.py --minutes 150 --interval 60
-      - run: python network.py && python extract.py && python score.py && python report.py && python bundle.py
+      - run: python finalize.py
       - uses: actions/upload-artifact@v4
         with:
           name: dutch-motorway-evidence-${{ github.run_id }}
