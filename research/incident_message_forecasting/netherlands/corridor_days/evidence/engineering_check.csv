@@ -1,0 +1,3 @@
+road,utc_start_min,minutes,edges,boundaries,counted_boundaries,source_minute_coverage,vehicles,inserted,waiting_to_enter,incident_periods,overlapping_period_pairs,field_target_minutes,paired_minutes,abs_error_sum,obs_low,sim_low,obs_spell_n,sim_spell_n,obs_spell_sum,sim_spell_sum,obs_lag_n,sim_lag_n,obs_lag_sum,sim_lag_sum,seed,exit_share,tau,obstruction_speed,demand_fitted_bins,mean_observation_rank,supported_origins,demand_fit_edges
+A2,29937280,6,72,11,1,0.07575757575757576,888,857,29,2,1,25,19,236.58699999999993,0,2,0,0,0,0,0,0,0,0,17,0.15,1.2,30,2,8.0,10,11
+A12,29937280,6,41,7,2,0.23809523809523808,448,448,0,0,0,25,21,90.14800000000001,0,0,0,0,0,0,0,0,0,0,17,0.15,1.2,30,2,7.0,7,8

@@ -1,0 +1,10 @@
+policy,arm,warnings,hit,false,unverified,pending,verified_false_per_hit,unverified_share
+issue_only,named,55,0,20,16,19,,0.2909090909090909
+issue_only,upstream,55,1,15,20,19,15.0,0.36363636363636365
+update_or_withdraw,named,56,0,20,16,20,,0.2857142857142857
+update_or_withdraw,upstream,56,0,16,20,20,,0.35714285714285715
+wait_for_revision,named,24,0,6,7,11,,0.2916666666666667
+wait_for_revision,upstream,24,0,5,8,11,,0.3333333333333333
+adaptive_three_arm,named,26,0,6,8,12,,0.3076923076923077
+adaptive_three_arm,upstream,26,0,5,9,12,,0.34615384615384615
+adaptive_three_arm,adaptive,26,0,6,8,12,,0.3076923076923077

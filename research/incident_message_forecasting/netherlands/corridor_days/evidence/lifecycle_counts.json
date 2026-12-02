@@ -1,0 +1,21 @@
+{
+  "issue_only": {
+    "new": 164,
+    "revisions": 173
+  },
+  "update_or_withdraw": {
+    "new": 164,
+    "absent_twice": 100,
+    "revisions": 173
+  },
+  "wait_for_revision": {
+    "new": 164,
+    "revisions": 173,
+    "absent_twice": 38
+  },
+  "adaptive_three_arm": {
+    "new": 164,
+    "revisions": 173,
+    "absent_twice": 63
+  }
+}
