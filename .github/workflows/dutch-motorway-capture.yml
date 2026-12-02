@@ -1,0 +1,32 @@
+name: Dutch motorway capture
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - research/incident_message_forecasting/netherlands/capture_request.txt
+permissions:
+  contents: read
+concurrency:
+  group: dutch-motorway-capture
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 205
+    defaults:
+      run:
+        working-directory: research/incident_message_forecasting/netherlands
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy lxml matplotlib
+      - run: python -u capture.py --minutes 150 --interval 60
+      - run: python network.py && python extract.py && python score.py && python report.py && python bundle.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dutch-motorway-evidence-${{ github.run_id }}
+          path: research/incident_message_forecasting/netherlands/Dutch_Motorway_Evidence.zip
+          retention-days: 30
+          if-no-files-found: error
