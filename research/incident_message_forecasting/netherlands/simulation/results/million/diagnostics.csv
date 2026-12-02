@@ -1,0 +1,3 @@
+source,section_minutes,valid_section_minutes,coverage,mean_speed_kmh,share_valid_minutes_at_or_below_50,complete_low_spells,mean_complete_spell_minutes,observed_section_onsets
+synthetic,700000000,605486469,0.86498067,97.057042275906,0.05458711415068798,648598,30.633837908843383,800783
+Dutch Dec 2,24311,20268,0.8336966805149932,93.32854637852616,0.04198736925202289,32,10.8125,12

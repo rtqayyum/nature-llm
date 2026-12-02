@@ -1,0 +1,2 @@
+regime,incident_duration,bulletin_delay,episodes,named_hits,upstream_hits,selector_hits,bulletins,gain_per_1000,lower95,upper95,section_minutes,valid_section_minutes,coverage,mean_speed_kmh,share_valid_minutes_at_or_below_50,complete_low_spells,mean_complete_spell_minutes,observed_section_onsets
+0,5-75,0-35,10000,71,445,126,8098,6.791800444554211,4.700812592852429,8.882788296255994,7000000,6047067,0.8638667142857143,94.33204678447758,0.08394780477874646,7202,38.43321299638989,9987

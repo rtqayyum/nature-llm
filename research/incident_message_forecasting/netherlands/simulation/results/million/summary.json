@@ -1,0 +1,55 @@
+{
+  "episodes": 1000000,
+  "bulletins": 809841,
+  "physical_section_onsets": 1030888,
+  "no_bulletin_with_physical_onset": 95887,
+  "bulletin_without_physical_onset": 403216,
+  "selector_minus_named": {
+    "bulletins": 809841,
+    "gain_per_1000": 5.202255751437628,
+    "lower95": 4.997763059594147,
+    "upper95": 5.406748443281108
+  },
+  "policies": [
+    {
+      "policy": "named",
+      "warnings": 809841,
+      "hits": 8624,
+      "verified_false": 462904,
+      "unverified": 338313,
+      "false_per_hit": 53.67625231910946,
+      "unverified_share": 0.4177523736140798,
+      "mean_lead_minutes": 24.13972634508349
+    },
+    {
+      "policy": "upstream",
+      "warnings": 809841,
+      "hits": 40690,
+      "verified_false": 437448,
+      "unverified": 331703,
+      "false_per_hit": 10.750749569918899,
+      "unverified_share": 0.4095902775977013,
+      "mean_lead_minutes": 24.369255345293684
+    },
+    {
+      "policy": "both",
+      "warnings": 1619682,
+      "hits": 49314,
+      "verified_false": 900352,
+      "unverified": 670016,
+      "false_per_hit": 18.257533357667192,
+      "unverified_share": 0.41367132560589054,
+      "mean_lead_minutes": 24.32911546416839
+    },
+    {
+      "policy": "selector",
+      "warnings": 809841,
+      "hits": 12837,
+      "verified_false": 459510,
+      "unverified": 337494,
+      "false_per_hit": 35.79574666978266,
+      "unverified_share": 0.4167410639866344,
+      "mean_lead_minutes": 24.137025784840695
+    }
+  ]
+}
