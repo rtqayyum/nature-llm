@@ -10,7 +10,7 @@ The initial geometry-only example at Moordrecht matched the A12, but the bulleti
 
 ## Trace to finish against the hosted harvest
 
-The first road-verified example was vehicle-obstruction situation NDW06_220b5961-50f0-4b22-8bc7-c1410aa57182, version 1, received 2026-12-02T13:30:34.282739Z. The bulletin SHA-256 is 7aef78717a29dbfcf5bef65b471bcb6c65cb3cea3786d2e8dd29d8503a89e8. VILD 6.14.A point 7302 names the A12 at Maarsbergen. Both the bulletin and the 5,205 m section A12-r-0121hrr0764ra0 have positive ALERT-C direction. The incident record's knownByTmc flag was false.
+The first road-verified example was vehicle-obstruction situation NDW06_220b5961-50f0-4b22-8bc7-c1410aa57182, version 1, received 2026-12-02T13:30:34.282739Z. VILD 6.14.A point 7302 names the A12 at Maarsbergen. Both the bulletin and the 5,205 m section A12-r-0121hrr0764ra0 have positive ALERT-C direction. The incident record's knownByTmc flag was false.
 
 | Offset | Source minute UTC | Loop km/h | Floating-car km/h |
 | --- | --- | ---: | ---: |
