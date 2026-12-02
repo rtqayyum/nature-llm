@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import io
 import json
+import math
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
@@ -48,11 +49,35 @@ def recover(path):
             if speed != float(derived[minute][SECTION]):
                 raise ValueError("Minute table disagrees with source-linked observation")
             result.update(loop_kmh=speed, source_sha256=h, unavailable_reason=None)
-        earliest = datetime.fromisoformat("2026-12-02T13:36:00+00:00")
-        latest = datetime.fromisoformat("2026-12-02T14:17:00+00:00")
-        expected = list(range(int(earliest.timestamp()), int(latest.timestamp()) + 1, 60))
-        result["complete_verification_window_in_this_archive"] = all(
-            datetime.fromtimestamp(e, timezone.utc) in lookup for e in expected)
+        # Replay the same minute bounds as score.py. A fractional receipt makes
+        # the +45 landmark one minute later than the final eligible onset.
+        received = datetime.fromisoformat(RECEIVED).timestamp()
+        first = math.ceil((received + 15 * 60) / 60)
+        last = math.floor((received + 45 * 60) / 60)
+        required = range(first - 10, last + 3)
+        def iso_minute(m):
+            return datetime.fromtimestamp(m * 60, timezone.utc).isoformat()
+        missing = [iso_minute(m) for m in required
+                   if datetime.fromtimestamp(m * 60, timezone.utc) not in lookup]
+        onset_data = read_checked(archive, manifest, "onsets.csv").decode()
+        recorded = []
+        for row in csv.DictReader(io.StringIO(onset_data)):
+            if row["section"] != SECTION:
+                continue
+            minute = datetime.fromisoformat(row["onset"]).timestamp() / 60
+            if first <= minute <= last:
+                recorded.append(row["onset"])
+        result["complete_verification_window_in_this_archive"] = not missing
+        result["section_window"] = {
+            "first_eligible_onset": iso_minute(first),
+            "last_eligible_onset": iso_minute(last),
+            "required_section_minutes": len(required),
+            "observed_required_section_minutes": len(required) - len(missing),
+            "missing_minutes": missing,
+            "recorded_onsets_in_window": sorted(set(recorded)),
+            "outcome": "hit" if recorded else "unverified" if missing else "false",
+            "scope": "one road-verified bulletin on its named section; no policy gain estimate",
+        }
         return result
 
 if __name__ == "__main__":
