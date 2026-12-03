@@ -11,3 +11,7 @@ At 13:48 UTC an independent VILD 6.14.A location-code audit found a discrepancy 
 Run 46893871410 on main (capture commit 78521fd4027b98b16179a1bb4a1423b118525437) recorded first/last message receipts at 13:40:06 and 16:10:06 UTC. Outcome minutes span 13:37–16:07 UTC. The replay used the hosted archive alone. Both windows cover the same geography and overlap in time. Local checkpoint counts are historical observations and contribute no additional events, receipts or denominators to these tables. A combined replay requires the local pilot ZIP or its equivalent verified extracts, network and receipts. The compact hosted extracts omit the official location codes. Road agreement for hosted eligible situations remains unknown.
 
 All 319 manifest entries passed SHA-256 verification. The [archived evidence and replay outputs](evidence/46893871410/) accompany the [dated results](HOSTED_RESULTS_2026-12-02.md). These measurements belong to the exposed fitting period.
+
+## Hosted development exposure, 3 December 2026
+
+[Run 47114446995](https://github.com/rtqayyum/nature-llm/actions/runs/47114446995) entered the 150-minute capture step on the four fitting-period roads at revision `cacc819e96d4a6da51a3491ba4aa6b08c5b1c8b8`. Actual coverage and observation denominators await the archived receipts and independent speed replay. No additional road was opened.
