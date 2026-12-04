@@ -40,7 +40,7 @@ def create():
  def head(txt):story.append(Paragraph(txt,h))
  def table(labels,data):
   tab=Table([labels]+data,hAlign='LEFT');tab.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),C),('TEXTCOLOR',(0,0),(-1,0),'white'),('FONTNAME',(0,0),(-1,0),'Helvetica-Bold'),('FONTSIZE',(0,0),(-1,-1),9),('ROWBACKGROUNDS',(0,1),(-1,-1),[HexColor('#eef3f3'),HexColor('#ffffff')]),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),6)]));story.extend([tab,Spacer(1,8)])
- story.append(Paragraph('Can a public incident bulletin warn of a motorway slowdown?',title));p('Netherlands prospective development pilot | 2 December 2026 | UTC')
+ story.append(Paragraph('Can a public incident bulletin warn of a motorway slowdown?',title));p(f"Netherlands prospective development pilot | {s['first_message_receipt'][:10]} | UTC")
  pct=100*s['valid_section_minutes']/s['possible_section_minutes']
  p(f"Four motorways supplied {len(net)} directional, 4–6 km sections and {s['links']:,} loop-derived travel-time links. We recorded {s['distinct_message_publications']} distinct bulletin publications. Of {s['possible_section_minutes']:,} possible section-minutes, {s['valid_section_minutes']:,} had usable speeds ({pct:.1f}%). Speed observations were reserved for checking forecasts.")
  p(f"Geometry assigned {s['new_eligible_situations']} new situations. Official VILD road codes agreed for {len(road_s)}. The remaining records were excluded from the road-verified sensitivity. The number explicitly marked as known to the traffic control centre among road-verified situations was {g['tmc_confirmed']}. The feed's government publisher and the source of each observation are separate attributes.")
@@ -79,6 +79,12 @@ def create():
   table(['Geometry-based policy','Hits','False','Unverified','Pending'],host_rows)
   p("The paired upstream hit preceded the onset by 38 min 54 s. Fifteen verified false warnings per hit exceeded the protocol limit of four. This archive lacks the location codes required to establish official road agreement.")
   p("The local road-verified Maarsbergen trace has 40 of 42 required minutes in the hosted archive. The 13:36 and 14:16 UTC readings are missing. The +45-minute speed and interval outcome remain unverified.")
+ if s['first_message_receipt'][:10] >= '2026-12-03':
+  story.append(PageBreak());head('Development evidence through 3 December 2026')
+  p('Two non-overlapping hosted windows contained 274 distinct eligible situations and zero control-centre confirmations. Of 27 observed section slowdowns, 26 had complete bulletin history and 10 were reachable at the specified lead. The overlapping local pilot contributes no additional observations.')
+  table(['Geometry-based policy','Hits','False','Unverified','Pending'],[['Named section',4,83,35,57],['Named plus upstream',5,102,59,70],['Named, paired',0,36,21,30],['Upstream, paired',2,28,27,30]])
+  p('In 87 paired bulletins, upstream warnings gave two hits with leads of 38.9 and 34.5 minutes, and 14 verified false warnings per hit. Among the 57 closed upstream windows, 27 lacked verification. Both burden limits were exceeded. Two dates on the same four roads give insufficient independent corridor-weeks for a precision or superiority claim.')
+  p('The road and repeat-report audit supported four independent fitting positives against a floor of 30. The calibration window starts 10 December and requires ten further positives. Additional test geography remains reserved.')
  def foot(c,d):
   c.setFont('Helvetica',8);c.setFillColor(HexColor('#526c70'));c.drawString(40,24,'DUTCH MOTORWAY INCIDENT-MESSAGE STUDY  /  DEVELOPMENT');c.drawRightString(552,24,str(d.page))
  SimpleDocTemplate(str(ROOT/'Dutch_Motorway_Pilot.pdf'),pagesize=A4,leftMargin=40,rightMargin=40,topMargin=38,bottomMargin=40).build(story,onFirstPage=foot,onLaterPages=foot)
