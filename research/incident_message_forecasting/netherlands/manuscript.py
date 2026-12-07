@@ -85,6 +85,12 @@ def create():
   table(['Geometry-based policy','Hits','False','Unverified','Pending'],[['Named section',4,83,35,57],['Named plus upstream',5,102,59,70],['Named, paired',0,36,21,30],['Upstream, paired',2,28,27,30]])
   p('In 87 paired bulletins, upstream warnings gave two hits with leads of 38.9 and 34.5 minutes, and 14 verified false warnings per hit. Among the 57 closed upstream windows, 27 lacked verification. Both burden limits were exceeded. Two dates on the same four roads give insufficient independent corridor-weeks for a precision or superiority claim.')
   p('The road and repeat-report audit supported four independent fitting positives against a floor of 30. The calibration window starts 10 December and requires ten further positives. Additional test geography remains reserved.')
+ if s['first_message_receipt'][:10] >= '2026-12-04':
+  story.append(PageBreak());head('Three hosted afternoons through 4 December 2026')
+  p('Among 449 distinct eligible situations, zero carried a control-centre confirmation. The three windows supplied 66,093 usable section-minutes. Of 42 observed slowdowns, 37 had a complete bulletin history and 16 were reachable at the required lead.')
+  table(['Geometry-based policy','Hits','False','Unverified','Pending'],[['Named section',6,147,46,95],['Named plus upstream',10,202,82,133],['Named, paired',2,93,31,65],['Upstream, paired',5,79,42,65]])
+  p('At 191 warnings per arm, upstream warnings yielded 15.8 verified false warnings per hit and 42/126 (33.3%) unverified among closed warnings. Hit leads ranged from 21.6 to 40.6 minutes upstream and from 18.6 to 36.6 minutes on the named section. Both arms exceeded both burden limits.')
+  p('The map on 4 December contained 194 sections on the same four roads, compared with 161 on 3 December. These date-specific maps and three afternoons cannot establish precision across corridor-weeks. Eight independent road-verified fitting positives fall below the floor of 30. Later calibration requires another ten. Additional corridors and dates remain reserved for confirmation.')
  def foot(c,d):
   c.setFont('Helvetica',8);c.setFillColor(HexColor('#526c70'));c.drawString(40,24,'DUTCH MOTORWAY INCIDENT-MESSAGE STUDY  /  DEVELOPMENT');c.drawRightString(552,24,str(d.page))
  SimpleDocTemplate(str(ROOT/'Dutch_Motorway_Pilot.pdf'),pagesize=A4,leftMargin=40,rightMargin=40,topMargin=38,bottomMargin=40).build(story,onFirstPage=foot,onLaterPages=foot)

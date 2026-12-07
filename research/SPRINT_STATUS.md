@@ -1,5 +1,7 @@
 # Traffic-transfer publication progress
 
+**Dutch motorway study, 4 December 2026.** Three hosted windows yielded 16 timely reachable slowdowns among 37 with full histories. At matched workload, upstream warnings yielded five hits, 79 verified false and 42 unverified among 126 closed warnings. Eight independent fitting positives. [Three-date evidence](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-04.md)
+
 **Dutch motorway study, 3 December 2026.** Across two hosted dates, 10 of 26 slowdowns with full histories were timely reachable. At matched workload, upstream warnings recorded two hits and 28 verified false warnings. Four independent road-verified fitting positives are available. [Two-date replay and manuscript](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-03.md)
 
 **Dutch motorway study, 2 December 2026.** The first extended capture yielded 12 section slowdowns. Eleven had complete bulletin histories and four were reachable at the specified lead. Warning a second section added seven verified false warnings and no additional hit. A separate paired comparison gave one upstream hit across 55 bulletins. Official road agreement is unknown for the hosted cohort. The local Maarsbergen case remains unverified because its +45 minute is missing. Counts cover the hosted window alone. [Results and replay](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-02.md) · [Pilot trace](incident_message_forecasting/netherlands/PILOT_CHECKPOINT.md)

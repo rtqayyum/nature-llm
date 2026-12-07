@@ -21,3 +21,9 @@ All 319 manifest entries passed SHA-256 verification. The [archived evidence and
 ## Hosted development exposure, 4 December 2026
 
 [Run 47342710201](https://github.com/rtqayyum/nature-llm/actions/runs/47342710201) entered the 150-minute acquisition step at revision `c1b98bf104d53046116d0f5c780d58e42bf7230a` on the same four roads. Counts await bundle replay. Other overlapping captures require receipt-level reconciliation before inclusion.
+
+4 December completed. All 345 inner manifest entries verified. The hosted message receipts span 13:20:24–15:50:24 UTC and speed minutes span 13:18–15:48 UTC. Replay recovered 25,416 usable section-minutes on the four development roads. [Results and archived bundle](HOSTED_RESULTS_2026-12-04.md).
+
+## Hosted development exposure, 7 December 2026
+
+[Run 47829461940](https://github.com/rtqayyum/nature-llm/actions/runs/47829461940) entered the 150-minute acquisition step at revision `2b684c5ee94f59ad000d0bf1a2ceea6dfd2bafc7`. Counts await completed receipts and independent replay.
