@@ -1,0 +1,11 @@
+{
+  "development_positive_situations": {
+    "train": 29,
+    "calibration": 0,
+    "train_audited": 26,
+    "calibration_audited": 0
+  },
+  "required_training": 30,
+  "required_calibration": 10,
+  "decision": "insufficient development support"
+}

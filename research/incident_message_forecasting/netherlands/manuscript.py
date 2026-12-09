@@ -98,8 +98,13 @@ def create():
   p('At 288 warnings per arm, the named section produced 36.25 verified false warnings per hit and 37/186 (19.9%) unverified among closed warnings. The upstream section produced 22 false per hit and 48/186 (25.8%) unverified. Both exceed the limits of four false per hit and 10% unverified.')
   p('For paired hits, the median first-receipt-to-onset delay was 29.3 minutes on the named section (range 18.6–36.6, four hits) and 36.7 minutes upstream (21.6–42.3, six hits).')
   p('After road-code verification and repeat-report checks, 14 independent fitting positives meet the timing criterion. Fitting requires 30 by 9 December and a separate ten calibration positives during 10–16 December. Calibration has yet to begin. Four afternoons on the same roads provide insufficient independent corridor-weeks to estimate precision. Defer model fitting and geographic expansion. Preserve fresh roads and future dates for confirmation.')
+ if s['first_message_receipt'][:10] >= '2026-12-08':
+  story.append(PageBreak());head('Five hosted afternoons through 8 December 2026')
+  p('The five windows yielded 765 eligible situations, zero traffic-control-centre confirmations and 116,808 valid section-minutes. Of 73 observed slowdowns, 67 had full bulletin histories and 31 were reachable at 15–45 minutes. Overlapping captures and unobserved periods contribute no additional exposure.')
+  table(['Geometry-based policy','Hits','False','Unverified','Pending'],[['Named section',13,257,70,164],['Named plus upstream',19,387,119,239],['Named, paired',8,192,51,128],['Upstream, paired',9,177,65,128]])
+  p('At 379 warnings per arm, named and upstream warnings produced 24.0 and 19.7 verified false warnings per hit. Among 251 closed warnings per arm, 20.3% and 25.9% were unverified. Both arms exceeded both burden limits. Median first-receipt-to-onset delays were 27.6 and 32.6 minutes among paired hits.')
+  p('The audit retained 26 independent fitting positives. Four more must come from 9 December. Ten separate positives are required during calibration on 10–16 December. Five afternoons do not establish corridor-week precision. Preserve fresh roads and future dates for confirmation.')
  def foot(c,d):
   c.setFont('Helvetica',8);c.setFillColor(HexColor('#526c70'));c.drawString(40,24,'DUTCH MOTORWAY INCIDENT-MESSAGE STUDY  /  DEVELOPMENT');c.drawRightString(552,24,str(d.page))
  SimpleDocTemplate(str(ROOT/'Dutch_Motorway_Pilot.pdf'),pagesize=A4,leftMargin=40,rightMargin=40,topMargin=38,bottomMargin=40).build(story,onFirstPage=foot,onLaterPages=foot)
 if __name__=='__main__':create()
-

@@ -1,0 +1,6 @@
+day,new_eligible_situations,mature_distinct_situations,distinct_positive_situations,tmc_confirmed,observed_onsets,onsets_with_full_lookback,reachable_full,valid_section_minutes,possible_section_minutes
+2026-12-02,164,102,6,0,12,11,4,20268,24311
+2026-12-03,110,73,4,0,15,15,6,20409,24311
+2026-12-04,175,118,5,0,15,11,6,25416,29294
+2026-12-07,165,100,9,0,14,13,6,25581,29294
+2026-12-08,151,102,15,0,17,17,9,25134,29294

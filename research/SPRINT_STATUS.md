@@ -1,5 +1,7 @@
 # Traffic-transfer publication progress
 
+**Dutch motorway study, 8 December 2026.** Across five afternoons, 31 of 67 slowdowns with full histories were timely reachable. The matched upstream policy recorded 177 false warnings for nine hits and 65 unverified among 251 closed. The fitting audit retained 26 of the required 30 independent positives. [Five-date replay and manuscript](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-08.md)
+
 **Dutch motorway study, 7 December 2026.** Four completed windows yielded 22 timely reachable slowdowns among 50 with full histories. The matched upstream policy produced 132 verified false warnings for six hits and 48 unverified out of 186 closed warnings. The audit identified 14 independent fitting positives. [Four-date replay and manuscript](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-07.md)
 
 **Dutch motorway study, 4 December 2026.** Three hosted windows yielded 16 timely reachable slowdowns among 37 with full histories. At matched workload, upstream warnings yielded five hits, 79 verified false and 42 unverified among 126 closed warnings. Eight independent fitting positives. [Three-date evidence](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-04.md)
