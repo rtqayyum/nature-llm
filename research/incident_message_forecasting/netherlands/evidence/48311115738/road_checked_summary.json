@@ -1,0 +1,59 @@
+{
+  "roads": {
+    "A1": 52,
+    "A12": 52,
+    "A2": 63,
+    "A4": 27
+  },
+  "links": 1976,
+  "first_message_receipt": "2026-12-09T13:20:27.870394+00:00",
+  "last_message_receipt": "2026-12-09T15:50:27.563912+00:00",
+  "distinct_message_publications": 151,
+  "first_outcome_minute": "2026-12-09T13:18:00+00:00",
+  "last_outcome_minute": "2026-12-09T15:48:00+00:00",
+  "possible_section_minutes": 29294,
+  "valid_section_minutes": 25378,
+  "distinct_incident_versions": 2829,
+  "new_eligible_situations": 154,
+  "new_eligible_by_road": {
+    "A12": 54,
+    "A2": 41,
+    "A4": 31,
+    "A1": 28
+  },
+  "tmc_confirmed": 0,
+  "observed_onsets": 23,
+  "onsets_with_full_lookback": 19,
+  "reachable_observed": 9,
+  "reachable_full": 7,
+  "burden": {
+    "official footprint": {
+      "pending": 41,
+      "unverified": 7,
+      "hit": 2,
+      "false": 49
+    },
+    "official plus first upstream": {
+      "pending": 60,
+      "unverified": 14,
+      "hit": 6,
+      "false": 75
+    }
+  },
+  "matched_workload": {
+    "official": {
+      "pending": 35,
+      "unverified": 7,
+      "hit": 2,
+      "false": 43
+    },
+    "upstream": {
+      "pending": 35,
+      "unverified": 8,
+      "hit": 5,
+      "false": 39
+    }
+  },
+  "distinct_positive_situations": 9,
+  "mature_distinct_situations": 92
+}
