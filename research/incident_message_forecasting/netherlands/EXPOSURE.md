@@ -45,3 +45,9 @@ All 319 manifest entries passed SHA-256 verification. The [archived evidence and
 ## Calibration exposure, 10–11 December 2026
 
 The hosted workflow history contains no 10 December run. That date contributes no observations. On 11 December, [run 48790191564](https://github.com/rtqayyum/nature-llm/actions/runs/48790191564) entered the 150-minute capture step on A1, A2, A4 and A12. Count only the receipts and independently verified speed minutes available at replay.
+
+11 December closed without recoverable evidence. GitHub [reported an internal Actions error](https://api.github.com/repos/rtqayyum/nature-llm/check-runs/150000894752/annotations). The acquisition step was cancelled, finalization and upload were skipped, and the run has zero artifacts. Treat the four roads as exposed on this date. Receipt coverage, eligible situations and slowdown outcomes are unknown. Exclude this window from all scoring and calibration denominators.
+
+## Calibration exposure, 14 December 2026
+
+[Run 49295625354](https://github.com/rtqayyum/nature-llm/actions/runs/49295625354) entered the 150-minute collection step on A1, A2, A4 and A12 at revision `cd64a6bd56bec8f7cef17ffdd339988235d71ecd`. Only a completed receipt and speed replay can contribute to calibration support. The six successfully archived fitting windows remain the scored cohort.
