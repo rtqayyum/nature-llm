@@ -1,5 +1,7 @@
 # Traffic-transfer publication progress
 
+**Dutch motorway study, 15 December 2026.** Eight verified windows yielded 34 independent fitting positives and nine of ten needed for calibration. The paired upstream policy registered 18 hits against 12 at equal workload. The exploratory difference in verified hits per closed warning was +1.42 percentage points (95% interval −0.92 to +3.76). Both policies exceeded both burden limits. Submission remains on hold. [Evidence and validation requirements](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-15.md)
+
 **Dutch motorway study, 14 December 2026.** The first recovered calibration window supplied four of ten required independent positives. Seven verified windows yielded 43 timely reachable slowdowns among 106 with full histories. Both matched policies exceeded both burden limits. [Results and manuscript](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-14.md)
 
 **Dutch motorway study, 9 December 2026.** The final fitting audit retained 34 independent positives against the required 30. In six hosted windows, 38 of 86 slowdowns with full histories were timely reachable. Matched upstream warnings yielded 14 hits, 216 false and 73 unverified among 303 closed. Both burden limits were exceeded. Ten separate calibration positives are still required. [Six-date results](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-09.md)

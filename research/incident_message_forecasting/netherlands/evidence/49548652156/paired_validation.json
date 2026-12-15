@@ -1,0 +1,56 @@
+{
+  "dates": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-14",
+    "2026-12-15"
+  ],
+  "hit_yield_per_closed_warning": {
+    "count": 422,
+    "named": 12,
+    "upstream": 18,
+    "difference_pp": 1.4218009478672986,
+    "date_jackknife_95_pp": [
+      -0.9170220087518965,
+      3.760623904486494
+    ]
+  },
+  "common_onsets_lead_minutes": [
+    {
+      "section": "A4-r-0041hrr0152ra0",
+      "onset": "2026-12-08T14:06:00+00:00",
+      "official": 16.587939233333334,
+      "upstream": 26.59003553333333
+    },
+    {
+      "section": "A12-r-0121hrr1190ra0",
+      "onset": "2026-12-09T14:03:00+00:00",
+      "official": 32.541034233333335,
+      "upstream": 25.54202735
+    }
+  ],
+  "complete_boundary_sensitivity": {
+    "count": 81,
+    "named": 9,
+    "upstream": 13,
+    "difference_pp": 4.938271604938271,
+    "date_jackknife_95_pp": [
+      -7.679062614045399,
+      17.55560582392194
+    ]
+  },
+  "illustrative_precision": {
+    "sampled_road_weeks": 12,
+    "discordant_onsets": 20,
+    "independent_onsets_for_5pp": 376,
+    "road_weeks_by_variance_multiplier": {
+      "1": 56,
+      "1.5": 84,
+      "2": 112
+    }
+  }
+}
