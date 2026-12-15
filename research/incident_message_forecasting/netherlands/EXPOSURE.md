@@ -51,3 +51,9 @@ The hosted workflow history contains no 10 December run. That date contributes n
 ## Calibration exposure, 14 December 2026
 
 [Run 49295625354](https://github.com/rtqayyum/nature-llm/actions/runs/49295625354) entered the 150-minute collection step on A1, A2, A4 and A12 at revision `cd64a6bd56bec8f7cef17ffdd339988235d71ecd`. Only a completed receipt and speed replay can contribute to calibration support. The six successfully archived fitting windows remain the scored cohort.
+
+14 December completed. Message receipts span 13:19:55–15:49:55 UTC and speed minutes span 13:17–15:47 UTC. Replay recovered 25,514 valid section-minutes. All 350 inner manifest entries verified. Inner ZIP SHA-256 is `7f958d39cd2a27f793e10c5fc92070dbb7085f257903c576e61a8beaf6caac4a`. [Seven-date replay](HOSTED_RESULTS_2026-12-14.md).
+
+## Calibration exposure, 15 December 2026
+
+[Run 49548652156](https://github.com/rtqayyum/nature-llm/actions/runs/49548652156) entered the 150-minute capture step on the four development roads. Receipt coverage and slowdown counts await replay.
