@@ -61,3 +61,7 @@ The hosted workflow history contains no 10 December run. That date contributes n
 15 December completed. Hosted message receipts span 13:15:43–15:45:44 UTC, with speed minutes from 13:13 to 15:43 UTC. The replay retained 25,842 valid section-minutes and verified all 350 manifest entries. The inner archive SHA-256 is `e90e11c523a31eb267fcf536c81f32c5d628ca17fb6c88dbb97bc915b612c3e0`. One possible repeated report leaves nine independent calibration positives across 14 and 15 December. The fitting gate remains closed. [Eight-date results](HOSTED_RESULTS_2026-12-15.md).
 
 On 15 December, after reviewing these eight windows and before the final capture, we specified exploratory matched routing, cutoff selection, date jackknife and boundary sensitivity analyses in the [replay instructions](README.md#final-development-replay). The planning scenarios use an illustrative precision target. No fresh corridor or future date was inspected. The original protocol and two-policy comparisons retain their definitions.
+
+## Calibration exposure, 16 December 2026
+
+[Run 49805593311](https://github.com/rtqayyum/nature-llm/actions/runs/49805593311/job/153448730888) entered the 150-minute capture step at revision `646760c84bf1bdb78f0e818b34bed869f13cf203` on A1, A2, A4 and A12. This is the final development window. Its contribution awaits receipt and speed verification. The eight archived sessions already include 15 December. The 17 December review is replay only.
