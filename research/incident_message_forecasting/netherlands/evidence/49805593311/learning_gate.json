@@ -1,0 +1,11 @@
+{
+  "development_positive_situations": {
+    "train": 38,
+    "train_audited": 34,
+    "calibration": 18,
+    "calibration_audited": 17
+  },
+  "required_training": 30,
+  "required_calibration": 10,
+  "decision": "development models fitted; freeze a policy and a fresh-road test before inference claims"
+}

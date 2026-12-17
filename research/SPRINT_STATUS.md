@@ -1,5 +1,7 @@
 # Traffic-transfer publication progress
 
+**Dutch motorway study, 17 December 2026.** Final development replay completed. The audit retained 34 fitting and 17 calibration positives. Gradient boosting had four hits and 116 false warnings on 210 issues, with 16 of 136 closed warnings unverified. The sole qualifying cutoff had one closed result shared with the named control. Keep submission on hold and fresh corridors reserved. [Decision, manuscript and evidence](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-17.md)
+
 **Dutch motorway study, 15 December 2026.** Eight verified windows yielded 34 independent fitting positives and nine of ten needed for calibration. The paired upstream policy registered 18 hits against 12 at equal workload. The exploratory difference in verified hits per closed warning was +1.42 percentage points (95% interval −0.92 to +3.76). Both policies exceeded both burden limits. Submission remains on hold. [Evidence and validation requirements](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-15.md)
 
 **Dutch motorway study, 14 December 2026.** The first recovered calibration window supplied four of ten required independent positives. Seven verified windows yielded 43 timely reachable slowdowns among 106 with full histories. Both matched policies exceeded both burden limits. [Results and manuscript](incident_message_forecasting/netherlands/HOSTED_RESULTS_2026-12-14.md)

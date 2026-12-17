@@ -1,0 +1,128 @@
+{
+  "scope": "exploratory calibration only",
+  "matched": {
+    "named": {
+      "issued": 210,
+      "closed": 136,
+      "hit": 3,
+      "false": 114,
+      "unverified": 19,
+      "pending": 74,
+      "median_lead_minutes": 28.936783549999998,
+      "false_per_hit": 38.0,
+      "unverified_fraction": 0.13970588235294118,
+      "within_limits": false
+    },
+    "upstream": {
+      "issued": 210,
+      "closed": 136,
+      "hit": 2,
+      "false": 112,
+      "unverified": 22,
+      "pending": 74,
+      "median_lead_minutes": 41.09626046666666,
+      "false_per_hit": 56.0,
+      "unverified_fraction": 0.16176470588235295,
+      "within_limits": false
+    },
+    "logistic": {
+      "issued": 210,
+      "closed": 136,
+      "hit": 3,
+      "false": 114,
+      "unverified": 19,
+      "pending": 74,
+      "median_lead_minutes": 28.936783549999998,
+      "false_per_hit": 38.0,
+      "unverified_fraction": 0.13970588235294118,
+      "within_limits": false
+    },
+    "boosting": {
+      "issued": 210,
+      "closed": 136,
+      "hit": 4,
+      "false": 116,
+      "unverified": 16,
+      "pending": 74,
+      "median_lead_minutes": 33.10389235833333,
+      "false_per_hit": 29.0,
+      "unverified_fraction": 0.11764705882352941,
+      "within_limits": false
+    },
+    "neural": {
+      "issued": 210,
+      "closed": 136,
+      "hit": 2,
+      "false": 114,
+      "unverified": 20,
+      "pending": 74,
+      "median_lead_minutes": 26.009783575,
+      "false_per_hit": 57.0,
+      "unverified_fraction": 0.14705882352941177,
+      "within_limits": false
+    }
+  },
+  "ranking": {
+    "logistic": {
+      "candidates": 600,
+      "positives": 19,
+      "roc_auc": 0.7945466074825618,
+      "average_precision": 0.17910336011857772
+    },
+    "boosting": {
+      "candidates": 600,
+      "positives": 19,
+      "roc_auc": 0.7957242503849986,
+      "average_precision": 0.15930576062157498
+    },
+    "neural": {
+      "candidates": 600,
+      "positives": 19,
+      "roc_auc": 0.8165594709665731,
+      "average_precision": 0.11763188086813638
+    }
+  },
+  "calibration_cutoffs": {
+    "logistic": {
+      "cutoff": 0.9402977720837333,
+      "model": {
+        "issued": 3,
+        "closed": 1,
+        "hit": 1,
+        "false": 0,
+        "unverified": 0,
+        "pending": 2,
+        "median_lead_minutes": 15.9358153,
+        "false_per_hit": 0.0,
+        "unverified_fraction": 0.0,
+        "within_limits": true
+      },
+      "named": {
+        "issued": 3,
+        "closed": 1,
+        "hit": 1,
+        "false": 0,
+        "unverified": 0,
+        "pending": 2,
+        "median_lead_minutes": 15.9358153,
+        "false_per_hit": 0.0,
+        "unverified_fraction": 0.0,
+        "within_limits": true
+      },
+      "upstream": {
+        "issued": 3,
+        "closed": 1,
+        "hit": 0,
+        "false": 1,
+        "unverified": 0,
+        "pending": 2,
+        "median_lead_minutes": null,
+        "false_per_hit": null,
+        "unverified_fraction": 0.0,
+        "within_limits": false
+      }
+    },
+    "boosting": null,
+    "neural": null
+  }
+}

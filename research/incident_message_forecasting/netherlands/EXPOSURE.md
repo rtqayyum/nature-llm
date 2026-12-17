@@ -65,3 +65,9 @@ On 15 December, after reviewing these eight windows and before the final capture
 ## Calibration exposure, 16 December 2026
 
 [Run 49805593311](https://github.com/rtqayyum/nature-llm/actions/runs/49805593311/job/153448730888) entered the 150-minute capture step at revision `646760c84bf1bdb78f0e818b34bed869f13cf203` on A1, A2, A4 and A12. This is the final development window. Its contribution awaits receipt and speed verification. The eight archived sessions already include 15 December. The 17 December review is replay only.
+
+## Final replay, 17 December 2026
+
+The 16 December job completed successfully. Artifact 17018861184 matched the GitHub SHA-256 digest. All 354 entries in the [inner ZIP](evidence/49805593311/Dutch_Motorway_Evidence.zip) verified. Its SHA-256 is `744481ca81a7df60ea3f23d02925b57271e4354dbca187bee86e09d4675fe5d4`. Message receipts span 13:17:04–15:47:04 UTC (nearest second), speed minutes 13:14–15:44 UTC. There were 25,986 valid section-minutes. Of 158 eligible situations, 148 had road agreement and zero had control-centre confirmation. Six of 16 onsets with full histories were reachable, including under the road check.
+
+The [nine-date replay](HOSTED_RESULTS_2026-12-17.md) used each hosted archive once and reproduced all daily summaries. The final audit retained 34 fitting and 17 calibration positives. We evaluated three models on calibration and kept the routing and cutoff diagnostics exploratory. The neural fit reached the iteration cap. No policy is ready for independent evaluation. Collection closed on 16 December. No additional roads or dates were opened.
